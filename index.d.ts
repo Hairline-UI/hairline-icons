@@ -1411,3 +1411,103 @@ export declare const CalendarOffIcon: (props: IconProps) => JSX.Element;
 export declare const BookMarkedIcon: (props: IconProps) => JSX.Element;
 /** Drumstick */
 export declare const DrumstickIcon: (props: IconProps) => JSX.Element;
+/** App window mac */
+export declare const AppWindowMacIcon: (props: IconProps) => JSX.Element;
+/** Dock */
+export declare const DockIcon: (props: IconProps) => JSX.Element;
+/** Layout panel left */
+export declare const LayoutPanelLeftIcon: (props: IconProps) => JSX.Element;
+/** Layout panel top */
+export declare const LayoutPanelTopIcon: (props: IconProps) => JSX.Element;
+/** Panels top left */
+export declare const PanelsTopLeftIcon: (props: IconProps) => JSX.Element;
+/** Columns 3 */
+export declare const Columns3Icon: (props: IconProps) => JSX.Element;
+/** Grid 2x2 */
+export declare const Grid2x2Icon: (props: IconProps) => JSX.Element;
+/** Grip horizontal */
+export declare const GripHorizontalIcon: (props: IconProps) => JSX.Element;
+/** Separator horizontal */
+export declare const SeparatorHorizontalIcon: (props: IconProps) => JSX.Element;
+/** Separator vertical */
+export declare const SeparatorVerticalIcon: (props: IconProps) => JSX.Element;
+/** Fullscreen */
+export declare const FullscreenIcon: (props: IconProps) => JSX.Element;
+/** Shrink */
+export declare const ShrinkIcon: (props: IconProps) => JSX.Element;
+/** Chevron first */
+export declare const ChevronFirstIcon: (props: IconProps) => JSX.Element;
+/** Chevron last */
+export declare const ChevronLastIcon: (props: IconProps) => JSX.Element;
+/** Chevrons down up */
+export declare const ChevronsDownUpIcon: (props: IconProps) => JSX.Element;
+/** Circle chevron up */
+export declare const CircleChevronUpIcon: (props: IconProps) => JSX.Element;
+/** Circle chevron down */
+export declare const CircleChevronDownIcon: (props: IconProps) => JSX.Element;
+/** Circle chevron left */
+export declare const CircleChevronLeftIcon: (props: IconProps) => JSX.Element;
+/** Circle chevron right */
+export declare const CircleChevronRightIcon: (props: IconProps) => JSX.Element;
+/** Corner left down */
+export declare const CornerLeftDownIcon: (props: IconProps) => JSX.Element;
+/** Corner left up */
+export declare const CornerLeftUpIcon: (props: IconProps) => JSX.Element;
+/** Corner right down */
+export declare const CornerRightDownIcon: (props: IconProps) => JSX.Element;
+/** Corner right up */
+export declare const CornerRightUpIcon: (props: IconProps) => JSX.Element;
+/** Filter x */
+export declare const FilterXIcon: (props: IconProps) => JSX.Element;
+/** Search check */
+export declare const SearchCheckIcon: (props: IconProps) => JSX.Element;
+/** Search code */
+export declare const SearchCodeIcon: (props: IconProps) => JSX.Element;
+/** Search slash */
+export declare const SearchSlashIcon: (props: IconProps) => JSX.Element;
+/** Refresh ccw */
+export declare const RefreshCcwIcon: (props: IconProps) => JSX.Element;
+/** Refresh cw off */
+export declare const RefreshCwOffIcon: (props: IconProps) => JSX.Element;
+/** Arrow down a z */
+export declare const ArrowDownAZIcon: (props: IconProps) => JSX.Element;
+/** Arrow up a z */
+export declare const ArrowUpAZIcon: (props: IconProps) => JSX.Element;
+/** Arrow down 0 1 */
+export declare const ArrowDown01Icon: (props: IconProps) => JSX.Element;
+/** Git pull request closed */
+export declare const GitPullRequestClosedIcon: (props: IconProps) => JSX.Element;
+/** Git pull request draft */
+export declare const GitPullRequestDraftIcon: (props: IconProps) => JSX.Element;
+/** Git pull request create */
+export declare const GitPullRequestCreateIcon: (props: IconProps) => JSX.Element;
+/** Git graph */
+export declare const GitGraphIcon: (props: IconProps) => JSX.Element;
+/** Git compare arrows */
+export declare const GitCompareArrowsIcon: (props: IconProps) => JSX.Element;
+/** Bug play */
+export declare const BugPlayIcon: (props: IconProps) => JSX.Element;
+/** Server crash */
+export declare const ServerCrashIcon: (props: IconProps) => JSX.Element;
+/** Cloud cog */
+export declare const CloudCogIcon: (props: IconProps) => JSX.Element;
+/** Webhook off */
+export declare const WebhookOffIcon: (props: IconProps) => JSX.Element;
+/** Logs */
+export declare const LogsIcon: (props: IconProps) => JSX.Element;
+/** Parentheses */
+export declare const ParenthesesIcon: (props: IconProps) => JSX.Element;
+/** Square code */
+export declare const SquareCodeIcon: (props: IconProps) => JSX.Element;
+/** Square function */
+export declare const SquareFunctionIcon: (props: IconProps) => JSX.Element;
+/** Square slash */
+export declare const SquareSlashIcon: (props: IconProps) => JSX.Element;
+/** Square arrow right */
+export declare const SquareArrowRightIcon: (props: IconProps) => JSX.Element;
+/** Square split horizontal */
+export declare const SquareSplitHorizontalIcon: (props: IconProps) => JSX.Element;
+/** Square split vertical */
+export declare const SquareSplitVerticalIcon: (props: IconProps) => JSX.Element;
+/** Equal */
+export declare const EqualIcon: (props: IconProps) => JSX.Element;

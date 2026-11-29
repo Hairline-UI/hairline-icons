@@ -731,7 +731,8 @@
    "keywords": [
     "open",
     "new",
-    "tab"
+    "tab",
+    "square-arrow-out-up-right"
    ]
   },
   {
@@ -8520,6 +8521,709 @@
     "meat",
     "food",
     "meal"
+   ]
+  },
+  {
+   "name": "app-window-mac",
+   "component": "AppWindowMacIcon",
+   "title": "App window mac",
+   "group": "Interface",
+   "lucide": "app-window-mac",
+   "keywords": [
+    "macos",
+    "browser",
+    "window",
+    "traffic",
+    "lights",
+    "desktop",
+    "app"
+   ]
+  },
+  {
+   "name": "dock",
+   "component": "DockIcon",
+   "title": "Dock",
+   "group": "Interface",
+   "lucide": "dock",
+   "keywords": [
+    "taskbar",
+    "shelf",
+    "bottom",
+    "bar",
+    "launcher",
+    "macos"
+   ]
+  },
+  {
+   "name": "layout-panel-left",
+   "component": "LayoutPanelLeftIcon",
+   "title": "Layout panel left",
+   "group": "Interface",
+   "lucide": "layout-panel-left",
+   "keywords": [
+    "sidebar",
+    "split",
+    "view",
+    "layout",
+    "panes"
+   ]
+  },
+  {
+   "name": "layout-panel-top",
+   "component": "LayoutPanelTopIcon",
+   "title": "Layout panel top",
+   "group": "Interface",
+   "lucide": "layout-panel-top",
+   "keywords": [
+    "header",
+    "split",
+    "view",
+    "layout",
+    "panes"
+   ]
+  },
+  {
+   "name": "panels-top-left",
+   "component": "PanelsTopLeftIcon",
+   "title": "Panels top left",
+   "group": "Interface",
+   "lucide": "panels-top-left",
+   "keywords": [
+    "dashboard",
+    "shell",
+    "header",
+    "sidebar",
+    "layout"
+   ]
+  },
+  {
+   "name": "columns-3",
+   "component": "Columns3Icon",
+   "title": "Columns 3",
+   "group": "Interface",
+   "lucide": "columns-3",
+   "keywords": [
+    "three",
+    "columns",
+    "grid",
+    "layout",
+    "split"
+   ]
+  },
+  {
+   "name": "grid-2x2",
+   "component": "Grid2x2Icon",
+   "title": "Grid 2x2",
+   "group": "Interface",
+   "lucide": "grid-2x2",
+   "keywords": [
+    "four",
+    "cells",
+    "matrix",
+    "table",
+    "layout"
+   ]
+  },
+  {
+   "name": "grip-horizontal",
+   "component": "GripHorizontalIcon",
+   "title": "Grip horizontal",
+   "group": "Interface",
+   "lucide": "grip-horizontal",
+   "keywords": [
+    "drag",
+    "handle",
+    "reorder",
+    "dots",
+    "horizontal"
+   ]
+  },
+  {
+   "name": "separator-horizontal",
+   "component": "SeparatorHorizontalIcon",
+   "title": "Separator horizontal",
+   "group": "Interface",
+   "lucide": "separator-horizontal",
+   "keywords": [
+    "divider",
+    "split",
+    "resize",
+    "hr",
+    "rule"
+   ]
+  },
+  {
+   "name": "separator-vertical",
+   "component": "SeparatorVerticalIcon",
+   "title": "Separator vertical",
+   "group": "Interface",
+   "lucide": "separator-vertical",
+   "keywords": [
+    "divider",
+    "split",
+    "resize",
+    "vertical",
+    "pane"
+   ]
+  },
+  {
+   "name": "fullscreen",
+   "component": "FullscreenIcon",
+   "title": "Fullscreen",
+   "group": "Arrows",
+   "lucide": "fullscreen",
+   "keywords": [
+    "expand",
+    "maximize",
+    "screen",
+    "view",
+    "viewport"
+   ]
+  },
+  {
+   "name": "shrink",
+   "component": "ShrinkIcon",
+   "title": "Shrink",
+   "group": "Arrows",
+   "lucide": "shrink",
+   "keywords": [
+    "collapse",
+    "contract",
+    "minimize",
+    "inward",
+    "arrows"
+   ]
+  },
+  {
+   "name": "chevron-first",
+   "component": "ChevronFirstIcon",
+   "title": "Chevron first",
+   "group": "Arrows",
+   "lucide": "chevron-first",
+   "keywords": [
+    "pagination",
+    "start",
+    "beginning",
+    "first",
+    "page"
+   ]
+  },
+  {
+   "name": "chevron-last",
+   "component": "ChevronLastIcon",
+   "title": "Chevron last",
+   "group": "Arrows",
+   "lucide": "chevron-last",
+   "keywords": [
+    "pagination",
+    "end",
+    "final",
+    "last",
+    "page"
+   ]
+  },
+  {
+   "name": "chevrons-down-up",
+   "component": "ChevronsDownUpIcon",
+   "title": "Chevrons down up",
+   "group": "Arrows",
+   "lucide": "chevrons-down-up",
+   "keywords": [
+    "collapse",
+    "fold",
+    "contract",
+    "rows"
+   ]
+  },
+  {
+   "name": "circle-chevron-up",
+   "component": "CircleChevronUpIcon",
+   "title": "Circle chevron up",
+   "group": "Arrows",
+   "lucide": "circle-chevron-up",
+   "keywords": [
+    "scroll",
+    "top",
+    "up",
+    "button",
+    "circle"
+   ]
+  },
+  {
+   "name": "circle-chevron-down",
+   "component": "CircleChevronDownIcon",
+   "title": "Circle chevron down",
+   "group": "Arrows",
+   "lucide": "circle-chevron-down",
+   "keywords": [
+    "expand",
+    "dropdown",
+    "down",
+    "button",
+    "circle"
+   ]
+  },
+  {
+   "name": "circle-chevron-left",
+   "component": "CircleChevronLeftIcon",
+   "title": "Circle chevron left",
+   "group": "Arrows",
+   "lucide": "circle-chevron-left",
+   "keywords": [
+    "back",
+    "previous",
+    "button",
+    "circle"
+   ]
+  },
+  {
+   "name": "circle-chevron-right",
+   "component": "CircleChevronRightIcon",
+   "title": "Circle chevron right",
+   "group": "Arrows",
+   "lucide": "circle-chevron-right",
+   "keywords": [
+    "next",
+    "forward",
+    "continue",
+    "button",
+    "circle"
+   ]
+  },
+  {
+   "name": "corner-left-down",
+   "component": "CornerLeftDownIcon",
+   "title": "Corner left down",
+   "group": "Arrows",
+   "lucide": "corner-left-down",
+   "keywords": [
+    "turn",
+    "bend",
+    "arrow",
+    "down",
+    "left"
+   ]
+  },
+  {
+   "name": "corner-left-up",
+   "component": "CornerLeftUpIcon",
+   "title": "Corner left up",
+   "group": "Arrows",
+   "lucide": "corner-left-up",
+   "keywords": [
+    "turn",
+    "bend",
+    "arrow",
+    "up",
+    "left",
+    "parent"
+   ]
+  },
+  {
+   "name": "corner-right-down",
+   "component": "CornerRightDownIcon",
+   "title": "Corner right down",
+   "group": "Arrows",
+   "lucide": "corner-right-down",
+   "keywords": [
+    "turn",
+    "bend",
+    "arrow",
+    "down",
+    "right"
+   ]
+  },
+  {
+   "name": "corner-right-up",
+   "component": "CornerRightUpIcon",
+   "title": "Corner right up",
+   "group": "Arrows",
+   "lucide": "corner-right-up",
+   "keywords": [
+    "turn",
+    "bend",
+    "arrow",
+    "up",
+    "right"
+   ]
+  },
+  {
+   "name": "filter-x",
+   "component": "FilterXIcon",
+   "title": "Filter x",
+   "group": "Interface",
+   "lucide": "filter-x",
+   "keywords": [
+    "clear",
+    "reset",
+    "remove",
+    "filters",
+    "funnel"
+   ]
+  },
+  {
+   "name": "search-check",
+   "component": "SearchCheckIcon",
+   "title": "Search check",
+   "group": "Actions",
+   "lucide": "search-check",
+   "keywords": [
+    "found",
+    "verified",
+    "match",
+    "search"
+   ]
+  },
+  {
+   "name": "search-code",
+   "component": "SearchCodeIcon",
+   "title": "Search code",
+   "group": "Development",
+   "lucide": "search-code",
+   "keywords": [
+    "grep",
+    "find",
+    "in",
+    "files",
+    "code",
+    "search"
+   ]
+  },
+  {
+   "name": "search-slash",
+   "component": "SearchSlashIcon",
+   "title": "Search slash",
+   "group": "Actions",
+   "lucide": "search-slash",
+   "keywords": [
+    "disable",
+    "search",
+    "exclude",
+    "no",
+    "results"
+   ]
+  },
+  {
+   "name": "refresh-ccw",
+   "component": "RefreshCcwIcon",
+   "title": "Refresh ccw",
+   "group": "Actions",
+   "lucide": "refresh-ccw",
+   "keywords": [
+    "reload",
+    "sync",
+    "counter",
+    "clockwise",
+    "reset"
+   ]
+  },
+  {
+   "name": "refresh-cw-off",
+   "component": "RefreshCwOffIcon",
+   "title": "Refresh cw off",
+   "group": "Actions",
+   "lucide": "refresh-cw-off",
+   "keywords": [
+    "stop",
+    "sync",
+    "auto",
+    "refresh",
+    "disabled"
+   ]
+  },
+  {
+   "name": "arrow-down-a-z",
+   "component": "ArrowDownAZIcon",
+   "title": "Arrow down a z",
+   "group": "Arrows",
+   "lucide": "arrow-down-a-z",
+   "keywords": [
+    "sort",
+    "alphabetical",
+    "ascending",
+    "az",
+    "order"
+   ]
+  },
+  {
+   "name": "arrow-up-a-z",
+   "component": "ArrowUpAZIcon",
+   "title": "Arrow up a z",
+   "group": "Arrows",
+   "lucide": "arrow-up-a-z",
+   "keywords": [
+    "sort",
+    "alphabetical",
+    "descending",
+    "za",
+    "order"
+   ]
+  },
+  {
+   "name": "arrow-down-0-1",
+   "component": "ArrowDown01Icon",
+   "title": "Arrow down 0 1",
+   "group": "Arrows",
+   "lucide": "arrow-down-0-1",
+   "keywords": [
+    "sort",
+    "numerical",
+    "ascending",
+    "numbers",
+    "order"
+   ]
+  },
+  {
+   "name": "git-pull-request-closed",
+   "component": "GitPullRequestClosedIcon",
+   "title": "Git pull request closed",
+   "group": "Development",
+   "lucide": "git-pull-request-closed",
+   "keywords": [
+    "pr",
+    "closed",
+    "rejected",
+    "cancelled"
+   ]
+  },
+  {
+   "name": "git-pull-request-draft",
+   "component": "GitPullRequestDraftIcon",
+   "title": "Git pull request draft",
+   "group": "Development",
+   "lucide": "git-pull-request-draft",
+   "keywords": [
+    "pr",
+    "draft",
+    "wip",
+    "pending",
+    "review"
+   ]
+  },
+  {
+   "name": "git-pull-request-create",
+   "component": "GitPullRequestCreateIcon",
+   "title": "Git pull request create",
+   "group": "Development",
+   "lucide": "git-pull-request-create",
+   "keywords": [
+    "new",
+    "pr",
+    "open",
+    "pull",
+    "request"
+   ]
+  },
+  {
+   "name": "git-graph",
+   "component": "GitGraphIcon",
+   "title": "Git graph",
+   "group": "Development",
+   "lucide": "git-graph",
+   "keywords": [
+    "commit",
+    "history",
+    "network",
+    "tree",
+    "branches"
+   ]
+  },
+  {
+   "name": "git-compare-arrows",
+   "component": "GitCompareArrowsIcon",
+   "title": "Git compare arrows",
+   "group": "Development",
+   "lucide": "git-compare-arrows",
+   "keywords": [
+    "diff",
+    "branches",
+    "sync",
+    "pull",
+    "push"
+   ]
+  },
+  {
+   "name": "bug-play",
+   "component": "BugPlayIcon",
+   "title": "Bug play",
+   "group": "Development",
+   "lucide": "bug-play",
+   "keywords": [
+    "debug",
+    "run",
+    "debugger",
+    "test",
+    "step"
+   ]
+  },
+  {
+   "name": "server-crash",
+   "component": "ServerCrashIcon",
+   "title": "Server crash",
+   "group": "Data",
+   "lucide": "server-crash",
+   "keywords": [
+    "outage",
+    "down",
+    "error",
+    "500",
+    "incident",
+    "host"
+   ]
+  },
+  {
+   "name": "cloud-cog",
+   "component": "CloudCogIcon",
+   "title": "Cloud cog",
+   "group": "Data",
+   "lucide": "cloud-cog",
+   "keywords": [
+    "cloud",
+    "settings",
+    "config",
+    "devops",
+    "infrastructure"
+   ]
+  },
+  {
+   "name": "webhook-off",
+   "component": "WebhookOffIcon",
+   "title": "Webhook off",
+   "group": "Development",
+   "lucide": "webhook-off",
+   "keywords": [
+    "disable",
+    "hook",
+    "api",
+    "callback",
+    "off"
+   ]
+  },
+  {
+   "name": "logs",
+   "component": "LogsIcon",
+   "title": "Logs",
+   "group": "Development",
+   "lucide": "logs",
+   "keywords": [
+    "console",
+    "output",
+    "stream",
+    "audit",
+    "trail",
+    "events"
+   ]
+  },
+  {
+   "name": "parentheses",
+   "component": "ParenthesesIcon",
+   "title": "Parentheses",
+   "group": "Development",
+   "lucide": "parentheses",
+   "keywords": [
+    "group",
+    "expression",
+    "function",
+    "call",
+    "code"
+   ]
+  },
+  {
+   "name": "square-code",
+   "component": "SquareCodeIcon",
+   "title": "Square code",
+   "group": "Development",
+   "lucide": "square-code",
+   "keywords": [
+    "embed",
+    "snippet",
+    "widget",
+    "code",
+    "block"
+   ]
+  },
+  {
+   "name": "square-function",
+   "component": "SquareFunctionIcon",
+   "title": "Square function",
+   "group": "Development",
+   "lucide": "square-function",
+   "keywords": [
+    "formula",
+    "fx",
+    "lambda",
+    "math",
+    "function"
+   ]
+  },
+  {
+   "name": "square-slash",
+   "component": "SquareSlashIcon",
+   "title": "Square slash",
+   "group": "Development",
+   "lucide": "square-slash",
+   "keywords": [
+    "command",
+    "palette",
+    "shortcut",
+    "search",
+    "key"
+   ]
+  },
+  {
+   "name": "square-arrow-right",
+   "component": "SquareArrowRightIcon",
+   "title": "Square arrow right",
+   "group": "Arrows",
+   "lucide": "square-arrow-right",
+   "keywords": [
+    "next",
+    "submit",
+    "continue",
+    "go",
+    "button"
+   ]
+  },
+  {
+   "name": "square-split-horizontal",
+   "component": "SquareSplitHorizontalIcon",
+   "title": "Square split horizontal",
+   "group": "Interface",
+   "lucide": "square-split-horizontal",
+   "keywords": [
+    "split",
+    "view",
+    "panes",
+    "side",
+    "by"
+   ]
+  },
+  {
+   "name": "square-split-vertical",
+   "component": "SquareSplitVerticalIcon",
+   "title": "Square split vertical",
+   "group": "Interface",
+   "lucide": "square-split-vertical",
+   "keywords": [
+    "split",
+    "view",
+    "panes",
+    "top",
+    "bottom"
+   ]
+  },
+  {
+   "name": "equal",
+   "component": "EqualIcon",
+   "title": "Equal",
+   "group": "Development",
+   "lucide": "equal",
+   "keywords": [
+    "equals",
+    "math",
+    "operator",
+    "compare",
+    "same"
    ]
   }
  ]
