@@ -9888,6 +9888,658 @@
     "math",
     "operator"
    ]
+  },
+  {
+   "name": "mail-minus",
+   "component": "MailMinusIcon",
+   "title": "Mail minus",
+   "group": "Communication",
+   "lucide": "mail-minus",
+   "keywords": [
+    "remove",
+    "email",
+    "unsubscribe",
+    "mail"
+   ]
+  },
+  {
+   "name": "mail-question",
+   "component": "MailQuestionIcon",
+   "title": "Mail question",
+   "group": "Communication",
+   "lucide": "mail-question",
+   "keywords": [
+    "support",
+    "help",
+    "inquiry",
+    "email"
+   ]
+  },
+  {
+   "name": "mailbox",
+   "component": "MailboxIcon",
+   "title": "Mailbox",
+   "group": "Communication",
+   "lucide": "mailbox",
+   "keywords": [
+    "inbox",
+    "post",
+    "letterbox",
+    "email"
+   ]
+  },
+  {
+   "name": "mails",
+   "component": "MailsIcon",
+   "title": "Mails",
+   "group": "Communication",
+   "lucide": "mails",
+   "keywords": [
+    "multiple",
+    "messages",
+    "emails",
+    "threads"
+   ]
+  },
+  {
+   "name": "bell-minus",
+   "component": "BellMinusIcon",
+   "title": "Bell minus",
+   "group": "Communication",
+   "lucide": "bell-minus",
+   "keywords": [
+    "mute",
+    "less",
+    "notifications",
+    "alert"
+   ]
+  },
+  {
+   "name": "message-square-more",
+   "component": "MessageSquareMoreIcon",
+   "title": "Message square more",
+   "group": "Communication",
+   "lucide": "message-square-more",
+   "keywords": [
+    "typing",
+    "chat",
+    "ellipsis",
+    "comment"
+   ]
+  },
+  {
+   "name": "message-square-dot",
+   "component": "MessageSquareDotIcon",
+   "title": "Message square dot",
+   "group": "Communication",
+   "lucide": "message-square-dot",
+   "keywords": [
+    "unread",
+    "notification",
+    "chat",
+    "comment"
+   ]
+  },
+  {
+   "name": "message-square-x",
+   "component": "MessageSquareXIcon",
+   "title": "Message square x",
+   "group": "Communication",
+   "lucide": "message-square-x",
+   "keywords": [
+    "delete",
+    "close",
+    "chat",
+    "comment"
+   ]
+  },
+  {
+   "name": "message-square-warning",
+   "component": "MessageSquareWarningIcon",
+   "title": "Message square warning",
+   "group": "Communication",
+   "lucide": "message-square-warning",
+   "keywords": [
+    "report",
+    "flag",
+    "alert",
+    "chat"
+   ]
+  },
+  {
+   "name": "message-square-heart",
+   "component": "MessageSquareHeartIcon",
+   "title": "Message square heart",
+   "group": "Communication",
+   "lucide": "message-square-heart",
+   "keywords": [
+    "favorite",
+    "feedback",
+    "love",
+    "chat"
+   ]
+  },
+  {
+   "name": "message-square-reply",
+   "component": "MessageSquareReplyIcon",
+   "title": "Message square reply",
+   "group": "Communication",
+   "lucide": "message-square-reply",
+   "keywords": [
+    "respond",
+    "thread",
+    "answer",
+    "chat"
+   ]
+  },
+  {
+   "name": "message-square-share",
+   "component": "MessageSquareShareIcon",
+   "title": "Message square share",
+   "group": "Communication",
+   "lucide": "message-square-share",
+   "keywords": [
+    "forward",
+    "export",
+    "chat"
+   ]
+  },
+  {
+   "name": "message-circle-code",
+   "component": "MessageCircleCodeIcon",
+   "title": "Message circle code",
+   "group": "AI",
+   "lucide": "message-circle-code",
+   "keywords": [
+    "ai",
+    "prompt",
+    "code",
+    "chat"
+   ]
+  },
+  {
+   "name": "message-circle-heart",
+   "component": "MessageCircleHeartIcon",
+   "title": "Message circle heart",
+   "group": "Communication",
+   "lucide": "message-circle-heart",
+   "keywords": [
+    "love",
+    "feedback",
+    "reaction",
+    "chat"
+   ]
+  },
+  {
+   "name": "user-round-cog",
+   "component": "UserRoundCogIcon",
+   "title": "User round cog",
+   "group": "People",
+   "lucide": "user-round-cog",
+   "keywords": [
+    "account",
+    "settings",
+    "preferences",
+    "profile"
+   ]
+  },
+  {
+   "name": "user-round-pen",
+   "component": "UserRoundPenIcon",
+   "title": "User round pen",
+   "group": "People",
+   "lucide": "user-round-pen",
+   "keywords": [
+    "edit",
+    "profile",
+    "rename",
+    "user"
+   ]
+  },
+  {
+   "name": "smile-plus",
+   "component": "SmilePlusIcon",
+   "title": "Smile plus",
+   "group": "People",
+   "lucide": "smile-plus",
+   "keywords": [
+    "add",
+    "reaction",
+    "emoji",
+    "happy"
+   ]
+  },
+  {
+   "name": "laugh",
+   "component": "LaughIcon",
+   "title": "Laugh",
+   "group": "People",
+   "lucide": "laugh",
+   "keywords": [
+    "happy",
+    "emoji",
+    "reaction",
+    "joy"
+   ]
+  },
+  {
+   "name": "shield-half",
+   "component": "ShieldHalfIcon",
+   "title": "Shield half",
+   "group": "Security",
+   "lucide": "shield-half",
+   "keywords": [
+    "partial",
+    "security",
+    "protection",
+    "role"
+   ]
+  },
+  {
+   "name": "shield-ellipsis",
+   "component": "ShieldEllipsisIcon",
+   "title": "Shield ellipsis",
+   "group": "Security",
+   "lucide": "shield-ellipsis",
+   "keywords": [
+    "pending",
+    "security",
+    "check",
+    "status"
+   ]
+  },
+  {
+   "name": "globe-lock",
+   "component": "GlobeLockIcon",
+   "title": "Globe lock",
+   "group": "Security",
+   "lucide": "globe-lock",
+   "keywords": [
+    "https",
+    "ssl",
+    "private",
+    "network",
+    "security"
+   ]
+  },
+  {
+   "name": "scan-qr-code",
+   "component": "ScanQrCodeIcon",
+   "title": "Scan qr code",
+   "group": "Security",
+   "lucide": "scan-qr-code",
+   "keywords": [
+    "camera",
+    "scan",
+    "qr",
+    "login",
+    "2fa"
+   ]
+  },
+  {
+   "name": "scan-text",
+   "component": "ScanTextIcon",
+   "title": "Scan text",
+   "group": "Text",
+   "lucide": "scan-text",
+   "keywords": [
+    "ocr",
+    "extract",
+    "read",
+    "document"
+   ]
+  },
+  {
+   "name": "badge",
+   "component": "BadgeIcon",
+   "title": "Badge",
+   "group": "Status",
+   "lucide": "badge",
+   "keywords": [
+    "seal",
+    "sticker",
+    "verification",
+    "ribbon"
+   ]
+  },
+  {
+   "name": "badge-plus",
+   "component": "BadgePlusIcon",
+   "title": "Badge plus",
+   "group": "Status",
+   "lucide": "badge-plus",
+   "keywords": [
+    "add",
+    "verified",
+    "tier",
+    "badge"
+   ]
+  },
+  {
+   "name": "badge-help",
+   "component": "BadgeHelpIcon",
+   "title": "Badge help",
+   "group": "Status",
+   "lucide": "badge-help",
+   "keywords": [
+    "support",
+    "faq",
+    "question",
+    "badge"
+   ]
+  },
+  {
+   "name": "octagon-x",
+   "component": "OctagonXIcon",
+   "title": "Octagon x",
+   "group": "Status",
+   "lucide": "octagon-x",
+   "keywords": [
+    "stop",
+    "error",
+    "block",
+    "danger"
+   ]
+  },
+  {
+   "name": "circle-ellipsis",
+   "component": "CircleEllipsisIcon",
+   "title": "Circle ellipsis",
+   "group": "Status",
+   "lucide": "circle-ellipsis",
+   "keywords": [
+    "more",
+    "menu",
+    "options",
+    "pending"
+   ]
+  },
+  {
+   "name": "chart-column-increasing",
+   "component": "ChartColumnIncreasingIcon",
+   "title": "Chart column increasing",
+   "group": "Data",
+   "lucide": "chart-column-increasing",
+   "keywords": [
+    "growth",
+    "revenue",
+    "metrics",
+    "bar"
+   ]
+  },
+  {
+   "name": "chart-column-decreasing",
+   "component": "ChartColumnDecreasingIcon",
+   "title": "Chart column decreasing",
+   "group": "Data",
+   "lucide": "chart-column-decreasing",
+   "keywords": [
+    "decline",
+    "drop",
+    "churn",
+    "bar"
+   ]
+  },
+  {
+   "name": "chart-column-stacked",
+   "component": "ChartColumnStackedIcon",
+   "title": "Chart column stacked",
+   "group": "Data",
+   "lucide": "chart-column-stacked",
+   "keywords": [
+    "breakdown",
+    "segments",
+    "stacked",
+    "bar"
+   ]
+  },
+  {
+   "name": "chart-bar-increasing",
+   "component": "ChartBarIncreasingIcon",
+   "title": "Chart bar increasing",
+   "group": "Data",
+   "lucide": "chart-bar-increasing",
+   "keywords": [
+    "horizontal",
+    "growth",
+    "ranking",
+    "bar"
+   ]
+  },
+  {
+   "name": "chart-bar-decreasing",
+   "component": "ChartBarDecreasingIcon",
+   "title": "Chart bar decreasing",
+   "group": "Data",
+   "lucide": "chart-bar-decreasing",
+   "keywords": [
+    "horizontal",
+    "funnel",
+    "drop",
+    "bar"
+   ]
+  },
+  {
+   "name": "trending-up-down",
+   "component": "TrendingUpDownIcon",
+   "title": "Trending up down",
+   "group": "Data",
+   "lucide": "trending-up-down",
+   "keywords": [
+    "volatile",
+    "market",
+    "compare",
+    "trend"
+   ]
+  },
+  {
+   "name": "file-chart-column",
+   "component": "FileChartColumnIcon",
+   "title": "File chart column",
+   "group": "Data",
+   "lucide": "file-chart-column",
+   "keywords": [
+    "report",
+    "analytics",
+    "export",
+    "csv"
+   ]
+  },
+  {
+   "name": "file-chart-line",
+   "component": "FileChartLineIcon",
+   "title": "File chart line",
+   "group": "Data",
+   "lucide": "file-chart-line",
+   "keywords": [
+    "trend",
+    "report",
+    "forecast",
+    "document"
+   ]
+  },
+  {
+   "name": "file-chart-pie",
+   "component": "FileChartPieIcon",
+   "title": "File chart pie",
+   "group": "Data",
+   "lucide": "file-chart-pie",
+   "keywords": [
+    "summary",
+    "breakdown",
+    "report",
+    "document"
+   ]
+  },
+  {
+   "name": "wallet-cards",
+   "component": "WalletCardsIcon",
+   "title": "Wallet cards",
+   "group": "Commerce",
+   "lucide": "wallet-cards",
+   "keywords": [
+    "payment",
+    "methods",
+    "cards",
+    "billing"
+   ]
+  },
+  {
+   "name": "circle-power",
+   "component": "CirclePowerIcon",
+   "title": "Circle power",
+   "group": "Status",
+   "lucide": "circle-power",
+   "keywords": [
+    "toggle",
+    "power",
+    "button",
+    "shutdown"
+   ]
+  },
+  {
+   "name": "currency",
+   "component": "CurrencyIcon",
+   "title": "Currency",
+   "group": "Commerce",
+   "lucide": "currency",
+   "keywords": [
+    "money",
+    "forex",
+    "exchange",
+    "generic",
+    "sign"
+   ]
+  },
+  {
+   "name": "package-minus",
+   "component": "PackageMinusIcon",
+   "title": "Package minus",
+   "group": "Commerce",
+   "lucide": "package-minus",
+   "keywords": [
+    "remove",
+    "dependency",
+    "uninstall",
+    "box"
+   ]
+  },
+  {
+   "name": "ticket-plus",
+   "component": "TicketPlusIcon",
+   "title": "Ticket plus",
+   "group": "Commerce",
+   "lucide": "ticket-plus",
+   "keywords": [
+    "create",
+    "issue",
+    "support",
+    "pass"
+   ]
+  },
+  {
+   "name": "ticket-x",
+   "component": "TicketXIcon",
+   "title": "Ticket x",
+   "group": "Commerce",
+   "lucide": "ticket-x",
+   "keywords": [
+    "cancel",
+    "close",
+    "issue",
+    "ticket"
+   ]
+  },
+  {
+   "name": "tickets",
+   "component": "TicketsIcon",
+   "title": "Tickets",
+   "group": "Commerce",
+   "lucide": "tickets",
+   "keywords": [
+    "passes",
+    "events",
+    "support",
+    "queue"
+   ]
+  },
+  {
+   "name": "calendar-search",
+   "component": "CalendarSearchIcon",
+   "title": "Calendar search",
+   "group": "Objects",
+   "lucide": "calendar-search",
+   "keywords": [
+    "find",
+    "date",
+    "schedule",
+    "lookup"
+   ]
+  },
+  {
+   "name": "calendar-sync",
+   "component": "CalendarSyncIcon",
+   "title": "Calendar sync",
+   "group": "Objects",
+   "lucide": "calendar-sync",
+   "keywords": [
+    "recurring",
+    "sync",
+    "events",
+    "schedule"
+   ]
+  },
+  {
+   "name": "calendar-cog",
+   "component": "CalendarCogIcon",
+   "title": "Calendar cog",
+   "group": "Objects",
+   "lucide": "calendar-cog",
+   "keywords": [
+    "schedule",
+    "settings",
+    "availability",
+    "calendar"
+   ]
+  },
+  {
+   "name": "calendar-minus",
+   "component": "CalendarMinusIcon",
+   "title": "Calendar minus",
+   "group": "Objects",
+   "lucide": "calendar-minus",
+   "keywords": [
+    "remove",
+    "event",
+    "cancel",
+    "date"
+   ]
+  },
+  {
+   "name": "timer-off",
+   "component": "TimerOffIcon",
+   "title": "Timer off",
+   "group": "Objects",
+   "lucide": "timer-off",
+   "keywords": [
+    "stop",
+    "stopwatch",
+    "cancel",
+    "countdown"
+   ]
+  },
+  {
+   "name": "timer-reset",
+   "component": "TimerResetIcon",
+   "title": "Timer reset",
+   "group": "Objects",
+   "lucide": "timer-reset",
+   "keywords": [
+    "restart",
+    "stopwatch",
+    "countdown",
+    "reset"
+   ]
   }
  ]
 }

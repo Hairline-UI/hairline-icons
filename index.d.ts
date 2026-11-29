@@ -1611,3 +1611,103 @@ export declare const SaveOffIcon: (props: IconProps) => JSX.Element;
 export declare const CopyrightIcon: (props: IconProps) => JSX.Element;
 /** Equal not */
 export declare const EqualNotIcon: (props: IconProps) => JSX.Element;
+/** Mail minus */
+export declare const MailMinusIcon: (props: IconProps) => JSX.Element;
+/** Mail question */
+export declare const MailQuestionIcon: (props: IconProps) => JSX.Element;
+/** Mailbox */
+export declare const MailboxIcon: (props: IconProps) => JSX.Element;
+/** Mails */
+export declare const MailsIcon: (props: IconProps) => JSX.Element;
+/** Bell minus */
+export declare const BellMinusIcon: (props: IconProps) => JSX.Element;
+/** Message square more */
+export declare const MessageSquareMoreIcon: (props: IconProps) => JSX.Element;
+/** Message square dot */
+export declare const MessageSquareDotIcon: (props: IconProps) => JSX.Element;
+/** Message square x */
+export declare const MessageSquareXIcon: (props: IconProps) => JSX.Element;
+/** Message square warning */
+export declare const MessageSquareWarningIcon: (props: IconProps) => JSX.Element;
+/** Message square heart */
+export declare const MessageSquareHeartIcon: (props: IconProps) => JSX.Element;
+/** Message square reply */
+export declare const MessageSquareReplyIcon: (props: IconProps) => JSX.Element;
+/** Message square share */
+export declare const MessageSquareShareIcon: (props: IconProps) => JSX.Element;
+/** Message circle code */
+export declare const MessageCircleCodeIcon: (props: IconProps) => JSX.Element;
+/** Message circle heart */
+export declare const MessageCircleHeartIcon: (props: IconProps) => JSX.Element;
+/** User round cog */
+export declare const UserRoundCogIcon: (props: IconProps) => JSX.Element;
+/** User round pen */
+export declare const UserRoundPenIcon: (props: IconProps) => JSX.Element;
+/** Smile plus */
+export declare const SmilePlusIcon: (props: IconProps) => JSX.Element;
+/** Laugh */
+export declare const LaughIcon: (props: IconProps) => JSX.Element;
+/** Shield half */
+export declare const ShieldHalfIcon: (props: IconProps) => JSX.Element;
+/** Shield ellipsis */
+export declare const ShieldEllipsisIcon: (props: IconProps) => JSX.Element;
+/** Globe lock */
+export declare const GlobeLockIcon: (props: IconProps) => JSX.Element;
+/** Scan qr code */
+export declare const ScanQrCodeIcon: (props: IconProps) => JSX.Element;
+/** Scan text */
+export declare const ScanTextIcon: (props: IconProps) => JSX.Element;
+/** Badge */
+export declare const BadgeIcon: (props: IconProps) => JSX.Element;
+/** Badge plus */
+export declare const BadgePlusIcon: (props: IconProps) => JSX.Element;
+/** Badge help */
+export declare const BadgeHelpIcon: (props: IconProps) => JSX.Element;
+/** Octagon x */
+export declare const OctagonXIcon: (props: IconProps) => JSX.Element;
+/** Circle ellipsis */
+export declare const CircleEllipsisIcon: (props: IconProps) => JSX.Element;
+/** Chart column increasing */
+export declare const ChartColumnIncreasingIcon: (props: IconProps) => JSX.Element;
+/** Chart column decreasing */
+export declare const ChartColumnDecreasingIcon: (props: IconProps) => JSX.Element;
+/** Chart column stacked */
+export declare const ChartColumnStackedIcon: (props: IconProps) => JSX.Element;
+/** Chart bar increasing */
+export declare const ChartBarIncreasingIcon: (props: IconProps) => JSX.Element;
+/** Chart bar decreasing */
+export declare const ChartBarDecreasingIcon: (props: IconProps) => JSX.Element;
+/** Trending up down */
+export declare const TrendingUpDownIcon: (props: IconProps) => JSX.Element;
+/** File chart column */
+export declare const FileChartColumnIcon: (props: IconProps) => JSX.Element;
+/** File chart line */
+export declare const FileChartLineIcon: (props: IconProps) => JSX.Element;
+/** File chart pie */
+export declare const FileChartPieIcon: (props: IconProps) => JSX.Element;
+/** Wallet cards */
+export declare const WalletCardsIcon: (props: IconProps) => JSX.Element;
+/** Circle power */
+export declare const CirclePowerIcon: (props: IconProps) => JSX.Element;
+/** Currency */
+export declare const CurrencyIcon: (props: IconProps) => JSX.Element;
+/** Package minus */
+export declare const PackageMinusIcon: (props: IconProps) => JSX.Element;
+/** Ticket plus */
+export declare const TicketPlusIcon: (props: IconProps) => JSX.Element;
+/** Ticket x */
+export declare const TicketXIcon: (props: IconProps) => JSX.Element;
+/** Tickets */
+export declare const TicketsIcon: (props: IconProps) => JSX.Element;
+/** Calendar search */
+export declare const CalendarSearchIcon: (props: IconProps) => JSX.Element;
+/** Calendar sync */
+export declare const CalendarSyncIcon: (props: IconProps) => JSX.Element;
+/** Calendar cog */
+export declare const CalendarCogIcon: (props: IconProps) => JSX.Element;
+/** Calendar minus */
+export declare const CalendarMinusIcon: (props: IconProps) => JSX.Element;
+/** Timer off */
+export declare const TimerOffIcon: (props: IconProps) => JSX.Element;
+/** Timer reset */
+export declare const TimerResetIcon: (props: IconProps) => JSX.Element;
