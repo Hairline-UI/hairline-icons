@@ -2591,7 +2591,8 @@
    "lucide": "battery",
    "keywords": [
     "power",
-    "charge"
+    "charge",
+    "battery-low"
    ]
   },
   {
@@ -4009,7 +4010,10 @@
    "keywords": [
     "strength",
     "network",
-    "bars"
+    "bars",
+    "signal-high",
+    "signal-medium",
+    "signal-low"
    ]
   },
   {
@@ -7734,6 +7738,788 @@
     "404",
     "stealth",
     "incognito"
+   ]
+  },
+  {
+   "name": "panel-top-open",
+   "component": "PanelTopOpenIcon",
+   "title": "Panel top open",
+   "group": "Interface",
+   "lucide": "panel-top-open",
+   "keywords": [
+    "expand",
+    "header",
+    "show",
+    "topbar"
+   ]
+  },
+  {
+   "name": "panel-bottom-open",
+   "component": "PanelBottomOpenIcon",
+   "title": "Panel bottom open",
+   "group": "Interface",
+   "lucide": "panel-bottom-open",
+   "keywords": [
+    "expand",
+    "drawer",
+    "show",
+    "footer"
+   ]
+  },
+  {
+   "name": "arrow-left-from-line",
+   "component": "ArrowLeftFromLineIcon",
+   "title": "Arrow left from line",
+   "group": "Arrows",
+   "lucide": "arrow-left-from-line",
+   "keywords": [
+    "outdent",
+    "back",
+    "export"
+   ]
+  },
+  {
+   "name": "arrow-left-to-line",
+   "component": "ArrowLeftToLineIcon",
+   "title": "Arrow left to line",
+   "group": "Arrows",
+   "lucide": "arrow-left-to-line",
+   "keywords": [
+    "start",
+    "home",
+    "beginning"
+   ]
+  },
+  {
+   "name": "arrow-up-to-line",
+   "component": "ArrowUpToLineIcon",
+   "title": "Arrow up to line",
+   "group": "Arrows",
+   "lucide": "arrow-up-to-line",
+   "keywords": [
+    "top",
+    "scroll",
+    "back",
+    "to"
+   ]
+  },
+  {
+   "name": "arrow-down-from-line",
+   "component": "ArrowDownFromLineIcon",
+   "title": "Arrow down from line",
+   "group": "Arrows",
+   "lucide": "arrow-down-from-line",
+   "keywords": [
+    "drop",
+    "descend",
+    "start"
+   ]
+  },
+  {
+   "name": "square-x",
+   "component": "SquareXIcon",
+   "title": "Square x",
+   "group": "Interface",
+   "lucide": "square-x",
+   "keywords": [
+    "close",
+    "cancel",
+    "checkbox",
+    "box"
+   ]
+  },
+  {
+   "name": "square-plus",
+   "component": "SquarePlusIcon",
+   "title": "Square plus",
+   "group": "Interface",
+   "lucide": "square-plus",
+   "keywords": [
+    "add",
+    "new",
+    "create",
+    "box"
+   ]
+  },
+  {
+   "name": "square-minus",
+   "component": "SquareMinusIcon",
+   "title": "Square minus",
+   "group": "Interface",
+   "lucide": "square-minus",
+   "keywords": [
+    "indeterminate",
+    "collapse",
+    "remove",
+    "box"
+   ]
+  },
+  {
+   "name": "sliders-vertical",
+   "component": "SlidersVerticalIcon",
+   "title": "Sliders vertical",
+   "group": "Interface",
+   "lucide": "sliders-vertical",
+   "keywords": [
+    "equalizer",
+    "levels",
+    "controls",
+    "filter"
+   ]
+  },
+  {
+   "name": "reply-all",
+   "component": "ReplyAllIcon",
+   "title": "Reply all",
+   "group": "Communication",
+   "lucide": "reply-all",
+   "keywords": [
+    "answer",
+    "group",
+    "email",
+    "thread"
+   ]
+  },
+  {
+   "name": "voicemail",
+   "component": "VoicemailIcon",
+   "title": "Voicemail",
+   "group": "Communication",
+   "lucide": "voicemail",
+   "keywords": [
+    "message",
+    "recording",
+    "phone",
+    "inbox"
+   ]
+  },
+  {
+   "name": "message-circle-plus",
+   "component": "MessageCirclePlusIcon",
+   "title": "Message circle plus",
+   "group": "Communication",
+   "lucide": "message-circle-plus",
+   "keywords": [
+    "new",
+    "chat",
+    "dm",
+    "start"
+   ]
+  },
+  {
+   "name": "message-circle-x",
+   "component": "MessageCircleXIcon",
+   "title": "Message circle x",
+   "group": "Communication",
+   "lucide": "message-circle-x",
+   "keywords": [
+    "close",
+    "dismiss",
+    "chat"
+   ]
+  },
+  {
+   "name": "message-circle-off",
+   "component": "MessageCircleOffIcon",
+   "title": "Message circle off",
+   "group": "Communication",
+   "lucide": "message-circle-off",
+   "keywords": [
+    "disable",
+    "comments",
+    "mute",
+    "chat"
+   ]
+  },
+  {
+   "name": "megaphone-off",
+   "component": "MegaphoneOffIcon",
+   "title": "Megaphone off",
+   "group": "Communication",
+   "lucide": "megaphone-off",
+   "keywords": [
+    "mute",
+    "silence",
+    "announcements"
+   ]
+  },
+  {
+   "name": "eye-closed",
+   "component": "EyeClosedIcon",
+   "title": "Eye closed",
+   "group": "Actions",
+   "lucide": "eye-closed",
+   "keywords": [
+    "hidden",
+    "password",
+    "secret",
+    "blind"
+   ]
+  },
+  {
+   "name": "shield-minus",
+   "component": "ShieldMinusIcon",
+   "title": "Shield minus",
+   "group": "Security",
+   "lucide": "shield-minus",
+   "keywords": [
+    "remove",
+    "security",
+    "unprotect"
+   ]
+  },
+  {
+   "name": "shield-ban",
+   "component": "ShieldBanIcon",
+   "title": "Shield ban",
+   "group": "Security",
+   "lucide": "shield-ban",
+   "keywords": [
+    "block",
+    "security",
+    "forbidden",
+    "firewall"
+   ]
+  },
+  {
+   "name": "scan-barcode",
+   "component": "ScanBarcodeIcon",
+   "title": "Scan barcode",
+   "group": "Security",
+   "lucide": "scan-barcode",
+   "keywords": [
+    "barcode",
+    "sku",
+    "product",
+    "scanner"
+   ]
+  },
+  {
+   "name": "file-diff",
+   "component": "FileDiffIcon",
+   "title": "File diff",
+   "group": "Files",
+   "lucide": "file-diff",
+   "keywords": [
+    "changes",
+    "patch",
+    "compare",
+    "git",
+    "document"
+   ]
+  },
+  {
+   "name": "file-pen",
+   "component": "FilePenIcon",
+   "title": "File pen",
+   "group": "Files",
+   "lucide": "file-pen",
+   "keywords": [
+    "edit",
+    "document",
+    "rename",
+    "write"
+   ]
+  },
+  {
+   "name": "file-clock",
+   "component": "FileClockIcon",
+   "title": "File clock",
+   "group": "Files",
+   "lucide": "file-clock",
+   "keywords": [
+    "history",
+    "recent",
+    "versions",
+    "document"
+   ]
+  },
+  {
+   "name": "folder-output",
+   "component": "FolderOutputIcon",
+   "title": "Folder output",
+   "group": "Files",
+   "lucide": "folder-output",
+   "keywords": [
+    "export",
+    "move",
+    "out",
+    "directory"
+   ]
+  },
+  {
+   "name": "folder-code",
+   "component": "FolderCodeIcon",
+   "title": "Folder code",
+   "group": "Files",
+   "lucide": "folder-code",
+   "keywords": [
+    "repo",
+    "source",
+    "project",
+    "directory"
+   ]
+  },
+  {
+   "name": "archive-x",
+   "component": "ArchiveXIcon",
+   "title": "Archive x",
+   "group": "Files",
+   "lucide": "archive-x",
+   "keywords": [
+    "delete",
+    "clear",
+    "purge",
+    "archive"
+   ]
+  },
+  {
+   "name": "clipboard-copy",
+   "component": "ClipboardCopyIcon",
+   "title": "Clipboard copy",
+   "group": "Files",
+   "lucide": "clipboard-copy",
+   "keywords": [
+    "copy",
+    "export",
+    "duplicate"
+   ]
+  },
+  {
+   "name": "clipboard-x",
+   "component": "ClipboardXIcon",
+   "title": "Clipboard x",
+   "group": "Files",
+   "lucide": "clipboard-x",
+   "keywords": [
+    "clear",
+    "cancel",
+    "failed",
+    "clipboard"
+   ]
+  },
+  {
+   "name": "text-search",
+   "component": "TextSearchIcon",
+   "title": "Text search",
+   "group": "Text",
+   "lucide": "text-search",
+   "keywords": [
+    "find",
+    "in",
+    "page",
+    "lookup",
+    "search"
+   ]
+  },
+  {
+   "name": "list-plus",
+   "component": "ListPlusIcon",
+   "title": "List plus",
+   "group": "Text",
+   "lucide": "list-plus",
+   "keywords": [
+    "add",
+    "to",
+    "queue",
+    "playlist",
+    "append"
+   ]
+  },
+  {
+   "name": "list-x",
+   "component": "ListXIcon",
+   "title": "List x",
+   "group": "Text",
+   "lucide": "list-x",
+   "keywords": [
+    "clear",
+    "queue",
+    "remove",
+    "list"
+   ]
+  },
+  {
+   "name": "circle-user",
+   "component": "CircleUserIcon",
+   "title": "Circle user",
+   "group": "People",
+   "lucide": "circle-user",
+   "keywords": [
+    "avatar",
+    "profile",
+    "account",
+    "person"
+   ]
+  },
+  {
+   "name": "square-user",
+   "component": "SquareUserIcon",
+   "title": "Square user",
+   "group": "People",
+   "lucide": "square-user",
+   "keywords": [
+    "avatar",
+    "profile",
+    "badge",
+    "account"
+   ]
+  },
+  {
+   "name": "bot-off",
+   "component": "BotOffIcon",
+   "title": "Bot off",
+   "group": "AI",
+   "lucide": "bot-off",
+   "keywords": [
+    "disable",
+    "ai",
+    "no",
+    "bot",
+    "automation",
+    "off"
+   ]
+  },
+  {
+   "name": "message-square-code",
+   "component": "MessageSquareCodeIcon",
+   "title": "Message square code",
+   "group": "AI",
+   "lucide": "message-square-code",
+   "keywords": [
+    "ai",
+    "code",
+    "chat",
+    "snippet"
+   ]
+  },
+  {
+   "name": "diff",
+   "component": "DiffIcon",
+   "title": "Diff",
+   "group": "Development",
+   "lucide": "diff",
+   "keywords": [
+    "plus",
+    "minus",
+    "compare",
+    "changes",
+    "git"
+   ]
+  },
+  {
+   "name": "option",
+   "component": "OptionIcon",
+   "title": "Option",
+   "group": "Development",
+   "lucide": "option",
+   "keywords": [
+    "alt",
+    "mac",
+    "shortcut",
+    "modifier",
+    "key"
+   ]
+  },
+  {
+   "name": "cloud-alert",
+   "component": "CloudAlertIcon",
+   "title": "Cloud alert",
+   "group": "Data",
+   "lucide": "cloud-alert",
+   "keywords": [
+    "sync",
+    "error",
+    "outage",
+    "warning",
+    "cloud"
+   ]
+  },
+  {
+   "name": "hard-drive-download",
+   "component": "HardDriveDownloadIcon",
+   "title": "Hard drive download",
+   "group": "Devices",
+   "lucide": "hard-drive-download",
+   "keywords": [
+    "save",
+    "local",
+    "backup",
+    "disk"
+   ]
+  },
+  {
+   "name": "hard-drive-upload",
+   "component": "HardDriveUploadIcon",
+   "title": "Hard drive upload",
+   "group": "Devices",
+   "lucide": "hard-drive-upload",
+   "keywords": [
+    "restore",
+    "upload",
+    "disk"
+   ]
+  },
+  {
+   "name": "cloudy",
+   "component": "CloudyIcon",
+   "title": "Cloudy",
+   "group": "Nature",
+   "lucide": "cloudy",
+   "keywords": [
+    "overcast",
+    "clouds",
+    "weather",
+    "sky"
+   ]
+  },
+  {
+   "name": "battery-medium",
+   "component": "BatteryMediumIcon",
+   "title": "Battery medium",
+   "group": "Devices",
+   "lucide": "battery-medium",
+   "keywords": [
+    "half",
+    "charge",
+    "power",
+    "battery"
+   ]
+  },
+  {
+   "name": "bluetooth-off",
+   "component": "BluetoothOffIcon",
+   "title": "Bluetooth off",
+   "group": "Devices",
+   "lucide": "bluetooth-off",
+   "keywords": [
+    "disconnected",
+    "wireless",
+    "off"
+   ]
+  },
+  {
+   "name": "airplay",
+   "component": "AirplayIcon",
+   "title": "Airplay",
+   "group": "Media",
+   "lucide": "airplay",
+   "keywords": [
+    "stream",
+    "mirror",
+    "screen",
+    "cast"
+   ]
+  },
+  {
+   "name": "package-plus",
+   "component": "PackagePlusIcon",
+   "title": "Package plus",
+   "group": "Commerce",
+   "lucide": "package-plus",
+   "keywords": [
+    "add",
+    "order",
+    "new",
+    "shipment",
+    "parcel"
+   ]
+  },
+  {
+   "name": "package-x",
+   "component": "PackageXIcon",
+   "title": "Package x",
+   "group": "Commerce",
+   "lucide": "package-x",
+   "keywords": [
+    "cancel",
+    "return",
+    "order",
+    "shipment"
+   ]
+  },
+  {
+   "name": "package-search",
+   "component": "PackageSearchIcon",
+   "title": "Package search",
+   "group": "Commerce",
+   "lucide": "package-search",
+   "keywords": [
+    "track",
+    "order",
+    "lookup",
+    "shipment"
+   ]
+  },
+  {
+   "name": "ticket-check",
+   "component": "TicketCheckIcon",
+   "title": "Ticket check",
+   "group": "Commerce",
+   "lucide": "ticket-check",
+   "keywords": [
+    "valid",
+    "pass",
+    "confirmed",
+    "entry"
+   ]
+  },
+  {
+   "name": "frame",
+   "component": "FrameIcon",
+   "title": "Frame",
+   "group": "Design",
+   "lucide": "frame",
+   "keywords": [
+    "artboard",
+    "figma",
+    "layout",
+    "bounds"
+   ]
+  },
+  {
+   "name": "spline",
+   "component": "SplineIcon",
+   "title": "Spline",
+   "group": "Design",
+   "lucide": "spline",
+   "keywords": [
+    "bezier",
+    "curve",
+    "vector",
+    "path"
+   ]
+  },
+  {
+   "name": "swatch-book",
+   "component": "SwatchBookIcon",
+   "title": "Swatch book",
+   "group": "Design",
+   "lucide": "swatch-book",
+   "keywords": [
+    "colors",
+    "palette",
+    "theme",
+    "samples"
+   ]
+  },
+  {
+   "name": "scaling",
+   "component": "ScalingIcon",
+   "title": "Scaling",
+   "group": "Design",
+   "lucide": "scaling",
+   "keywords": [
+    "resize",
+    "transform",
+    "scale",
+    "dimensions"
+   ]
+  },
+  {
+   "name": "briefcase-medical",
+   "component": "BriefcaseMedicalIcon",
+   "title": "Briefcase medical",
+   "group": "Health",
+   "lucide": "briefcase-medical",
+   "keywords": [
+    "first",
+    "aid",
+    "kit",
+    "health",
+    "doctor"
+   ]
+  },
+  {
+   "name": "pill-bottle",
+   "component": "PillBottleIcon",
+   "title": "Pill bottle",
+   "group": "Health",
+   "lucide": "pill-bottle",
+   "keywords": [
+    "prescription",
+    "pharmacy",
+    "medicine",
+    "health"
+   ]
+  },
+  {
+   "name": "microscope",
+   "component": "MicroscopeIcon",
+   "title": "Microscope",
+   "group": "Health",
+   "lucide": "microscope",
+   "keywords": [
+    "lab",
+    "science",
+    "research",
+    "biology"
+   ]
+  },
+  {
+   "name": "gavel",
+   "component": "GavelIcon",
+   "title": "Gavel",
+   "group": "Objects",
+   "lucide": "gavel",
+   "keywords": [
+    "law",
+    "legal",
+    "judge",
+    "court",
+    "auction"
+   ]
+  },
+  {
+   "name": "door-closed",
+   "component": "DoorClosedIcon",
+   "title": "Door closed",
+   "group": "Objects",
+   "lucide": "door-closed",
+   "keywords": [
+    "private",
+    "locked",
+    "room",
+    "entrance"
+   ]
+  },
+  {
+   "name": "calendar-off",
+   "component": "CalendarOffIcon",
+   "title": "Calendar off",
+   "group": "Objects",
+   "lucide": "calendar-off",
+   "keywords": [
+    "unavailable",
+    "blocked",
+    "no",
+    "dates"
+   ]
+  },
+  {
+   "name": "book-marked",
+   "component": "BookMarkedIcon",
+   "title": "Book marked",
+   "group": "Objects",
+   "lucide": "book-marked",
+   "keywords": [
+    "saved",
+    "docs",
+    "bookmark",
+    "guide"
+   ]
+  },
+  {
+   "name": "drumstick",
+   "component": "DrumstickIcon",
+   "title": "Drumstick",
+   "group": "Objects",
+   "lucide": "drumstick",
+   "keywords": [
+    "chicken",
+    "meat",
+    "food",
+    "meal"
    ]
   }
  ]
