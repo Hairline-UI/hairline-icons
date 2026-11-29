@@ -10540,6 +10540,668 @@
     "countdown",
     "reset"
    ]
+  },
+  {
+   "name": "screen-share",
+   "component": "ScreenShareIcon",
+   "title": "Screen share",
+   "group": "Media",
+   "lucide": "screen-share",
+   "keywords": [
+    "present",
+    "cast",
+    "mirror",
+    "meeting",
+    "display"
+   ]
+  },
+  {
+   "name": "screen-share-off",
+   "component": "ScreenShareOffIcon",
+   "title": "Screen share off",
+   "group": "Media",
+   "lucide": "screen-share-off",
+   "keywords": [
+    "stop",
+    "presenting",
+    "unshare",
+    "display"
+   ]
+  },
+  {
+   "name": "monitor-check",
+   "component": "MonitorCheckIcon",
+   "title": "Monitor check",
+   "group": "Devices",
+   "lucide": "monitor-check",
+   "keywords": [
+    "display",
+    "connected",
+    "verified",
+    "screen"
+   ]
+  },
+  {
+   "name": "monitor-off",
+   "component": "MonitorOffIcon",
+   "title": "Monitor off",
+   "group": "Devices",
+   "lucide": "monitor-off",
+   "keywords": [
+    "disable",
+    "display",
+    "sleep",
+    "screen"
+   ]
+  },
+  {
+   "name": "monitor-play",
+   "component": "MonitorPlayIcon",
+   "title": "Monitor play",
+   "group": "Media",
+   "lucide": "monitor-play",
+   "keywords": [
+    "stream",
+    "watch",
+    "video",
+    "screen"
+   ]
+  },
+  {
+   "name": "monitor-cog",
+   "component": "MonitorCogIcon",
+   "title": "Monitor cog",
+   "group": "Devices",
+   "lucide": "monitor-cog",
+   "keywords": [
+    "display",
+    "settings",
+    "resolution",
+    "screen"
+   ]
+  },
+  {
+   "name": "headphone-off",
+   "component": "HeadphoneOffIcon",
+   "title": "Headphone off",
+   "group": "Devices",
+   "lucide": "headphone-off",
+   "keywords": [
+    "mute",
+    "deafen",
+    "audio",
+    "off"
+   ]
+  },
+  {
+   "name": "captions-off",
+   "component": "CaptionsOffIcon",
+   "title": "Captions off",
+   "group": "Media",
+   "lucide": "captions-off",
+   "keywords": [
+    "hide",
+    "subtitles",
+    "cc",
+    "off"
+   ]
+  },
+  {
+   "name": "audio-waveform",
+   "component": "AudioWaveformIcon",
+   "title": "Audio waveform",
+   "group": "Media",
+   "lucide": "audio-waveform",
+   "keywords": [
+    "voice",
+    "sound",
+    "recording",
+    "podcast"
+   ]
+  },
+  {
+   "name": "switch-camera",
+   "component": "SwitchCameraIcon",
+   "title": "Switch camera",
+   "group": "Media",
+   "lucide": "switch-camera",
+   "keywords": [
+    "flip",
+    "selfie",
+    "front",
+    "rear",
+    "photo"
+   ]
+  },
+  {
+   "name": "aperture",
+   "component": "ApertureIcon",
+   "title": "Aperture",
+   "group": "Media",
+   "lucide": "aperture",
+   "keywords": [
+    "shutter",
+    "lens",
+    "focus",
+    "photography"
+   ]
+  },
+  {
+   "name": "image-down",
+   "component": "ImageDownIcon",
+   "title": "Image down",
+   "group": "Media",
+   "lucide": "image-down",
+   "keywords": [
+    "download",
+    "photo",
+    "save",
+    "picture"
+   ]
+  },
+  {
+   "name": "image-play",
+   "component": "ImagePlayIcon",
+   "title": "Image play",
+   "group": "Media",
+   "lucide": "image-play",
+   "keywords": [
+    "video",
+    "thumbnail",
+    "gif",
+    "media"
+   ]
+  },
+  {
+   "name": "gallery-horizontal",
+   "component": "GalleryHorizontalIcon",
+   "title": "Gallery horizontal",
+   "group": "Interface",
+   "lucide": "gallery-horizontal",
+   "keywords": [
+    "carousel",
+    "slider",
+    "cards",
+    "swipe"
+   ]
+  },
+  {
+   "name": "step-back",
+   "component": "StepBackIcon",
+   "title": "Step back",
+   "group": "Media",
+   "lucide": "step-back",
+   "keywords": [
+    "previous",
+    "frame",
+    "rewind",
+    "step",
+    "media"
+   ]
+  },
+  {
+   "name": "step-forward",
+   "component": "StepForwardIcon",
+   "title": "Step forward",
+   "group": "Media",
+   "lucide": "step-forward",
+   "keywords": [
+    "next",
+    "frame",
+    "advance",
+    "step",
+    "media"
+   ]
+  },
+  {
+   "name": "gallery-thumbnails",
+   "component": "GalleryThumbnailsIcon",
+   "title": "Gallery thumbnails",
+   "group": "Interface",
+   "lucide": "gallery-thumbnails",
+   "keywords": [
+    "filmstrip",
+    "preview",
+    "media",
+    "gallery"
+   ]
+  },
+  {
+   "name": "smartphone-charging",
+   "component": "SmartphoneChargingIcon",
+   "title": "Smartphone charging",
+   "group": "Devices",
+   "lucide": "smartphone-charging",
+   "keywords": [
+    "mobile",
+    "battery",
+    "power",
+    "phone"
+   ]
+  },
+  {
+   "name": "smartphone-nfc",
+   "component": "SmartphoneNfcIcon",
+   "title": "Smartphone nfc",
+   "group": "Devices",
+   "lucide": "smartphone-nfc",
+   "keywords": [
+    "contactless",
+    "tap",
+    "pay",
+    "mobile"
+   ]
+  },
+  {
+   "name": "tablet-smartphone",
+   "component": "TabletSmartphoneIcon",
+   "title": "Tablet smartphone",
+   "group": "Devices",
+   "lucide": "tablet-smartphone",
+   "keywords": [
+    "responsive",
+    "devices",
+    "cross",
+    "platform"
+   ]
+  },
+  {
+   "name": "vibrate",
+   "component": "VibrateIcon",
+   "title": "Vibrate",
+   "group": "Devices",
+   "lucide": "vibrate",
+   "keywords": [
+    "haptic",
+    "buzz",
+    "ring",
+    "mobile"
+   ]
+  },
+  {
+   "name": "vibrate-off",
+   "component": "VibrateOffIcon",
+   "title": "Vibrate off",
+   "group": "Devices",
+   "lucide": "vibrate-off",
+   "keywords": [
+    "silent",
+    "no",
+    "haptic",
+    "mobile"
+   ]
+  },
+  {
+   "name": "bluetooth-connected",
+   "component": "BluetoothConnectedIcon",
+   "title": "Bluetooth connected",
+   "group": "Devices",
+   "lucide": "bluetooth-connected",
+   "keywords": [
+    "paired",
+    "wireless",
+    "device"
+   ]
+  },
+  {
+   "name": "battery-plus",
+   "component": "BatteryPlusIcon",
+   "title": "Battery plus",
+   "group": "Devices",
+   "lucide": "battery-plus",
+   "keywords": [
+    "extra",
+    "charge",
+    "boost",
+    "power"
+   ]
+  },
+  {
+   "name": "lasso",
+   "component": "LassoIcon",
+   "title": "Lasso",
+   "group": "Design",
+   "lucide": "lasso",
+   "keywords": [
+    "freeform",
+    "select",
+    "tool",
+    "design"
+   ]
+  },
+  {
+   "name": "brush",
+   "component": "BrushIcon",
+   "title": "Brush",
+   "group": "Design",
+   "lucide": "brush",
+   "keywords": [
+    "paint",
+    "draw",
+    "stroke",
+    "art",
+    "design"
+   ]
+  },
+  {
+   "name": "paint-roller",
+   "component": "PaintRollerIcon",
+   "title": "Paint roller",
+   "group": "Design",
+   "lucide": "paint-roller",
+   "keywords": [
+    "theme",
+    "fill",
+    "style",
+    "coat",
+    "design"
+   ]
+  },
+  {
+   "name": "pencil-ruler",
+   "component": "PencilRulerIcon",
+   "title": "Pencil ruler",
+   "group": "Design",
+   "lucide": "pencil-ruler",
+   "keywords": [
+    "design",
+    "measure",
+    "draft",
+    "architect"
+   ]
+  },
+  {
+   "name": "group",
+   "component": "GroupIcon",
+   "title": "Group",
+   "group": "Design",
+   "lucide": "group",
+   "keywords": [
+    "select",
+    "combine",
+    "objects",
+    "frame",
+    "design"
+   ]
+  },
+  {
+   "name": "ungroup",
+   "component": "UngroupIcon",
+   "title": "Ungroup",
+   "group": "Design",
+   "lucide": "ungroup",
+   "keywords": [
+    "separate",
+    "break",
+    "apart",
+    "objects",
+    "design"
+   ]
+  },
+  {
+   "name": "combine",
+   "component": "CombineIcon",
+   "title": "Combine",
+   "group": "Design",
+   "lucide": "combine",
+   "keywords": [
+    "merge",
+    "union",
+    "boolean",
+    "shapes"
+   ]
+  },
+  {
+   "name": "align-start-horizontal",
+   "component": "AlignStartHorizontalIcon",
+   "title": "Align start horizontal",
+   "group": "Design",
+   "lucide": "align-start-horizontal",
+   "keywords": [
+    "align",
+    "top",
+    "layout",
+    "design"
+   ]
+  },
+  {
+   "name": "align-center-horizontal",
+   "component": "AlignCenterHorizontalIcon",
+   "title": "Align center horizontal",
+   "group": "Design",
+   "lucide": "align-center-horizontal",
+   "keywords": [
+    "align",
+    "middle",
+    "layout",
+    "design"
+   ]
+  },
+  {
+   "name": "align-end-horizontal",
+   "component": "AlignEndHorizontalIcon",
+   "title": "Align end horizontal",
+   "group": "Design",
+   "lucide": "align-end-horizontal",
+   "keywords": [
+    "align",
+    "bottom",
+    "layout",
+    "design"
+   ]
+  },
+  {
+   "name": "align-start-vertical",
+   "component": "AlignStartVerticalIcon",
+   "title": "Align start vertical",
+   "group": "Design",
+   "lucide": "align-start-vertical",
+   "keywords": [
+    "align",
+    "left",
+    "layout",
+    "design"
+   ]
+  },
+  {
+   "name": "align-center-vertical",
+   "component": "AlignCenterVerticalIcon",
+   "title": "Align center vertical",
+   "group": "Design",
+   "lucide": "align-center-vertical",
+   "keywords": [
+    "align",
+    "center",
+    "layout",
+    "design"
+   ]
+  },
+  {
+   "name": "align-end-vertical",
+   "component": "AlignEndVerticalIcon",
+   "title": "Align end vertical",
+   "group": "Design",
+   "lucide": "align-end-vertical",
+   "keywords": [
+    "align",
+    "right",
+    "layout",
+    "design"
+   ]
+  },
+  {
+   "name": "heart-crack",
+   "component": "HeartCrackIcon",
+   "title": "Heart crack",
+   "group": "Objects",
+   "lucide": "heart-crack",
+   "keywords": [
+    "heartbreak",
+    "unfollow",
+    "broken",
+    "love"
+   ]
+  },
+  {
+   "name": "house-wifi",
+   "component": "HouseWifiIcon",
+   "title": "House wifi",
+   "group": "Navigation",
+   "lucide": "house-wifi",
+   "keywords": [
+    "smart",
+    "home",
+    "internet",
+    "router"
+   ]
+  },
+  {
+   "name": "house-plus",
+   "component": "HousePlusIcon",
+   "title": "House plus",
+   "group": "Navigation",
+   "lucide": "house-plus",
+   "keywords": [
+    "add",
+    "property",
+    "new",
+    "home",
+    "listing"
+   ]
+  },
+  {
+   "name": "map-pin-check",
+   "component": "MapPinCheckIcon",
+   "title": "Map pin check",
+   "group": "Navigation",
+   "lucide": "map-pin-check",
+   "keywords": [
+    "checkin",
+    "arrived",
+    "verified",
+    "location"
+   ]
+  },
+  {
+   "name": "map-pin-x",
+   "component": "MapPinXIcon",
+   "title": "Map pin x",
+   "group": "Navigation",
+   "lucide": "map-pin-x",
+   "keywords": [
+    "remove",
+    "pin",
+    "delete",
+    "location"
+   ]
+  },
+  {
+   "name": "map-pin-house",
+   "component": "MapPinHouseIcon",
+   "title": "Map pin house",
+   "group": "Navigation",
+   "lucide": "map-pin-house",
+   "keywords": [
+    "home",
+    "address",
+    "location",
+    "pin"
+   ]
+  },
+  {
+   "name": "locate-off",
+   "component": "LocateOffIcon",
+   "title": "Locate off",
+   "group": "Navigation",
+   "lucide": "locate-off",
+   "keywords": [
+    "gps",
+    "disabled",
+    "no",
+    "location",
+    "tracking"
+   ]
+  },
+  {
+   "name": "waypoints",
+   "component": "WaypointsIcon",
+   "title": "Waypoints",
+   "group": "Navigation",
+   "lucide": "waypoints",
+   "keywords": [
+    "route",
+    "path",
+    "network",
+    "nodes",
+    "graph"
+   ]
+  },
+  {
+   "name": "cloud-moon",
+   "component": "CloudMoonIcon",
+   "title": "Cloud moon",
+   "group": "Nature",
+   "lucide": "cloud-moon",
+   "keywords": [
+    "partly",
+    "cloudy",
+    "night",
+    "weather"
+   ]
+  },
+  {
+   "name": "cloud-drizzle",
+   "component": "CloudDrizzleIcon",
+   "title": "Cloud drizzle",
+   "group": "Nature",
+   "lucide": "cloud-drizzle",
+   "keywords": [
+    "light",
+    "rain",
+    "mist",
+    "shower",
+    "weather"
+   ]
+  },
+  {
+   "name": "flag-off",
+   "component": "FlagOffIcon",
+   "title": "Flag off",
+   "group": "Objects",
+   "lucide": "flag-off",
+   "keywords": [
+    "unflag",
+    "clear",
+    "report",
+    "marker"
+   ]
+  },
+  {
+   "name": "recycle",
+   "component": "RecycleIcon",
+   "title": "Recycle",
+   "group": "Nature",
+   "lucide": "recycle",
+   "keywords": [
+    "eco",
+    "green",
+    "sustainability",
+    "loop"
+   ]
+  },
+  {
+   "name": "brain-cog",
+   "component": "BrainCogIcon",
+   "title": "Brain cog",
+   "group": "AI",
+   "lucide": "brain-cog",
+   "keywords": [
+    "ai",
+    "settings",
+    "model",
+    "thinking",
+    "config"
+   ]
   }
  ]
 }
