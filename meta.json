@@ -1,0 +1,7740 @@
+{
+ "name": "Hairline Icons",
+ "version": "0.1.0",
+ "license": "MIT",
+ "homepage": "https://hairlineui.com/icons",
+ "icons": [
+  {
+   "name": "home",
+   "component": "HomeIcon",
+   "title": "Home",
+   "group": "Navigation",
+   "lucide": "house",
+   "keywords": []
+  },
+  {
+   "name": "search",
+   "component": "SearchIcon",
+   "title": "Search",
+   "group": "Navigation",
+   "lucide": "search",
+   "keywords": [
+    "find",
+    "magnifier"
+   ]
+  },
+  {
+   "name": "bell",
+   "component": "BellIcon",
+   "title": "Bell",
+   "group": "Communication",
+   "lucide": "bell",
+   "keywords": [
+    "notification",
+    "alert"
+   ]
+  },
+  {
+   "name": "inbox",
+   "component": "InboxIcon",
+   "title": "Inbox",
+   "group": "Communication",
+   "lucide": "inbox",
+   "keywords": [
+    "tray"
+   ]
+  },
+  {
+   "name": "calendar",
+   "component": "CalendarIcon",
+   "title": "Calendar",
+   "group": "Objects",
+   "lucide": "calendar",
+   "keywords": [
+    "date",
+    "event"
+   ]
+  },
+  {
+   "name": "user",
+   "component": "UserIcon",
+   "title": "User",
+   "group": "People",
+   "lucide": "user",
+   "keywords": [
+    "person",
+    "account",
+    "profile"
+   ]
+  },
+  {
+   "name": "folder",
+   "component": "FolderIcon",
+   "title": "Folder",
+   "group": "Files",
+   "lucide": "folder",
+   "keywords": [
+    "directory"
+   ]
+  },
+  {
+   "name": "copy",
+   "component": "CopyIcon",
+   "title": "Copy",
+   "group": "Actions",
+   "lucide": "copy",
+   "keywords": [
+    "duplicate",
+    "clipboard"
+   ]
+  },
+  {
+   "name": "eye",
+   "component": "EyeIcon",
+   "title": "Eye",
+   "group": "Actions",
+   "lucide": "eye",
+   "keywords": [
+    "show",
+    "visible",
+    "view"
+   ]
+  },
+  {
+   "name": "lock",
+   "component": "LockIcon",
+   "title": "Lock",
+   "group": "Security",
+   "lucide": "lock",
+   "keywords": [
+    "secure",
+    "private",
+    "padlock"
+   ]
+  },
+  {
+   "name": "settings",
+   "component": "SettingsIcon",
+   "title": "Settings",
+   "group": "Interface",
+   "lucide": "settings",
+   "keywords": [
+    "gear",
+    "cog",
+    "preferences"
+   ]
+  },
+  {
+   "name": "terminal",
+   "component": "TerminalIcon",
+   "title": "Terminal",
+   "group": "Development",
+   "lucide": "square-terminal",
+   "keywords": [
+    "console",
+    "shell",
+    "cli"
+   ]
+  },
+  {
+   "name": "send",
+   "component": "SendIcon",
+   "title": "Send",
+   "group": "Communication",
+   "lucide": "send",
+   "keywords": [
+    "paper",
+    "plane",
+    "submit"
+   ]
+  },
+  {
+   "name": "trash",
+   "component": "TrashIcon",
+   "title": "Trash",
+   "group": "Actions",
+   "lucide": "trash-2",
+   "keywords": [
+    "delete",
+    "bin",
+    "remove"
+   ]
+  },
+  {
+   "name": "mic",
+   "component": "MicIcon",
+   "title": "Mic",
+   "group": "Media",
+   "lucide": "mic",
+   "keywords": [
+    "microphone",
+    "voice",
+    "record"
+   ]
+  },
+  {
+   "name": "branch",
+   "component": "BranchIcon",
+   "title": "Branch",
+   "group": "Development",
+   "lucide": "git-branch",
+   "keywords": [
+    "git"
+   ]
+  },
+  {
+   "name": "check",
+   "component": "CheckIcon",
+   "title": "Check",
+   "group": "Interface",
+   "lucide": "check",
+   "keywords": [
+    "tick",
+    "done"
+   ]
+  },
+  {
+   "name": "x",
+   "component": "XIcon",
+   "title": "X",
+   "group": "Interface",
+   "lucide": "x",
+   "keywords": [
+    "close",
+    "cancel",
+    "dismiss"
+   ]
+  },
+  {
+   "name": "plus",
+   "component": "PlusIcon",
+   "title": "Plus",
+   "group": "Interface",
+   "lucide": "plus",
+   "keywords": [
+    "add",
+    "new"
+   ]
+  },
+  {
+   "name": "minus",
+   "component": "MinusIcon",
+   "title": "Minus",
+   "group": "Interface",
+   "lucide": "minus",
+   "keywords": [
+    "remove",
+    "subtract"
+   ]
+  },
+  {
+   "name": "chevron-down",
+   "component": "ChevronDownIcon",
+   "title": "Chevron down",
+   "group": "Arrows",
+   "lucide": "chevron-down",
+   "keywords": [
+    "caret",
+    "expand"
+   ]
+  },
+  {
+   "name": "chevron-up",
+   "component": "ChevronUpIcon",
+   "title": "Chevron up",
+   "group": "Arrows",
+   "lucide": "chevron-up",
+   "keywords": [
+    "caret",
+    "collapse"
+   ]
+  },
+  {
+   "name": "chevron-left",
+   "component": "ChevronLeftIcon",
+   "title": "Chevron left",
+   "group": "Arrows",
+   "lucide": "chevron-left",
+   "keywords": [
+    "back",
+    "previous"
+   ]
+  },
+  {
+   "name": "chevron-right",
+   "component": "ChevronRightIcon",
+   "title": "Chevron right",
+   "group": "Arrows",
+   "lucide": "chevron-right",
+   "keywords": [
+    "next",
+    "forward"
+   ]
+  },
+  {
+   "name": "chevrons-up-down",
+   "component": "ChevronsUpDownIcon",
+   "title": "Chevrons up down",
+   "group": "Arrows",
+   "lucide": "chevrons-up-down",
+   "keywords": [
+    "select",
+    "sort"
+   ]
+  },
+  {
+   "name": "arrow-right",
+   "component": "ArrowRightIcon",
+   "title": "Arrow right",
+   "group": "Arrows",
+   "lucide": "arrow-right",
+   "keywords": [
+    "next"
+   ]
+  },
+  {
+   "name": "arrow-left",
+   "component": "ArrowLeftIcon",
+   "title": "Arrow left",
+   "group": "Arrows",
+   "lucide": "arrow-left",
+   "keywords": [
+    "back"
+   ]
+  },
+  {
+   "name": "arrow-up",
+   "component": "ArrowUpIcon",
+   "title": "Arrow up",
+   "group": "Arrows",
+   "lucide": "arrow-up",
+   "keywords": []
+  },
+  {
+   "name": "arrow-down",
+   "component": "ArrowDownIcon",
+   "title": "Arrow down",
+   "group": "Arrows",
+   "lucide": "arrow-down",
+   "keywords": []
+  },
+  {
+   "name": "arrow-up-right",
+   "component": "ArrowUpRightIcon",
+   "title": "Arrow up right",
+   "group": "Arrows",
+   "lucide": "arrow-up-right",
+   "keywords": [
+    "external",
+    "open",
+    "move-up-right"
+   ]
+  },
+  {
+   "name": "menu",
+   "component": "MenuIcon",
+   "title": "Menu",
+   "group": "Interface",
+   "lucide": "menu",
+   "keywords": [
+    "hamburger",
+    "navigation"
+   ]
+  },
+  {
+   "name": "more",
+   "component": "MoreIcon",
+   "title": "More",
+   "group": "Interface",
+   "lucide": "ellipsis",
+   "keywords": [
+    "options",
+    "dots"
+   ]
+  },
+  {
+   "name": "undo",
+   "component": "UndoIcon",
+   "title": "Undo",
+   "group": "Actions",
+   "lucide": "rotate-ccw",
+   "keywords": [
+    "reset"
+   ]
+  },
+  {
+   "name": "refresh",
+   "component": "RefreshIcon",
+   "title": "Refresh",
+   "group": "Actions",
+   "lucide": "rotate-cw",
+   "keywords": [
+    "reload",
+    "redo"
+   ]
+  },
+  {
+   "name": "download",
+   "component": "DownloadIcon",
+   "title": "Download",
+   "group": "Actions",
+   "lucide": "download",
+   "keywords": [
+    "save"
+   ]
+  },
+  {
+   "name": "upload",
+   "component": "UploadIcon",
+   "title": "Upload",
+   "group": "Actions",
+   "lucide": "upload",
+   "keywords": [
+    "import"
+   ]
+  },
+  {
+   "name": "loader",
+   "component": "LoaderIcon",
+   "title": "Loader",
+   "group": "Interface",
+   "lucide": "loader-circle",
+   "keywords": [
+    "loading",
+    "spinner"
+   ]
+  },
+  {
+   "name": "file",
+   "component": "FileIcon",
+   "title": "File",
+   "group": "Files",
+   "lucide": "file-text",
+   "keywords": [
+    "document",
+    "page"
+   ]
+  },
+  {
+   "name": "mail",
+   "component": "MailIcon",
+   "title": "Mail",
+   "group": "Communication",
+   "lucide": "mail",
+   "keywords": [
+    "email",
+    "envelope",
+    "message"
+   ]
+  },
+  {
+   "name": "star",
+   "component": "StarIcon",
+   "title": "Star",
+   "group": "Objects",
+   "lucide": "star",
+   "keywords": [
+    "favorite",
+    "rating"
+   ]
+  },
+  {
+   "name": "users",
+   "component": "UsersIcon",
+   "title": "Users",
+   "group": "People",
+   "lucide": "users",
+   "keywords": [
+    "team",
+    "people",
+    "group"
+   ]
+  },
+  {
+   "name": "play",
+   "component": "PlayIcon",
+   "title": "Play",
+   "group": "Media",
+   "lucide": "play",
+   "keywords": [
+    "start",
+    "video"
+   ]
+  },
+  {
+   "name": "pause",
+   "component": "PauseIcon",
+   "title": "Pause",
+   "group": "Media",
+   "lucide": "pause",
+   "keywords": [
+    "stop"
+   ]
+  },
+  {
+   "name": "sparkles",
+   "component": "SparklesIcon",
+   "title": "Sparkles",
+   "group": "AI",
+   "lucide": "sparkles",
+   "keywords": [
+    "ai",
+    "magic"
+   ]
+  },
+  {
+   "name": "shield-check",
+   "component": "ShieldCheckIcon",
+   "title": "Shield check",
+   "group": "Security",
+   "lucide": "shield-check",
+   "keywords": [
+    "security",
+    "verified",
+    "safe"
+   ]
+  },
+  {
+   "name": "zap",
+   "component": "ZapIcon",
+   "title": "Zap",
+   "group": "Objects",
+   "lucide": "zap",
+   "keywords": [
+    "lightning",
+    "fast",
+    "bolt"
+   ]
+  },
+  {
+   "name": "sun",
+   "component": "SunIcon",
+   "title": "Sun",
+   "group": "Interface",
+   "lucide": "sun",
+   "keywords": [
+    "light",
+    "theme",
+    "day"
+   ]
+  },
+  {
+   "name": "moon",
+   "component": "MoonIcon",
+   "title": "Moon",
+   "group": "Interface",
+   "lucide": "moon",
+   "keywords": [
+    "dark",
+    "theme",
+    "night"
+   ]
+  },
+  {
+   "name": "globe",
+   "component": "GlobeIcon",
+   "title": "Globe",
+   "group": "Objects",
+   "lucide": "globe",
+   "keywords": [
+    "world",
+    "language",
+    "web"
+   ]
+  },
+  {
+   "name": "alert",
+   "component": "AlertIcon",
+   "title": "Alert",
+   "group": "Status",
+   "lucide": "circle-alert",
+   "keywords": [
+    "error",
+    "warning"
+   ]
+  },
+  {
+   "name": "circle-check",
+   "component": "CircleCheckIcon",
+   "title": "Circle check",
+   "group": "Status",
+   "lucide": "circle-check",
+   "keywords": [
+    "success",
+    "done"
+   ]
+  },
+  {
+   "name": "clock",
+   "component": "ClockIcon",
+   "title": "Clock",
+   "group": "Status",
+   "lucide": "clock",
+   "keywords": [
+    "time",
+    "clock-3"
+   ]
+  },
+  {
+   "name": "tag",
+   "component": "TagIcon",
+   "title": "Tag",
+   "group": "Commerce",
+   "lucide": "tag",
+   "keywords": [
+    "label",
+    "price"
+   ]
+  },
+  {
+   "name": "pencil",
+   "component": "PencilIcon",
+   "title": "Pencil",
+   "group": "Actions",
+   "lucide": "pencil",
+   "keywords": [
+    "edit",
+    "write"
+   ]
+  },
+  {
+   "name": "link",
+   "component": "LinkIcon",
+   "title": "Link",
+   "group": "Interface",
+   "lucide": "link",
+   "keywords": [
+    "url",
+    "chain",
+    "link-2"
+   ]
+  },
+  {
+   "name": "image",
+   "component": "ImageIcon",
+   "title": "Image",
+   "group": "Media",
+   "lucide": "image",
+   "keywords": [
+    "photo",
+    "picture"
+   ]
+  },
+  {
+   "name": "sliders",
+   "component": "SlidersIcon",
+   "title": "Sliders",
+   "group": "Interface",
+   "lucide": "sliders-horizontal",
+   "keywords": [
+    "settings",
+    "filters",
+    "adjust"
+   ]
+  },
+  {
+   "name": "message",
+   "component": "MessageIcon",
+   "title": "Message",
+   "group": "Communication",
+   "lucide": "message-square",
+   "keywords": [
+    "chat",
+    "comment"
+   ]
+  },
+  {
+   "name": "book-open",
+   "component": "BookOpenIcon",
+   "title": "Book open",
+   "group": "Objects",
+   "lucide": "book-open",
+   "keywords": [
+    "docs",
+    "read",
+    "guide"
+   ]
+  },
+  {
+   "name": "eye-off",
+   "component": "EyeOffIcon",
+   "title": "Eye off",
+   "group": "Actions",
+   "lucide": "eye-off",
+   "keywords": [
+    "hide",
+    "hidden",
+    "invisible"
+   ]
+  },
+  {
+   "name": "info",
+   "component": "InfoIcon",
+   "title": "Info",
+   "group": "Status",
+   "lucide": "info",
+   "keywords": [
+    "information",
+    "about"
+   ]
+  },
+  {
+   "name": "warning",
+   "component": "WarningIcon",
+   "title": "Warning",
+   "group": "Status",
+   "lucide": "triangle-alert",
+   "keywords": [
+    "caution"
+   ]
+  },
+  {
+   "name": "help",
+   "component": "HelpIcon",
+   "title": "Help",
+   "group": "Status",
+   "lucide": "circle-help",
+   "keywords": [
+    "question",
+    "support"
+   ]
+  },
+  {
+   "name": "circle-x",
+   "component": "CircleXIcon",
+   "title": "Circle x",
+   "group": "Status",
+   "lucide": "circle-x",
+   "keywords": [
+    "close",
+    "error",
+    "cancel"
+   ]
+  },
+  {
+   "name": "circle-plus",
+   "component": "CirclePlusIcon",
+   "title": "Circle plus",
+   "group": "Status",
+   "lucide": "circle-plus",
+   "keywords": [
+    "add",
+    "create"
+   ]
+  },
+  {
+   "name": "external-link",
+   "component": "ExternalLinkIcon",
+   "title": "External link",
+   "group": "Arrows",
+   "lucide": "external-link",
+   "keywords": [
+    "open",
+    "new",
+    "tab"
+   ]
+  },
+  {
+   "name": "share",
+   "component": "ShareIcon",
+   "title": "Share",
+   "group": "Actions",
+   "lucide": "share",
+   "keywords": [
+    "export",
+    "send"
+   ]
+  },
+  {
+   "name": "log-out",
+   "component": "LogOutIcon",
+   "title": "Log out",
+   "group": "Actions",
+   "lucide": "log-out",
+   "keywords": [
+    "sign",
+    "out",
+    "exit"
+   ]
+  },
+  {
+   "name": "log-in",
+   "component": "LogInIcon",
+   "title": "Log in",
+   "group": "Actions",
+   "lucide": "log-in",
+   "keywords": [
+    "sign",
+    "in",
+    "enter"
+   ]
+  },
+  {
+   "name": "filter",
+   "component": "FilterIcon",
+   "title": "Filter",
+   "group": "Interface",
+   "lucide": "filter",
+   "keywords": [
+    "funnel"
+   ]
+  },
+  {
+   "name": "grid",
+   "component": "GridIcon",
+   "title": "Grid",
+   "group": "Interface",
+   "lucide": "layout-grid",
+   "keywords": [
+    "apps"
+   ]
+  },
+  {
+   "name": "list",
+   "component": "ListIcon",
+   "title": "List",
+   "group": "Interface",
+   "lucide": "list",
+   "keywords": [
+    "bullets"
+   ]
+  },
+  {
+   "name": "sidebar",
+   "component": "SidebarIcon",
+   "title": "Sidebar",
+   "group": "Interface",
+   "lucide": "panel-left",
+   "keywords": [
+    "layout"
+   ]
+  },
+  {
+   "name": "maximize",
+   "component": "MaximizeIcon",
+   "title": "Maximize",
+   "group": "Arrows",
+   "lucide": "maximize-2",
+   "keywords": [
+    "expand",
+    "fullscreen"
+   ]
+  },
+  {
+   "name": "minimize",
+   "component": "MinimizeIcon",
+   "title": "Minimize",
+   "group": "Arrows",
+   "lucide": "minimize-2",
+   "keywords": [
+    "shrink",
+    "collapse"
+   ]
+  },
+  {
+   "name": "grip",
+   "component": "GripIcon",
+   "title": "Grip",
+   "group": "Interface",
+   "lucide": "grip-vertical",
+   "keywords": [
+    "drag",
+    "handle",
+    "reorder"
+   ]
+  },
+  {
+   "name": "heart",
+   "component": "HeartIcon",
+   "title": "Heart",
+   "group": "Objects",
+   "lucide": "heart",
+   "keywords": [
+    "like",
+    "love",
+    "favorite"
+   ]
+  },
+  {
+   "name": "bookmark",
+   "component": "BookmarkIcon",
+   "title": "Bookmark",
+   "group": "Objects",
+   "lucide": "bookmark",
+   "keywords": [
+    "save"
+   ]
+  },
+  {
+   "name": "pin",
+   "component": "PinIcon",
+   "title": "Pin",
+   "group": "Objects",
+   "lucide": "pin",
+   "keywords": [
+    "pushpin"
+   ]
+  },
+  {
+   "name": "paperclip",
+   "component": "PaperclipIcon",
+   "title": "Paperclip",
+   "group": "Files",
+   "lucide": "paperclip",
+   "keywords": [
+    "attachment",
+    "attach"
+   ]
+  },
+  {
+   "name": "archive",
+   "component": "ArchiveIcon",
+   "title": "Archive",
+   "group": "Files",
+   "lucide": "archive",
+   "keywords": [
+    "box",
+    "store"
+   ]
+  },
+  {
+   "name": "layers",
+   "component": "LayersIcon",
+   "title": "Layers",
+   "group": "Interface",
+   "lucide": "layers",
+   "keywords": [
+    "stack"
+   ]
+  },
+  {
+   "name": "gift",
+   "component": "GiftIcon",
+   "title": "Gift",
+   "group": "Commerce",
+   "lucide": "gift",
+   "keywords": [
+    "present",
+    "reward"
+   ]
+  },
+  {
+   "name": "package",
+   "component": "PackageIcon",
+   "title": "Package",
+   "group": "Commerce",
+   "lucide": "package",
+   "keywords": [
+    "box",
+    "delivery"
+   ]
+  },
+  {
+   "name": "flag",
+   "component": "FlagIcon",
+   "title": "Flag",
+   "group": "Objects",
+   "lucide": "flag",
+   "keywords": [
+    "report"
+   ]
+  },
+  {
+   "name": "map-pin",
+   "component": "MapPinIcon",
+   "title": "Map pin",
+   "group": "Objects",
+   "lucide": "map-pin",
+   "keywords": [
+    "location",
+    "place"
+   ]
+  },
+  {
+   "name": "building",
+   "component": "BuildingIcon",
+   "title": "Building",
+   "group": "Objects",
+   "lucide": "building-2",
+   "keywords": [
+    "company",
+    "office"
+   ]
+  },
+  {
+   "name": "briefcase",
+   "component": "BriefcaseIcon",
+   "title": "Briefcase",
+   "group": "Objects",
+   "lucide": "briefcase",
+   "keywords": [
+    "work",
+    "job",
+    "briefcase-business"
+   ]
+  },
+  {
+   "name": "rocket",
+   "component": "RocketIcon",
+   "title": "Rocket",
+   "group": "Objects",
+   "lucide": "rocket",
+   "keywords": [
+    "launch",
+    "ship"
+   ]
+  },
+  {
+   "name": "target",
+   "component": "TargetIcon",
+   "title": "Target",
+   "group": "Objects",
+   "lucide": "target",
+   "keywords": [
+    "goal",
+    "aim"
+   ]
+  },
+  {
+   "name": "lightbulb",
+   "component": "LightbulbIcon",
+   "title": "Lightbulb",
+   "group": "Objects",
+   "lucide": "lightbulb",
+   "keywords": [
+    "idea",
+    "tip"
+   ]
+  },
+  {
+   "name": "key",
+   "component": "KeyIcon",
+   "title": "Key",
+   "group": "Security",
+   "lucide": "key-round",
+   "keywords": [
+    "password",
+    "access"
+   ]
+  },
+  {
+   "name": "receipt",
+   "component": "ReceiptIcon",
+   "title": "Receipt",
+   "group": "Commerce",
+   "lucide": "receipt",
+   "keywords": [
+    "invoice",
+    "bill",
+    "receipt-text"
+   ]
+  },
+  {
+   "name": "code",
+   "component": "CodeIcon",
+   "title": "Code",
+   "group": "Development",
+   "lucide": "code",
+   "keywords": [
+    "brackets",
+    "developer",
+    "chevrons-left-right"
+   ]
+  },
+  {
+   "name": "command",
+   "component": "CommandIcon",
+   "title": "Command",
+   "group": "Development",
+   "lucide": "command",
+   "keywords": [
+    "cmd",
+    "shortcut"
+   ]
+  },
+  {
+   "name": "keyboard",
+   "component": "KeyboardIcon",
+   "title": "Keyboard",
+   "group": "Development",
+   "lucide": "keyboard",
+   "keywords": [
+    "keys",
+    "shortcuts"
+   ]
+  },
+  {
+   "name": "bot",
+   "component": "BotIcon",
+   "title": "Bot",
+   "group": "AI",
+   "lucide": "bot",
+   "keywords": [
+    "robot",
+    "ai",
+    "assistant"
+   ]
+  },
+  {
+   "name": "wand",
+   "component": "WandIcon",
+   "title": "Wand",
+   "group": "AI",
+   "lucide": "wand-sparkles",
+   "keywords": [
+    "magic",
+    "ai",
+    "generate"
+   ]
+  },
+  {
+   "name": "hash",
+   "component": "HashIcon",
+   "title": "Hash",
+   "group": "Development",
+   "lucide": "hash",
+   "keywords": [
+    "number",
+    "channel"
+   ]
+  },
+  {
+   "name": "at-sign",
+   "component": "AtSignIcon",
+   "title": "At sign",
+   "group": "Communication",
+   "lucide": "at-sign",
+   "keywords": [
+    "mention",
+    "email"
+   ]
+  },
+  {
+   "name": "bar-chart",
+   "component": "BarChartIcon",
+   "title": "Bar chart",
+   "group": "Data",
+   "lucide": "chart-column",
+   "keywords": [
+    "bar",
+    "chart",
+    "analytics",
+    "chart-no-axes-column"
+   ]
+  },
+  {
+   "name": "trending-up",
+   "component": "TrendingUpIcon",
+   "title": "Trending up",
+   "group": "Data",
+   "lucide": "trending-up",
+   "keywords": [
+    "growth",
+    "increase"
+   ]
+  },
+  {
+   "name": "pie-chart",
+   "component": "PieChartIcon",
+   "title": "Pie chart",
+   "group": "Data",
+   "lucide": "chart-pie",
+   "keywords": [
+    "pie",
+    "chart"
+   ]
+  },
+  {
+   "name": "activity",
+   "component": "ActivityIcon",
+   "title": "Activity",
+   "group": "Data",
+   "lucide": "activity",
+   "keywords": [
+    "pulse",
+    "health"
+   ]
+  },
+  {
+   "name": "database",
+   "component": "DatabaseIcon",
+   "title": "Database",
+   "group": "Data",
+   "lucide": "database",
+   "keywords": [
+    "storage",
+    "data"
+   ]
+  },
+  {
+   "name": "server",
+   "component": "ServerIcon",
+   "title": "Server",
+   "group": "Data",
+   "lucide": "server",
+   "keywords": [
+    "hosting"
+   ]
+  },
+  {
+   "name": "cloud",
+   "component": "CloudIcon",
+   "title": "Cloud",
+   "group": "Data",
+   "lucide": "cloud",
+   "keywords": [
+    "sync"
+   ]
+  },
+  {
+   "name": "phone",
+   "component": "PhoneIcon",
+   "title": "Phone",
+   "group": "Devices",
+   "lucide": "phone",
+   "keywords": [
+    "call"
+   ]
+  },
+  {
+   "name": "camera",
+   "component": "CameraIcon",
+   "title": "Camera",
+   "group": "Media",
+   "lucide": "camera",
+   "keywords": [
+    "photo"
+   ]
+  },
+  {
+   "name": "video",
+   "component": "VideoIcon",
+   "title": "Video",
+   "group": "Media",
+   "lucide": "video",
+   "keywords": [
+    "camera",
+    "record"
+   ]
+  },
+  {
+   "name": "volume",
+   "component": "VolumeIcon",
+   "title": "Volume",
+   "group": "Media",
+   "lucide": "volume-2",
+   "keywords": [
+    "sound",
+    "speaker",
+    "audio"
+   ]
+  },
+  {
+   "name": "mic-off",
+   "component": "MicOffIcon",
+   "title": "Mic off",
+   "group": "Media",
+   "lucide": "mic-off",
+   "keywords": [
+    "mute"
+   ]
+  },
+  {
+   "name": "wifi",
+   "component": "WifiIcon",
+   "title": "Wifi",
+   "group": "Devices",
+   "lucide": "wifi",
+   "keywords": [
+    "network",
+    "signal"
+   ]
+  },
+  {
+   "name": "monitor",
+   "component": "MonitorIcon",
+   "title": "Monitor",
+   "group": "Devices",
+   "lucide": "monitor",
+   "keywords": [
+    "desktop",
+    "screen"
+   ]
+  },
+  {
+   "name": "smartphone",
+   "component": "SmartphoneIcon",
+   "title": "Smartphone",
+   "group": "Devices",
+   "lucide": "smartphone",
+   "keywords": [
+    "mobile",
+    "phone"
+   ]
+  },
+  {
+   "name": "credit-card",
+   "component": "CreditCardIcon",
+   "title": "Credit card",
+   "group": "Commerce",
+   "lucide": "credit-card",
+   "keywords": [
+    "payment",
+    "card"
+   ]
+  },
+  {
+   "name": "shopping-bag",
+   "component": "ShoppingBagIcon",
+   "title": "Shopping bag",
+   "group": "Commerce",
+   "lucide": "shopping-bag",
+   "keywords": [
+    "cart",
+    "buy",
+    "store"
+   ]
+  },
+  {
+   "name": "user-plus",
+   "component": "UserPlusIcon",
+   "title": "User plus",
+   "group": "People",
+   "lucide": "user-plus",
+   "keywords": [
+    "invite",
+    "add",
+    "user"
+   ]
+  },
+  {
+   "name": "thumbs-up",
+   "component": "ThumbsUpIcon",
+   "title": "Thumbs up",
+   "group": "People",
+   "lucide": "thumbs-up",
+   "keywords": [
+    "like",
+    "approve"
+   ]
+  },
+  {
+   "name": "quote",
+   "component": "QuoteIcon",
+   "title": "Quote",
+   "group": "Communication",
+   "lucide": "quote",
+   "keywords": [
+    "testimonial"
+   ]
+  },
+  {
+   "name": "arrow-down-left",
+   "component": "ArrowDownLeftIcon",
+   "title": "Arrow down left",
+   "group": "Arrows",
+   "lucide": "arrow-down-left",
+   "keywords": [
+    "diagonal"
+   ]
+  },
+  {
+   "name": "arrow-down-right",
+   "component": "ArrowDownRightIcon",
+   "title": "Arrow down right",
+   "group": "Arrows",
+   "lucide": "arrow-down-right",
+   "keywords": [
+    "diagonal"
+   ]
+  },
+  {
+   "name": "arrow-up-left",
+   "component": "ArrowUpLeftIcon",
+   "title": "Arrow up left",
+   "group": "Arrows",
+   "lucide": "arrow-up-left",
+   "keywords": [
+    "diagonal"
+   ]
+  },
+  {
+   "name": "arrow-left-right",
+   "component": "ArrowLeftRightIcon",
+   "title": "Arrow left right",
+   "group": "Arrows",
+   "lucide": "arrow-left-right",
+   "keywords": [
+    "swap",
+    "exchange",
+    "transfer",
+    "arrow-right-left"
+   ]
+  },
+  {
+   "name": "arrow-up-down",
+   "component": "ArrowUpDownIcon",
+   "title": "Arrow up down",
+   "group": "Arrows",
+   "lucide": "arrow-up-down",
+   "keywords": [
+    "sort",
+    "swap"
+   ]
+  },
+  {
+   "name": "chevrons-left",
+   "component": "ChevronsLeftIcon",
+   "title": "Chevrons left",
+   "group": "Arrows",
+   "lucide": "chevrons-left",
+   "keywords": [
+    "first",
+    "rewind",
+    "double"
+   ]
+  },
+  {
+   "name": "chevrons-right",
+   "component": "ChevronsRightIcon",
+   "title": "Chevrons right",
+   "group": "Arrows",
+   "lucide": "chevrons-right",
+   "keywords": [
+    "last",
+    "double"
+   ]
+  },
+  {
+   "name": "corner-down-left",
+   "component": "CornerDownLeftIcon",
+   "title": "Corner down left",
+   "group": "Arrows",
+   "lucide": "corner-down-left",
+   "keywords": [
+    "enter",
+    "return",
+    "submit"
+   ]
+  },
+  {
+   "name": "arrow-undo",
+   "component": "ArrowUndoIcon",
+   "title": "Arrow undo",
+   "group": "Actions",
+   "lucide": "undo-2",
+   "keywords": [
+    "undo",
+    "back",
+    "revert"
+   ]
+  },
+  {
+   "name": "arrow-redo",
+   "component": "ArrowRedoIcon",
+   "title": "Arrow redo",
+   "group": "Actions",
+   "lucide": "redo-2",
+   "keywords": [
+    "redo",
+    "forward"
+   ]
+  },
+  {
+   "name": "square",
+   "component": "SquareIcon",
+   "title": "Square",
+   "group": "Interface",
+   "lucide": "square",
+   "keywords": [
+    "box",
+    "shape",
+    "stop"
+   ]
+  },
+  {
+   "name": "circle",
+   "component": "CircleIcon",
+   "title": "Circle",
+   "group": "Interface",
+   "lucide": "circle",
+   "keywords": [
+    "round",
+    "shape",
+    "dot"
+   ]
+  },
+  {
+   "name": "more-vertical",
+   "component": "MoreVerticalIcon",
+   "title": "More vertical",
+   "group": "Interface",
+   "lucide": "ellipsis-vertical",
+   "keywords": [
+    "more",
+    "options",
+    "kebab",
+    "menu"
+   ]
+  },
+  {
+   "name": "zoom-in",
+   "component": "ZoomInIcon",
+   "title": "Zoom in",
+   "group": "Interface",
+   "lucide": "zoom-in",
+   "keywords": [
+    "magnify",
+    "enlarge"
+   ]
+  },
+  {
+   "name": "zoom-out",
+   "component": "ZoomOutIcon",
+   "title": "Zoom out",
+   "group": "Interface",
+   "lucide": "zoom-out",
+   "keywords": [
+    "shrink"
+   ]
+  },
+  {
+   "name": "panel-right",
+   "component": "PanelRightIcon",
+   "title": "Panel right",
+   "group": "Interface",
+   "lucide": "panel-right",
+   "keywords": [
+    "sidebar",
+    "inspector"
+   ]
+  },
+  {
+   "name": "circle-dot",
+   "component": "CircleDotIcon",
+   "title": "Circle dot",
+   "group": "Status",
+   "lucide": "circle-dot",
+   "keywords": [
+    "radio",
+    "record",
+    "live"
+   ]
+  },
+  {
+   "name": "ban",
+   "component": "BanIcon",
+   "title": "Ban",
+   "group": "Status",
+   "lucide": "ban",
+   "keywords": [
+    "block",
+    "forbidden",
+    "not",
+    "allowed",
+    "disabled",
+    "circle-slash"
+   ]
+  },
+  {
+   "name": "bell-ring",
+   "component": "BellRingIcon",
+   "title": "Bell ring",
+   "group": "Communication",
+   "lucide": "bell-ring",
+   "keywords": [
+    "ringing",
+    "alarm",
+    "notification"
+   ]
+  },
+  {
+   "name": "bell-off",
+   "component": "BellOffIcon",
+   "title": "Bell off",
+   "group": "Communication",
+   "lucide": "bell-off",
+   "keywords": [
+    "mute",
+    "silent",
+    "notifications",
+    "off"
+   ]
+  },
+  {
+   "name": "mail-open",
+   "component": "MailOpenIcon",
+   "title": "Mail open",
+   "group": "Communication",
+   "lucide": "mail-open",
+   "keywords": [
+    "read",
+    "email",
+    "opened"
+   ]
+  },
+  {
+   "name": "messages",
+   "component": "MessagesIcon",
+   "title": "Messages",
+   "group": "Communication",
+   "lucide": "messages-square",
+   "keywords": [
+    "chat",
+    "conversations",
+    "threads"
+   ]
+  },
+  {
+   "name": "message-circle",
+   "component": "MessageCircleIcon",
+   "title": "Message circle",
+   "group": "Communication",
+   "lucide": "message-circle",
+   "keywords": [
+    "chat",
+    "comment",
+    "reply",
+    "bubble"
+   ]
+  },
+  {
+   "name": "thumbs-down",
+   "component": "ThumbsDownIcon",
+   "title": "Thumbs down",
+   "group": "People",
+   "lucide": "thumbs-down",
+   "keywords": [
+    "dislike",
+    "reject"
+   ]
+  },
+  {
+   "name": "user-check",
+   "component": "UserCheckIcon",
+   "title": "User check",
+   "group": "People",
+   "lucide": "user-check",
+   "keywords": [
+    "verified",
+    "member",
+    "approved"
+   ]
+  },
+  {
+   "name": "bold",
+   "component": "BoldIcon",
+   "title": "Bold",
+   "group": "Text",
+   "lucide": "bold",
+   "keywords": [
+    "strong",
+    "text",
+    "format"
+   ]
+  },
+  {
+   "name": "italic",
+   "component": "ItalicIcon",
+   "title": "Italic",
+   "group": "Text",
+   "lucide": "italic",
+   "keywords": [
+    "emphasis",
+    "text",
+    "format"
+   ]
+  },
+  {
+   "name": "underline",
+   "component": "UnderlineIcon",
+   "title": "Underline",
+   "group": "Text",
+   "lucide": "underline",
+   "keywords": [
+    "text",
+    "format"
+   ]
+  },
+  {
+   "name": "strikethrough",
+   "component": "StrikethroughIcon",
+   "title": "Strikethrough",
+   "group": "Text",
+   "lucide": "strikethrough",
+   "keywords": [
+    "strike",
+    "text",
+    "format"
+   ]
+  },
+  {
+   "name": "type",
+   "component": "TypeIcon",
+   "title": "Type",
+   "group": "Text",
+   "lucide": "type",
+   "keywords": [
+    "text",
+    "font",
+    "typography"
+   ]
+  },
+  {
+   "name": "align-left",
+   "component": "AlignLeftIcon",
+   "title": "Align left",
+   "group": "Text",
+   "lucide": "align-left",
+   "keywords": [
+    "text",
+    "alignment",
+    "paragraph"
+   ]
+  },
+  {
+   "name": "list-checks",
+   "component": "ListChecksIcon",
+   "title": "List checks",
+   "group": "Text",
+   "lucide": "list-checks",
+   "keywords": [
+    "todo",
+    "tasks",
+    "checklist"
+   ]
+  },
+  {
+   "name": "pen-line",
+   "component": "PenLineIcon",
+   "title": "Pen line",
+   "group": "Actions",
+   "lucide": "pen-line",
+   "keywords": [
+    "edit",
+    "write",
+    "sign"
+   ]
+  },
+  {
+   "name": "scissors",
+   "component": "ScissorsIcon",
+   "title": "Scissors",
+   "group": "Actions",
+   "lucide": "scissors",
+   "keywords": [
+    "cut",
+    "clip"
+   ]
+  },
+  {
+   "name": "history",
+   "component": "HistoryIcon",
+   "title": "History",
+   "group": "Actions",
+   "lucide": "history",
+   "keywords": [
+    "recent",
+    "time",
+    "past",
+    "log"
+   ]
+  },
+  {
+   "name": "folder-open",
+   "component": "FolderOpenIcon",
+   "title": "Folder open",
+   "group": "Files",
+   "lucide": "folder-open",
+   "keywords": [
+    "open",
+    "directory"
+   ]
+  },
+  {
+   "name": "file-code",
+   "component": "FileCodeIcon",
+   "title": "File code",
+   "group": "Files",
+   "lucide": "file-code",
+   "keywords": [
+    "source",
+    "code",
+    "script",
+    "file-code-2"
+   ]
+  },
+  {
+   "name": "file-plus",
+   "component": "FilePlusIcon",
+   "title": "File plus",
+   "group": "Files",
+   "lucide": "file-plus",
+   "keywords": [
+    "new",
+    "file",
+    "add",
+    "document"
+   ]
+  },
+  {
+   "name": "cloud-upload",
+   "component": "CloudUploadIcon",
+   "title": "Cloud upload",
+   "group": "Files",
+   "lucide": "cloud-upload",
+   "keywords": [
+    "upload",
+    "sync",
+    "backup"
+   ]
+  },
+  {
+   "name": "clipboard",
+   "component": "ClipboardIcon",
+   "title": "Clipboard",
+   "group": "Files",
+   "lucide": "clipboard",
+   "keywords": [
+    "paste",
+    "board"
+   ]
+  },
+  {
+   "name": "wallet",
+   "component": "WalletIcon",
+   "title": "Wallet",
+   "group": "Commerce",
+   "lucide": "wallet",
+   "keywords": [
+    "money",
+    "balance",
+    "payments"
+   ]
+  },
+  {
+   "name": "landmark",
+   "component": "LandmarkIcon",
+   "title": "Landmark",
+   "group": "Commerce",
+   "lucide": "landmark",
+   "keywords": [
+    "bank",
+    "institution",
+    "finance"
+   ]
+  },
+  {
+   "name": "trending-down",
+   "component": "TrendingDownIcon",
+   "title": "Trending down",
+   "group": "Data",
+   "lucide": "trending-down",
+   "keywords": [
+    "decrease",
+    "drop",
+    "decline"
+   ]
+  },
+  {
+   "name": "gauge",
+   "component": "GaugeIcon",
+   "title": "Gauge",
+   "group": "Data",
+   "lucide": "gauge",
+   "keywords": [
+    "speed",
+    "performance",
+    "meter",
+    "dashboard"
+   ]
+  },
+  {
+   "name": "headphones",
+   "component": "HeadphonesIcon",
+   "title": "Headphones",
+   "group": "Devices",
+   "lucide": "headphones",
+   "keywords": [
+    "audio",
+    "listen",
+    "support"
+   ]
+  },
+  {
+   "name": "laptop",
+   "component": "LaptopIcon",
+   "title": "Laptop",
+   "group": "Devices",
+   "lucide": "laptop",
+   "keywords": [
+    "computer",
+    "device",
+    "notebook"
+   ]
+  },
+  {
+   "name": "volume-x",
+   "component": "VolumeXIcon",
+   "title": "Volume x",
+   "group": "Media",
+   "lucide": "volume-x",
+   "keywords": [
+    "mute",
+    "sound",
+    "off"
+   ]
+  },
+  {
+   "name": "skip-forward",
+   "component": "SkipForwardIcon",
+   "title": "Skip forward",
+   "group": "Media",
+   "lucide": "skip-forward",
+   "keywords": [
+    "next",
+    "track"
+   ]
+  },
+  {
+   "name": "skip-back",
+   "component": "SkipBackIcon",
+   "title": "Skip back",
+   "group": "Media",
+   "lucide": "skip-back",
+   "keywords": [
+    "previous",
+    "track"
+   ]
+  },
+  {
+   "name": "music",
+   "component": "MusicIcon",
+   "title": "Music",
+   "group": "Media",
+   "lucide": "music",
+   "keywords": [
+    "song",
+    "audio",
+    "note",
+    "music-2"
+   ]
+  },
+  {
+   "name": "sparkle",
+   "component": "SparkleIcon",
+   "title": "Sparkle",
+   "group": "AI",
+   "lucide": "sparkle",
+   "keywords": [
+    "ai",
+    "star",
+    "magic"
+   ]
+  },
+  {
+   "name": "braces",
+   "component": "BracesIcon",
+   "title": "Braces",
+   "group": "Development",
+   "lucide": "braces",
+   "keywords": [
+    "json",
+    "code",
+    "object",
+    "curly"
+   ]
+  },
+  {
+   "name": "git-merge",
+   "component": "GitMergeIcon",
+   "title": "Git merge",
+   "group": "Development",
+   "lucide": "git-merge",
+   "keywords": [
+    "merge",
+    "branch"
+   ]
+  },
+  {
+   "name": "git-pull-request",
+   "component": "GitPullRequestIcon",
+   "title": "Git pull request",
+   "group": "Development",
+   "lucide": "git-pull-request",
+   "keywords": [
+    "pr",
+    "pull",
+    "request",
+    "review"
+   ]
+  },
+  {
+   "name": "shield",
+   "component": "ShieldIcon",
+   "title": "Shield",
+   "group": "Security",
+   "lucide": "shield",
+   "keywords": [
+    "security",
+    "protection",
+    "safe"
+   ]
+  },
+  {
+   "name": "unlock",
+   "component": "UnlockIcon",
+   "title": "Unlock",
+   "group": "Security",
+   "lucide": "lock-open",
+   "keywords": [
+    "unlocked",
+    "open"
+   ]
+  },
+  {
+   "name": "calendar-days",
+   "component": "CalendarDaysIcon",
+   "title": "Calendar days",
+   "group": "Objects",
+   "lucide": "calendar-days",
+   "keywords": [
+    "calendar",
+    "month",
+    "schedule"
+   ]
+  },
+  {
+   "name": "timer",
+   "component": "TimerIcon",
+   "title": "Timer",
+   "group": "Objects",
+   "lucide": "timer",
+   "keywords": [
+    "stopwatch",
+    "countdown"
+   ]
+  },
+  {
+   "name": "flame",
+   "component": "FlameIcon",
+   "title": "Flame",
+   "group": "Objects",
+   "lucide": "flame",
+   "keywords": [
+    "fire",
+    "hot",
+    "trending"
+   ]
+  },
+  {
+   "name": "droplet",
+   "component": "DropletIcon",
+   "title": "Droplet",
+   "group": "Objects",
+   "lucide": "droplet",
+   "keywords": [
+    "water",
+    "drop",
+    "liquid"
+   ]
+  },
+  {
+   "name": "reply",
+   "component": "ReplyIcon",
+   "title": "Reply",
+   "group": "Communication",
+   "lucide": "reply",
+   "keywords": [
+    "answer",
+    "respond"
+   ]
+  },
+  {
+   "name": "forward",
+   "component": "ForwardIcon",
+   "title": "Forward",
+   "group": "Communication",
+   "lucide": "forward",
+   "keywords": [
+    "pass",
+    "on"
+   ]
+  },
+  {
+   "name": "move",
+   "component": "MoveIcon",
+   "title": "Move",
+   "group": "Arrows",
+   "lucide": "move",
+   "keywords": [
+    "drag",
+    "reposition",
+    "arrows"
+   ]
+  },
+  {
+   "name": "sort-ascending",
+   "component": "SortAscendingIcon",
+   "title": "Sort ascending",
+   "group": "Arrows",
+   "lucide": "arrow-up-narrow-wide",
+   "keywords": [
+    "sort",
+    "ascending",
+    "order",
+    "smallest",
+    "first"
+   ]
+  },
+  {
+   "name": "sort-descending",
+   "component": "SortDescendingIcon",
+   "title": "Sort descending",
+   "group": "Arrows",
+   "lucide": "arrow-down-wide-narrow",
+   "keywords": [
+    "sort",
+    "descending",
+    "order",
+    "largest",
+    "first"
+   ]
+  },
+  {
+   "name": "square-check",
+   "component": "SquareCheckIcon",
+   "title": "Square check",
+   "group": "Interface",
+   "lucide": "square-check",
+   "keywords": [
+    "checkbox",
+    "checked",
+    "done",
+    "task"
+   ]
+  },
+  {
+   "name": "toggle-left",
+   "component": "ToggleLeftIcon",
+   "title": "Toggle left",
+   "group": "Interface",
+   "lucide": "toggle-left",
+   "keywords": [
+    "switch",
+    "off"
+   ]
+  },
+  {
+   "name": "toggle-right",
+   "component": "ToggleRightIcon",
+   "title": "Toggle right",
+   "group": "Interface",
+   "lucide": "toggle-right",
+   "keywords": [
+    "switch",
+    "on",
+    "enabled"
+   ]
+  },
+  {
+   "name": "columns",
+   "component": "ColumnsIcon",
+   "title": "Columns",
+   "group": "Interface",
+   "lucide": "columns-2",
+   "keywords": [
+    "split",
+    "layout"
+   ]
+  },
+  {
+   "name": "table",
+   "component": "TableIcon",
+   "title": "Table",
+   "group": "Interface",
+   "lucide": "table",
+   "keywords": [
+    "grid",
+    "rows",
+    "spreadsheet",
+    "table-2",
+    "sheet"
+   ]
+  },
+  {
+   "name": "kanban",
+   "component": "KanbanIcon",
+   "title": "Kanban",
+   "group": "Interface",
+   "lucide": "square-kanban",
+   "keywords": [
+    "board",
+    "columns",
+    "tasks"
+   ]
+  },
+  {
+   "name": "layout-dashboard",
+   "component": "LayoutDashboardIcon",
+   "title": "Layout dashboard",
+   "group": "Interface",
+   "lucide": "layout-dashboard",
+   "keywords": [
+    "dashboard",
+    "overview",
+    "widgets"
+   ]
+  },
+  {
+   "name": "app-window",
+   "component": "AppWindowIcon",
+   "title": "App window",
+   "group": "Interface",
+   "lucide": "app-window",
+   "keywords": [
+    "window",
+    "application",
+    "browser"
+   ]
+  },
+  {
+   "name": "highlighter",
+   "component": "HighlighterIcon",
+   "title": "Highlighter",
+   "group": "Text",
+   "lucide": "highlighter",
+   "keywords": [
+    "highlight",
+    "marker"
+   ]
+  },
+  {
+   "name": "eraser",
+   "component": "EraserIcon",
+   "title": "Eraser",
+   "group": "Text",
+   "lucide": "eraser",
+   "keywords": [
+    "erase",
+    "clear",
+    "rubber"
+   ]
+  },
+  {
+   "name": "clipboard-check",
+   "component": "ClipboardCheckIcon",
+   "title": "Clipboard check",
+   "group": "Files",
+   "lucide": "clipboard-check",
+   "keywords": [
+    "copied",
+    "done",
+    "checklist"
+   ]
+  },
+  {
+   "name": "file-check",
+   "component": "FileCheckIcon",
+   "title": "File check",
+   "group": "Files",
+   "lucide": "file-check",
+   "keywords": [
+    "approved",
+    "document",
+    "done"
+   ]
+  },
+  {
+   "name": "file-image",
+   "component": "FileImageIcon",
+   "title": "File image",
+   "group": "Files",
+   "lucide": "file-image",
+   "keywords": [
+    "image",
+    "picture",
+    "photo",
+    "document"
+   ]
+  },
+  {
+   "name": "files",
+   "component": "FilesIcon",
+   "title": "Files",
+   "group": "Files",
+   "lucide": "files",
+   "keywords": [
+    "documents",
+    "pages",
+    "copies"
+   ]
+  },
+  {
+   "name": "folder-plus",
+   "component": "FolderPlusIcon",
+   "title": "Folder plus",
+   "group": "Files",
+   "lucide": "folder-plus",
+   "keywords": [
+    "new",
+    "folder",
+    "add",
+    "directory"
+   ]
+  },
+  {
+   "name": "cloud-download",
+   "component": "CloudDownloadIcon",
+   "title": "Cloud download",
+   "group": "Files",
+   "lucide": "cloud-download",
+   "keywords": [
+    "download",
+    "sync"
+   ]
+  },
+  {
+   "name": "save",
+   "component": "SaveIcon",
+   "title": "Save",
+   "group": "Files",
+   "lucide": "save",
+   "keywords": [
+    "floppy",
+    "disk",
+    "store"
+   ]
+  },
+  {
+   "name": "printer",
+   "component": "PrinterIcon",
+   "title": "Printer",
+   "group": "Files",
+   "lucide": "printer",
+   "keywords": [
+    "print"
+   ]
+  },
+  {
+   "name": "phone-call",
+   "component": "PhoneCallIcon",
+   "title": "Phone call",
+   "group": "Devices",
+   "lucide": "phone-call",
+   "keywords": [
+    "calling",
+    "ringing",
+    "incoming",
+    "call"
+   ]
+  },
+  {
+   "name": "phone-off",
+   "component": "PhoneOffIcon",
+   "title": "Phone off",
+   "group": "Devices",
+   "lucide": "phone-off",
+   "keywords": [
+    "hang",
+    "up",
+    "end",
+    "call"
+   ]
+  },
+  {
+   "name": "video-off",
+   "component": "VideoOffIcon",
+   "title": "Video off",
+   "group": "Media",
+   "lucide": "video-off",
+   "keywords": [
+    "camera",
+    "off",
+    "stop",
+    "video"
+   ]
+  },
+  {
+   "name": "send-horizontal",
+   "component": "SendHorizontalIcon",
+   "title": "Send horizontal",
+   "group": "Communication",
+   "lucide": "send-horizontal",
+   "keywords": [
+    "send",
+    "submit",
+    "message",
+    "chat"
+   ]
+  },
+  {
+   "name": "user-minus",
+   "component": "UserMinusIcon",
+   "title": "User minus",
+   "group": "People",
+   "lucide": "user-minus",
+   "keywords": [
+    "remove",
+    "member"
+   ]
+  },
+  {
+   "name": "user-x",
+   "component": "UserXIcon",
+   "title": "User x",
+   "group": "People",
+   "lucide": "user-x",
+   "keywords": [
+    "remove",
+    "block",
+    "user"
+   ]
+  },
+  {
+   "name": "id-card",
+   "component": "IdCardIcon",
+   "title": "Id card",
+   "group": "People",
+   "lucide": "id-card",
+   "keywords": [
+    "identity",
+    "badge",
+    "profile"
+   ]
+  },
+  {
+   "name": "badge-check",
+   "component": "BadgeCheckIcon",
+   "title": "Badge check",
+   "group": "Status",
+   "lucide": "badge-check",
+   "keywords": [
+    "verified",
+    "approved"
+   ]
+  },
+  {
+   "name": "smile",
+   "component": "SmileIcon",
+   "title": "Smile",
+   "group": "People",
+   "lucide": "smile",
+   "keywords": [
+    "emoji",
+    "happy",
+    "face",
+    "feedback"
+   ]
+  },
+  {
+   "name": "crown",
+   "component": "CrownIcon",
+   "title": "Crown",
+   "group": "Objects",
+   "lucide": "crown",
+   "keywords": [
+    "premium",
+    "pro",
+    "owner",
+    "king"
+   ]
+  },
+  {
+   "name": "shopping-cart",
+   "component": "ShoppingCartIcon",
+   "title": "Shopping cart",
+   "group": "Commerce",
+   "lucide": "shopping-cart",
+   "keywords": [
+    "cart",
+    "basket",
+    "checkout"
+   ]
+  },
+  {
+   "name": "banknote",
+   "component": "BanknoteIcon",
+   "title": "Banknote",
+   "group": "Commerce",
+   "lucide": "banknote",
+   "keywords": [
+    "cash",
+    "money",
+    "bill",
+    "payment"
+   ]
+  },
+  {
+   "name": "coins",
+   "component": "CoinsIcon",
+   "title": "Coins",
+   "group": "Commerce",
+   "lucide": "coins",
+   "keywords": [
+    "money",
+    "credits",
+    "tokens"
+   ]
+  },
+  {
+   "name": "store",
+   "component": "StoreIcon",
+   "title": "Store",
+   "group": "Commerce",
+   "lucide": "store",
+   "keywords": [
+    "shop",
+    "marketplace",
+    "storefront"
+   ]
+  },
+  {
+   "name": "truck",
+   "component": "TruckIcon",
+   "title": "Truck",
+   "group": "Commerce",
+   "lucide": "truck",
+   "keywords": [
+    "delivery",
+    "shipping"
+   ]
+  },
+  {
+   "name": "ticket",
+   "component": "TicketIcon",
+   "title": "Ticket",
+   "group": "Commerce",
+   "lucide": "ticket",
+   "keywords": [
+    "event",
+    "pass",
+    "coupon"
+   ]
+  },
+  {
+   "name": "calculator",
+   "component": "CalculatorIcon",
+   "title": "Calculator",
+   "group": "Objects",
+   "lucide": "calculator",
+   "keywords": [
+    "math",
+    "calculate"
+   ]
+  },
+  {
+   "name": "qr-code",
+   "component": "QrCodeIcon",
+   "title": "Qr code",
+   "group": "Commerce",
+   "lucide": "qr-code",
+   "keywords": [
+    "scan",
+    "code"
+   ]
+  },
+  {
+   "name": "line-chart",
+   "component": "LineChartIcon",
+   "title": "Line chart",
+   "group": "Data",
+   "lucide": "chart-line",
+   "keywords": [
+    "line",
+    "chart",
+    "graph",
+    "analytics"
+   ]
+  },
+  {
+   "name": "percent",
+   "component": "PercentIcon",
+   "title": "Percent",
+   "group": "Data",
+   "lucide": "percent",
+   "keywords": [
+    "discount",
+    "rate",
+    "percentage"
+   ]
+  },
+  {
+   "name": "cpu",
+   "component": "CpuIcon",
+   "title": "Cpu",
+   "group": "Devices",
+   "lucide": "cpu",
+   "keywords": [
+    "chip",
+    "processor",
+    "compute"
+   ]
+  },
+  {
+   "name": "hard-drive",
+   "component": "HardDriveIcon",
+   "title": "Hard drive",
+   "group": "Devices",
+   "lucide": "hard-drive",
+   "keywords": [
+    "disk",
+    "storage",
+    "drive"
+   ]
+  },
+  {
+   "name": "battery",
+   "component": "BatteryIcon",
+   "title": "Battery",
+   "group": "Devices",
+   "lucide": "battery",
+   "keywords": [
+    "power",
+    "charge"
+   ]
+  },
+  {
+   "name": "plug",
+   "component": "PlugIcon",
+   "title": "Plug",
+   "group": "Devices",
+   "lucide": "plug",
+   "keywords": [
+    "power",
+    "connect",
+    "integration"
+   ]
+  },
+  {
+   "name": "bug",
+   "component": "BugIcon",
+   "title": "Bug",
+   "group": "Development",
+   "lucide": "bug",
+   "keywords": [
+    "issue",
+    "error",
+    "debug"
+   ]
+  },
+  {
+   "name": "brain",
+   "component": "BrainIcon",
+   "title": "Brain",
+   "group": "AI",
+   "lucide": "brain",
+   "keywords": [
+    "ai",
+    "mind",
+    "think",
+    "model"
+   ]
+  },
+  {
+   "name": "puzzle",
+   "component": "PuzzleIcon",
+   "title": "Puzzle",
+   "group": "Development",
+   "lucide": "puzzle",
+   "keywords": [
+    "integration",
+    "plugin",
+    "extension"
+   ]
+  },
+  {
+   "name": "fingerprint",
+   "component": "FingerprintIcon",
+   "title": "Fingerprint",
+   "group": "Security",
+   "lucide": "fingerprint",
+   "keywords": [
+    "biometric",
+    "touch",
+    "id",
+    "auth"
+   ]
+  },
+  {
+   "name": "calendar-check",
+   "component": "CalendarCheckIcon",
+   "title": "Calendar check",
+   "group": "Objects",
+   "lucide": "calendar-check",
+   "keywords": [
+    "booked",
+    "scheduled",
+    "confirmed"
+   ]
+  },
+  {
+   "name": "alarm-clock",
+   "component": "AlarmClockIcon",
+   "title": "Alarm clock",
+   "group": "Objects",
+   "lucide": "alarm-clock",
+   "keywords": [
+    "alarm",
+    "reminder",
+    "wake"
+   ]
+  },
+  {
+   "name": "hourglass",
+   "component": "HourglassIcon",
+   "title": "Hourglass",
+   "group": "Objects",
+   "lucide": "hourglass",
+   "keywords": [
+    "wait",
+    "pending",
+    "time"
+   ]
+  },
+  {
+   "name": "map",
+   "component": "MapIcon",
+   "title": "Map",
+   "group": "Navigation",
+   "lucide": "map",
+   "keywords": [
+    "directions",
+    "location"
+   ]
+  },
+  {
+   "name": "navigation",
+   "component": "NavigationIcon",
+   "title": "Navigation",
+   "group": "Navigation",
+   "lucide": "navigation",
+   "keywords": [
+    "location",
+    "direction",
+    "gps"
+   ]
+  },
+  {
+   "name": "compass",
+   "component": "CompassIcon",
+   "title": "Compass",
+   "group": "Navigation",
+   "lucide": "compass",
+   "keywords": [
+    "explore",
+    "direction"
+   ]
+  },
+  {
+   "name": "plane",
+   "component": "PlaneIcon",
+   "title": "Plane",
+   "group": "Navigation",
+   "lucide": "plane",
+   "keywords": [
+    "flight",
+    "travel",
+    "airplane"
+   ]
+  },
+  {
+   "name": "circle-dashed",
+   "component": "CircleDashedIcon",
+   "title": "Circle dashed",
+   "group": "Status",
+   "lucide": "circle-dashed",
+   "keywords": [
+    "draft",
+    "pending",
+    "empty"
+   ]
+  },
+  {
+   "name": "octagon-alert",
+   "component": "OctagonAlertIcon",
+   "title": "Octagon alert",
+   "group": "Status",
+   "lucide": "octagon-alert",
+   "keywords": [
+    "error",
+    "stop",
+    "danger"
+   ]
+  },
+  {
+   "name": "bookmark-check",
+   "component": "BookmarkCheckIcon",
+   "title": "Bookmark check",
+   "group": "Objects",
+   "lucide": "bookmark-check",
+   "keywords": [
+    "saved",
+    "read",
+    "later"
+   ]
+  },
+  {
+   "name": "star-half",
+   "component": "StarHalfIcon",
+   "title": "Star half",
+   "group": "Objects",
+   "lucide": "star-half",
+   "keywords": [
+    "rating",
+    "review",
+    "half"
+   ]
+  },
+  {
+   "name": "check-check",
+   "component": "CheckCheckIcon",
+   "title": "Check check",
+   "group": "Interface",
+   "lucide": "check-check",
+   "keywords": [
+    "read",
+    "seen",
+    "double",
+    "tick",
+    "delivered"
+   ]
+  },
+  {
+   "name": "mouse-pointer",
+   "component": "MousePointerIcon",
+   "title": "Mouse pointer",
+   "group": "Interface",
+   "lucide": "mouse-pointer",
+   "keywords": [
+    "cursor",
+    "pointer",
+    "click",
+    "select"
+   ]
+  },
+  {
+   "name": "expand",
+   "component": "ExpandIcon",
+   "title": "Expand",
+   "group": "Arrows",
+   "lucide": "expand",
+   "keywords": [
+    "fullscreen",
+    "enlarge"
+   ]
+  },
+  {
+   "name": "list-ordered",
+   "component": "ListOrderedIcon",
+   "title": "List ordered",
+   "group": "Text",
+   "lucide": "list-ordered",
+   "keywords": [
+    "numbered",
+    "list",
+    "steps"
+   ]
+  },
+  {
+   "name": "heading",
+   "component": "HeadingIcon",
+   "title": "Heading",
+   "group": "Text",
+   "lucide": "heading",
+   "keywords": [
+    "title",
+    "h1",
+    "header"
+   ]
+  },
+  {
+   "name": "align-center",
+   "component": "AlignCenterIcon",
+   "title": "Align center",
+   "group": "Text",
+   "lucide": "align-center",
+   "keywords": [
+    "center",
+    "text"
+   ]
+  },
+  {
+   "name": "align-right",
+   "component": "AlignRightIcon",
+   "title": "Align right",
+   "group": "Text",
+   "lucide": "align-right",
+   "keywords": [
+    "right",
+    "text"
+   ]
+  },
+  {
+   "name": "unlink",
+   "component": "UnlinkIcon",
+   "title": "Unlink",
+   "group": "Text",
+   "lucide": "unlink",
+   "keywords": [
+    "broken",
+    "link",
+    "detach",
+    "disconnect"
+   ]
+  },
+  {
+   "name": "languages",
+   "component": "LanguagesIcon",
+   "title": "Languages",
+   "group": "Text",
+   "lucide": "languages",
+   "keywords": [
+    "translate",
+    "language",
+    "locale",
+    "i18n"
+   ]
+  },
+  {
+   "name": "file-minus",
+   "component": "FileMinusIcon",
+   "title": "File minus",
+   "group": "Files",
+   "lucide": "file-minus",
+   "keywords": [
+    "remove",
+    "document"
+   ]
+  },
+  {
+   "name": "file-search",
+   "component": "FileSearchIcon",
+   "title": "File search",
+   "group": "Files",
+   "lucide": "file-search",
+   "keywords": [
+    "find",
+    "document",
+    "lookup"
+   ]
+  },
+  {
+   "name": "file-spreadsheet",
+   "component": "FileSpreadsheetIcon",
+   "title": "File spreadsheet",
+   "group": "Files",
+   "lucide": "file-spreadsheet",
+   "keywords": [
+    "sheet",
+    "excel",
+    "csv",
+    "table"
+   ]
+  },
+  {
+   "name": "folder-check",
+   "component": "FolderCheckIcon",
+   "title": "Folder check",
+   "group": "Files",
+   "lucide": "folder-check",
+   "keywords": [
+    "done",
+    "synced",
+    "directory"
+   ]
+  },
+  {
+   "name": "sticky-note",
+   "component": "StickyNoteIcon",
+   "title": "Sticky note",
+   "group": "Files",
+   "lucide": "sticky-note",
+   "keywords": [
+    "note",
+    "memo",
+    "post-it"
+   ]
+  },
+  {
+   "name": "newspaper",
+   "component": "NewspaperIcon",
+   "title": "Newspaper",
+   "group": "Files",
+   "lucide": "newspaper",
+   "keywords": [
+    "news",
+    "blog",
+    "article",
+    "press"
+   ]
+  },
+  {
+   "name": "rss",
+   "component": "RssIcon",
+   "title": "Rss",
+   "group": "Communication",
+   "lucide": "rss",
+   "keywords": [
+    "feed",
+    "subscribe",
+    "blog"
+   ]
+  },
+  {
+   "name": "megaphone",
+   "component": "MegaphoneIcon",
+   "title": "Megaphone",
+   "group": "Communication",
+   "lucide": "megaphone",
+   "keywords": [
+    "announce",
+    "announcement",
+    "marketing",
+    "broadcast"
+   ]
+  },
+  {
+   "name": "user-round",
+   "component": "UserRoundIcon",
+   "title": "User round",
+   "group": "People",
+   "lucide": "user-round",
+   "keywords": [
+    "person",
+    "account",
+    "profile",
+    "avatar"
+   ]
+  },
+  {
+   "name": "users-round",
+   "component": "UsersRoundIcon",
+   "title": "Users round",
+   "group": "People",
+   "lucide": "users-round",
+   "keywords": [
+    "team",
+    "people",
+    "group",
+    "members"
+   ]
+  },
+  {
+   "name": "hand",
+   "component": "HandIcon",
+   "title": "Hand",
+   "group": "People",
+   "lucide": "hand",
+   "keywords": [
+    "wave",
+    "raise",
+    "stop",
+    "hi"
+   ]
+  },
+  {
+   "name": "dollar-sign",
+   "component": "DollarSignIcon",
+   "title": "Dollar sign",
+   "group": "Commerce",
+   "lucide": "dollar-sign",
+   "keywords": [
+    "money",
+    "price",
+    "usd",
+    "currency"
+   ]
+  },
+  {
+   "name": "piggy-bank",
+   "component": "PiggyBankIcon",
+   "title": "Piggy bank",
+   "group": "Commerce",
+   "lucide": "piggy-bank",
+   "keywords": [
+    "savings",
+    "save",
+    "money"
+   ]
+  },
+  {
+   "name": "barcode",
+   "component": "BarcodeIcon",
+   "title": "Barcode",
+   "group": "Commerce",
+   "lucide": "barcode",
+   "keywords": [
+    "scan",
+    "product",
+    "sku"
+   ]
+  },
+  {
+   "name": "gem",
+   "component": "GemIcon",
+   "title": "Gem",
+   "group": "Commerce",
+   "lucide": "gem",
+   "keywords": [
+    "premium",
+    "diamond",
+    "pro",
+    "value"
+   ]
+  },
+  {
+   "name": "tablet",
+   "component": "TabletIcon",
+   "title": "Tablet",
+   "group": "Devices",
+   "lucide": "tablet",
+   "keywords": [
+    "ipad",
+    "device"
+   ]
+  },
+  {
+   "name": "watch",
+   "component": "WatchIcon",
+   "title": "Watch",
+   "group": "Devices",
+   "lucide": "watch",
+   "keywords": [
+    "time",
+    "wearable"
+   ]
+  },
+  {
+   "name": "mouse",
+   "component": "MouseIcon",
+   "title": "Mouse",
+   "group": "Devices",
+   "lucide": "mouse",
+   "keywords": [
+    "click",
+    "device"
+   ]
+  },
+  {
+   "name": "wifi-off",
+   "component": "WifiOffIcon",
+   "title": "Wifi off",
+   "group": "Devices",
+   "lucide": "wifi-off",
+   "keywords": [
+    "offline",
+    "no",
+    "connection",
+    "disconnected"
+   ]
+  },
+  {
+   "name": "film",
+   "component": "FilmIcon",
+   "title": "Film",
+   "group": "Media",
+   "lucide": "film",
+   "keywords": [
+    "movie",
+    "video",
+    "reel",
+    "cinema"
+   ]
+  },
+  {
+   "name": "image-plus",
+   "component": "ImagePlusIcon",
+   "title": "Image plus",
+   "group": "Media",
+   "lucide": "image-plus",
+   "keywords": [
+    "add",
+    "image",
+    "upload",
+    "photo"
+   ]
+  },
+  {
+   "name": "repeat",
+   "component": "RepeatIcon",
+   "title": "Repeat",
+   "group": "Media",
+   "lucide": "repeat",
+   "keywords": [
+    "loop",
+    "again",
+    "recurring"
+   ]
+  },
+  {
+   "name": "shuffle",
+   "component": "ShuffleIcon",
+   "title": "Shuffle",
+   "group": "Media",
+   "lucide": "shuffle",
+   "keywords": [
+    "random",
+    "mix"
+   ]
+  },
+  {
+   "name": "volume-1",
+   "component": "Volume1Icon",
+   "title": "Volume 1",
+   "group": "Media",
+   "lucide": "volume-1",
+   "keywords": [
+    "volume",
+    "low",
+    "sound",
+    "speaker"
+   ]
+  },
+  {
+   "name": "crop",
+   "component": "CropIcon",
+   "title": "Crop",
+   "group": "Design",
+   "lucide": "crop",
+   "keywords": [
+    "trim",
+    "resize",
+    "image"
+   ]
+  },
+  {
+   "name": "bar-chart-horizontal",
+   "component": "BarChartHorizontalIcon",
+   "title": "Bar chart horizontal",
+   "group": "Data",
+   "lucide": "chart-bar",
+   "keywords": [
+    "horizontal",
+    "bar",
+    "chart",
+    "ranking",
+    "analytics"
+   ]
+  },
+  {
+   "name": "area-chart",
+   "component": "AreaChartIcon",
+   "title": "Area chart",
+   "group": "Data",
+   "lucide": "chart-area",
+   "keywords": [
+    "area",
+    "chart",
+    "graph",
+    "analytics"
+   ]
+  },
+  {
+   "name": "workflow",
+   "component": "WorkflowIcon",
+   "title": "Workflow",
+   "group": "Development",
+   "lucide": "workflow",
+   "keywords": [
+    "automation",
+    "flow",
+    "steps",
+    "pipeline"
+   ]
+  },
+  {
+   "name": "webhook",
+   "component": "WebhookIcon",
+   "title": "Webhook",
+   "group": "Development",
+   "lucide": "webhook",
+   "keywords": [
+    "hook",
+    "integration",
+    "api",
+    "event"
+   ]
+  },
+  {
+   "name": "git-commit",
+   "component": "GitCommitIcon",
+   "title": "Git commit",
+   "group": "Development",
+   "lucide": "git-commit-horizontal",
+   "keywords": [
+    "commit",
+    "git",
+    "version"
+   ]
+  },
+  {
+   "name": "wrench",
+   "component": "WrenchIcon",
+   "title": "Wrench",
+   "group": "Development",
+   "lucide": "wrench",
+   "keywords": [
+    "tool",
+    "settings",
+    "fix",
+    "maintenance"
+   ]
+  },
+  {
+   "name": "scan-face",
+   "component": "ScanFaceIcon",
+   "title": "Scan face",
+   "group": "Security",
+   "lucide": "scan-face",
+   "keywords": [
+    "face",
+    "id",
+    "recognition",
+    "biometric"
+   ]
+  },
+  {
+   "name": "shield-alert",
+   "component": "ShieldAlertIcon",
+   "title": "Shield alert",
+   "group": "Security",
+   "lucide": "shield-alert",
+   "keywords": [
+    "security",
+    "warning",
+    "threat"
+   ]
+  },
+  {
+   "name": "trophy",
+   "component": "TrophyIcon",
+   "title": "Trophy",
+   "group": "Objects",
+   "lucide": "trophy",
+   "keywords": [
+    "winner",
+    "award",
+    "achievement",
+    "prize"
+   ]
+  },
+  {
+   "name": "award",
+   "component": "AwardIcon",
+   "title": "Award",
+   "group": "Objects",
+   "lucide": "award",
+   "keywords": [
+    "badge",
+    "medal",
+    "achievement",
+    "ribbon"
+   ]
+  },
+  {
+   "name": "graduation-cap",
+   "component": "GraduationCapIcon",
+   "title": "Graduation cap",
+   "group": "Objects",
+   "lucide": "graduation-cap",
+   "keywords": [
+    "education",
+    "school",
+    "course",
+    "learn"
+   ]
+  },
+  {
+   "name": "palette",
+   "component": "PaletteIcon",
+   "title": "Palette",
+   "group": "Design",
+   "lucide": "palette",
+   "keywords": [
+    "colour",
+    "color",
+    "theme",
+    "design",
+    "paint"
+   ]
+  },
+  {
+   "name": "coffee",
+   "component": "CoffeeIcon",
+   "title": "Coffee",
+   "group": "Objects",
+   "lucide": "coffee",
+   "keywords": [
+    "cup",
+    "break",
+    "cafe",
+    "drink"
+   ]
+  },
+  {
+   "name": "calendar-plus",
+   "component": "CalendarPlusIcon",
+   "title": "Calendar plus",
+   "group": "Objects",
+   "lucide": "calendar-plus",
+   "keywords": [
+    "add",
+    "event",
+    "schedule",
+    "new"
+   ]
+  },
+  {
+   "name": "book",
+   "component": "BookIcon",
+   "title": "Book",
+   "group": "Objects",
+   "lucide": "book",
+   "keywords": [
+    "docs",
+    "guide",
+    "library",
+    "read"
+   ]
+  },
+  {
+   "name": "scale",
+   "component": "ScaleIcon",
+   "title": "Scale",
+   "group": "Objects",
+   "lucide": "scale",
+   "keywords": [
+    "balance",
+    "law",
+    "legal",
+    "compare",
+    "justice"
+   ]
+  },
+  {
+   "name": "car",
+   "component": "CarIcon",
+   "title": "Car",
+   "group": "Navigation",
+   "lucide": "car",
+   "keywords": [
+    "vehicle",
+    "drive",
+    "auto",
+    "transport"
+   ]
+  },
+  {
+   "name": "cloud-rain",
+   "component": "CloudRainIcon",
+   "title": "Cloud rain",
+   "group": "Nature",
+   "lucide": "cloud-rain",
+   "keywords": [
+    "rain",
+    "weather"
+   ]
+  },
+  {
+   "name": "snowflake",
+   "component": "SnowflakeIcon",
+   "title": "Snowflake",
+   "group": "Nature",
+   "lucide": "snowflake",
+   "keywords": [
+    "snow",
+    "cold",
+    "winter",
+    "freeze"
+   ]
+  },
+  {
+   "name": "leaf",
+   "component": "LeafIcon",
+   "title": "Leaf",
+   "group": "Nature",
+   "lucide": "leaf",
+   "keywords": [
+    "eco",
+    "nature",
+    "green",
+    "plant",
+    "sustainability"
+   ]
+  },
+  {
+   "name": "circle-pause",
+   "component": "CirclePauseIcon",
+   "title": "Circle pause",
+   "group": "Status",
+   "lucide": "circle-pause",
+   "keywords": [
+    "pause",
+    "paused"
+   ]
+  },
+  {
+   "name": "circle-stop",
+   "component": "CircleStopIcon",
+   "title": "Circle stop",
+   "group": "Status",
+   "lucide": "circle-stop",
+   "keywords": [
+    "stop",
+    "record"
+   ]
+  },
+  {
+   "name": "badge-alert",
+   "component": "BadgeAlertIcon",
+   "title": "Badge alert",
+   "group": "Status",
+   "lucide": "badge-alert",
+   "keywords": [
+    "warning",
+    "attention",
+    "unverified"
+   ]
+  },
+  {
+   "name": "life-buoy",
+   "component": "LifeBuoyIcon",
+   "title": "Life buoy",
+   "group": "Status",
+   "lucide": "life-buoy",
+   "keywords": [
+    "support",
+    "help",
+    "lifebuoy",
+    "rescue"
+   ]
+  },
+  {
+   "name": "square-pen",
+   "component": "SquarePenIcon",
+   "title": "Square pen",
+   "group": "Actions",
+   "lucide": "square-pen",
+   "keywords": [
+    "edit",
+    "write",
+    "compose"
+   ]
+  },
+  {
+   "name": "panel-left-close",
+   "component": "PanelLeftCloseIcon",
+   "title": "Panel left close",
+   "group": "Interface",
+   "lucide": "panel-left-close",
+   "keywords": [
+    "collapse",
+    "sidebar",
+    "hide"
+   ]
+  },
+  {
+   "name": "panel-left-open",
+   "component": "PanelLeftOpenIcon",
+   "title": "Panel left open",
+   "group": "Interface",
+   "lucide": "panel-left-open",
+   "keywords": [
+    "expand",
+    "sidebar",
+    "show"
+   ]
+  },
+  {
+   "name": "list-filter",
+   "component": "ListFilterIcon",
+   "title": "List filter",
+   "group": "Interface",
+   "lucide": "list-filter",
+   "keywords": [
+    "filter",
+    "sort",
+    "refine"
+   ]
+  },
+  {
+   "name": "circle-minus",
+   "component": "CircleMinusIcon",
+   "title": "Circle minus",
+   "group": "Status",
+   "lucide": "circle-minus",
+   "keywords": [
+    "remove",
+    "subtract"
+   ]
+  },
+  {
+   "name": "asterisk",
+   "component": "AsteriskIcon",
+   "title": "Asterisk",
+   "group": "Text",
+   "lucide": "asterisk",
+   "keywords": [
+    "required",
+    "star",
+    "wildcard"
+   ]
+  },
+  {
+   "name": "power",
+   "component": "PowerIcon",
+   "title": "Power",
+   "group": "Interface",
+   "lucide": "power",
+   "keywords": [
+    "on",
+    "off",
+    "shutdown"
+   ]
+  },
+  {
+   "name": "infinity",
+   "component": "InfinityIcon",
+   "title": "Infinity",
+   "group": "Interface",
+   "lucide": "infinity",
+   "keywords": [
+    "unlimited",
+    "forever",
+    "loop"
+   ]
+  },
+  {
+   "name": "list-tree",
+   "component": "ListTreeIcon",
+   "title": "List tree",
+   "group": "Text",
+   "lucide": "list-tree",
+   "keywords": [
+    "tree",
+    "hierarchy",
+    "nested",
+    "outline"
+   ]
+  },
+  {
+   "name": "list-todo",
+   "component": "ListTodoIcon",
+   "title": "List todo",
+   "group": "Text",
+   "lucide": "list-todo",
+   "keywords": [
+    "tasks",
+    "checklist",
+    "todo"
+   ]
+  },
+  {
+   "name": "message-square-plus",
+   "component": "MessageSquarePlusIcon",
+   "title": "Message square plus",
+   "group": "Communication",
+   "lucide": "message-square-plus",
+   "keywords": [
+    "new",
+    "chat",
+    "conversation",
+    "compose"
+   ]
+  },
+  {
+   "name": "bell-dot",
+   "component": "BellDotIcon",
+   "title": "Bell dot",
+   "group": "Communication",
+   "lucide": "bell-dot",
+   "keywords": [
+    "unread",
+    "notification",
+    "badge"
+   ]
+  },
+  {
+   "name": "headset",
+   "component": "HeadsetIcon",
+   "title": "Headset",
+   "group": "Communication",
+   "lucide": "headset",
+   "keywords": [
+    "support",
+    "call",
+    "center",
+    "help"
+   ]
+  },
+  {
+   "name": "radio",
+   "component": "RadioIcon",
+   "title": "Radio",
+   "group": "Communication",
+   "lucide": "radio",
+   "keywords": [
+    "live",
+    "broadcast",
+    "streaming"
+   ]
+  },
+  {
+   "name": "contact",
+   "component": "ContactIcon",
+   "title": "Contact",
+   "group": "People",
+   "lucide": "contact",
+   "keywords": [
+    "address",
+    "book",
+    "contacts",
+    "crm",
+    "contact-round"
+   ]
+  },
+  {
+   "name": "user-cog",
+   "component": "UserCogIcon",
+   "title": "User cog",
+   "group": "People",
+   "lucide": "user-cog",
+   "keywords": [
+    "account",
+    "settings",
+    "preferences",
+    "profile"
+   ]
+  },
+  {
+   "name": "frown",
+   "component": "FrownIcon",
+   "title": "Frown",
+   "group": "People",
+   "lucide": "frown",
+   "keywords": [
+    "sad",
+    "unhappy",
+    "feedback"
+   ]
+  },
+  {
+   "name": "accessibility",
+   "component": "AccessibilityIcon",
+   "title": "Accessibility",
+   "group": "People",
+   "lucide": "accessibility",
+   "keywords": [
+    "a11y",
+    "universal",
+    "access"
+   ]
+  },
+  {
+   "name": "file-json",
+   "component": "FileJsonIcon",
+   "title": "File json",
+   "group": "Files",
+   "lucide": "file-json",
+   "keywords": [
+    "json",
+    "data",
+    "config"
+   ]
+  },
+  {
+   "name": "folder-kanban",
+   "component": "FolderKanbanIcon",
+   "title": "Folder kanban",
+   "group": "Files",
+   "lucide": "folder-kanban",
+   "keywords": [
+    "project",
+    "board"
+   ]
+  },
+  {
+   "name": "clipboard-list",
+   "component": "ClipboardListIcon",
+   "title": "Clipboard list",
+   "group": "Files",
+   "lucide": "clipboard-list",
+   "keywords": [
+    "tasks",
+    "list",
+    "notes"
+   ]
+  },
+  {
+   "name": "clipboard-paste",
+   "component": "ClipboardPasteIcon",
+   "title": "Clipboard paste",
+   "group": "Files",
+   "lucide": "clipboard-paste",
+   "keywords": [
+    "paste",
+    "insert"
+   ]
+  },
+  {
+   "name": "scroll-text",
+   "component": "ScrollTextIcon",
+   "title": "Scroll text",
+   "group": "Files",
+   "lucide": "scroll-text",
+   "keywords": [
+    "terms",
+    "changelog",
+    "legal",
+    "log"
+   ]
+  },
+  {
+   "name": "notebook-pen",
+   "component": "NotebookPenIcon",
+   "title": "Notebook pen",
+   "group": "Files",
+   "lucide": "notebook-pen",
+   "keywords": [
+    "notes",
+    "journal",
+    "write"
+   ]
+  },
+  {
+   "name": "library",
+   "component": "LibraryIcon",
+   "title": "Library",
+   "group": "Files",
+   "lucide": "library-big",
+   "keywords": [
+    "books",
+    "docs",
+    "knowledge"
+   ]
+  },
+  {
+   "name": "archive-restore",
+   "component": "ArchiveRestoreIcon",
+   "title": "Archive restore",
+   "group": "Files",
+   "lucide": "archive-restore",
+   "keywords": [
+    "unarchive",
+    "restore"
+   ]
+  },
+  {
+   "name": "images",
+   "component": "ImagesIcon",
+   "title": "Images",
+   "group": "Media",
+   "lucide": "images",
+   "keywords": [
+    "gallery",
+    "photos",
+    "media"
+   ]
+  },
+  {
+   "name": "image-off",
+   "component": "ImageOffIcon",
+   "title": "Image off",
+   "group": "Media",
+   "lucide": "image-off",
+   "keywords": [
+    "no",
+    "image",
+    "broken",
+    "missing"
+   ]
+  },
+  {
+   "name": "pen-tool",
+   "component": "PenToolIcon",
+   "title": "Pen tool",
+   "group": "Design",
+   "lucide": "pen-tool",
+   "keywords": [
+    "vector",
+    "bezier",
+    "design",
+    "path"
+   ]
+  },
+  {
+   "name": "pipette",
+   "component": "PipetteIcon",
+   "title": "Pipette",
+   "group": "Design",
+   "lucide": "pipette",
+   "keywords": [
+    "eyedropper",
+    "colour",
+    "color",
+    "picker"
+   ]
+  },
+  {
+   "name": "ruler",
+   "component": "RulerIcon",
+   "title": "Ruler",
+   "group": "Design",
+   "lucide": "ruler",
+   "keywords": [
+    "measure",
+    "size",
+    "dimensions"
+   ]
+  },
+  {
+   "name": "paintbrush",
+   "component": "PaintbrushIcon",
+   "title": "Paintbrush",
+   "group": "Design",
+   "lucide": "paintbrush",
+   "keywords": [
+    "brush",
+    "paint",
+    "theme",
+    "style"
+   ]
+  },
+  {
+   "name": "component",
+   "component": "ComponentIcon",
+   "title": "Component",
+   "group": "Design",
+   "lucide": "component",
+   "keywords": [
+    "design",
+    "system",
+    "figma",
+    "symbol"
+   ]
+  },
+  {
+   "name": "shapes",
+   "component": "ShapesIcon",
+   "title": "Shapes",
+   "group": "Design",
+   "lucide": "shapes",
+   "keywords": [
+    "design",
+    "elements",
+    "geometry"
+   ]
+  },
+  {
+   "name": "git-fork",
+   "component": "GitForkIcon",
+   "title": "Git fork",
+   "group": "Development",
+   "lucide": "git-fork",
+   "keywords": [
+    "fork",
+    "branch",
+    "repository"
+   ]
+  },
+  {
+   "name": "split",
+   "component": "SplitIcon",
+   "title": "Split",
+   "group": "Development",
+   "lucide": "split",
+   "keywords": [
+    "ab",
+    "test",
+    "fork",
+    "divide"
+   ]
+  },
+  {
+   "name": "route",
+   "component": "RouteIcon",
+   "title": "Route",
+   "group": "Development",
+   "lucide": "route",
+   "keywords": [
+    "path",
+    "journey",
+    "directions"
+   ]
+  },
+  {
+   "name": "flask-conical",
+   "component": "FlaskConicalIcon",
+   "title": "Flask conical",
+   "group": "Development",
+   "lucide": "flask-conical",
+   "keywords": [
+    "labs",
+    "beta",
+    "experiment",
+    "science"
+   ]
+  },
+  {
+   "name": "unplug",
+   "component": "UnplugIcon",
+   "title": "Unplug",
+   "group": "Development",
+   "lucide": "unplug",
+   "keywords": [
+    "disconnect",
+    "integration",
+    "plug"
+   ]
+  },
+  {
+   "name": "radar",
+   "component": "RadarIcon",
+   "title": "Radar",
+   "group": "Data",
+   "lucide": "radar",
+   "keywords": [
+    "monitor",
+    "scan",
+    "detect"
+   ]
+  },
+  {
+   "name": "signal",
+   "component": "SignalIcon",
+   "title": "Signal",
+   "group": "Data",
+   "lucide": "signal",
+   "keywords": [
+    "strength",
+    "network",
+    "bars"
+   ]
+  },
+  {
+   "name": "sigma",
+   "component": "SigmaIcon",
+   "title": "Sigma",
+   "group": "Data",
+   "lucide": "sigma",
+   "keywords": [
+    "sum",
+    "formula",
+    "total"
+   ]
+  },
+  {
+   "name": "badge-percent",
+   "component": "BadgePercentIcon",
+   "title": "Badge percent",
+   "group": "Commerce",
+   "lucide": "badge-percent",
+   "keywords": [
+    "discount",
+    "sale",
+    "offer"
+   ]
+  },
+  {
+   "name": "hand-coins",
+   "component": "HandCoinsIcon",
+   "title": "Hand coins",
+   "group": "Commerce",
+   "lucide": "hand-coins",
+   "keywords": [
+    "payment",
+    "pay",
+    "tip",
+    "donate"
+   ]
+  },
+  {
+   "name": "boxes",
+   "component": "BoxesIcon",
+   "title": "Boxes",
+   "group": "Commerce",
+   "lucide": "boxes",
+   "keywords": [
+    "inventory",
+    "packages",
+    "stock"
+   ]
+  },
+  {
+   "name": "package-open",
+   "component": "PackageOpenIcon",
+   "title": "Package open",
+   "group": "Commerce",
+   "lucide": "package-open",
+   "keywords": [
+    "unbox",
+    "release",
+    "open",
+    "box"
+   ]
+  },
+  {
+   "name": "cookie",
+   "component": "CookieIcon",
+   "title": "Cookie",
+   "group": "Security",
+   "lucide": "cookie",
+   "keywords": [
+    "consent",
+    "privacy"
+   ]
+  },
+  {
+   "name": "shield-off",
+   "component": "ShieldOffIcon",
+   "title": "Shield off",
+   "group": "Security",
+   "lucide": "shield-off",
+   "keywords": [
+    "unprotected",
+    "security",
+    "disabled"
+   ]
+  },
+  {
+   "name": "telescope",
+   "component": "TelescopeIcon",
+   "title": "Telescope",
+   "group": "Objects",
+   "lucide": "telescope",
+   "keywords": [
+    "explore",
+    "discover",
+    "roadmap",
+    "vision"
+   ]
+  },
+  {
+   "name": "stamp",
+   "component": "StampIcon",
+   "title": "Stamp",
+   "group": "Objects",
+   "lucide": "stamp",
+   "keywords": [
+    "approve",
+    "seal",
+    "brand"
+   ]
+  },
+  {
+   "name": "sprout",
+   "component": "SproutIcon",
+   "title": "Sprout",
+   "group": "Nature",
+   "lucide": "sprout",
+   "keywords": [
+    "growth",
+    "grow",
+    "plant",
+    "start"
+   ]
+  },
+  {
+   "name": "party-popper",
+   "component": "PartyPopperIcon",
+   "title": "Party popper",
+   "group": "Objects",
+   "lucide": "party-popper",
+   "keywords": [
+    "celebrate",
+    "success",
+    "confetti"
+   ]
+  },
+  {
+   "name": "heart-pulse",
+   "component": "HeartPulseIcon",
+   "title": "Heart pulse",
+   "group": "Health",
+   "lucide": "heart-pulse",
+   "keywords": [
+    "health",
+    "uptime",
+    "vitals"
+   ]
+  },
+  {
+   "name": "umbrella",
+   "component": "UmbrellaIcon",
+   "title": "Umbrella",
+   "group": "Objects",
+   "lucide": "umbrella",
+   "keywords": [
+    "insurance",
+    "protection",
+    "rain"
+   ]
+  },
+  {
+   "name": "thermometer",
+   "component": "ThermometerIcon",
+   "title": "Thermometer",
+   "group": "Objects",
+   "lucide": "thermometer",
+   "keywords": [
+    "temperature",
+    "heat"
+   ]
+  },
+  {
+   "name": "cloud-sun",
+   "component": "CloudSunIcon",
+   "title": "Cloud sun",
+   "group": "Nature",
+   "lucide": "cloud-sun",
+   "keywords": [
+    "weather",
+    "partly",
+    "cloudy"
+   ]
+  },
+  {
+   "name": "calendar-clock",
+   "component": "CalendarClockIcon",
+   "title": "Calendar clock",
+   "group": "Objects",
+   "lucide": "calendar-clock",
+   "keywords": [
+    "scheduled",
+    "reminder",
+    "time"
+   ]
+  },
+  {
+   "name": "crosshair",
+   "component": "CrosshairIcon",
+   "title": "Crosshair",
+   "group": "Navigation",
+   "lucide": "crosshair",
+   "keywords": [
+    "target",
+    "aim",
+    "locate"
+   ]
+  },
+  {
+   "name": "tv",
+   "component": "TvIcon",
+   "title": "Tv",
+   "group": "Devices",
+   "lucide": "tv",
+   "keywords": [
+    "television",
+    "screen",
+    "streaming"
+   ]
+  },
+  {
+   "name": "bluetooth",
+   "component": "BluetoothIcon",
+   "title": "Bluetooth",
+   "group": "Devices",
+   "lucide": "bluetooth",
+   "keywords": [
+    "wireless",
+    "pair"
+   ]
+  },
+  {
+   "name": "bot-message-square",
+   "component": "BotMessageSquareIcon",
+   "title": "Bot message square",
+   "group": "AI",
+   "lucide": "bot-message-square",
+   "keywords": [
+    "ai",
+    "assistant",
+    "chatbot",
+    "chat"
+   ]
+  },
+  {
+   "name": "brain-circuit",
+   "component": "BrainCircuitIcon",
+   "title": "Brain circuit",
+   "group": "AI",
+   "lucide": "brain-circuit",
+   "keywords": [
+    "ai",
+    "model",
+    "neural",
+    "machine",
+    "learning"
+   ]
+  },
+  {
+   "name": "audio-lines",
+   "component": "AudioLinesIcon",
+   "title": "Audio lines",
+   "group": "AI",
+   "lucide": "audio-lines",
+   "keywords": [
+    "voice",
+    "waveform",
+    "speech",
+    "audio"
+   ]
+  },
+  {
+   "name": "spell-check",
+   "component": "SpellCheckIcon",
+   "title": "Spell check",
+   "group": "Text",
+   "lucide": "spell-check",
+   "keywords": [
+    "grammar",
+    "proofread",
+    "writing"
+   ]
+  },
+  {
+   "name": "variable",
+   "component": "VariableIcon",
+   "title": "Variable",
+   "group": "Development",
+   "lucide": "variable",
+   "keywords": [
+    "x",
+    "parameter",
+    "env"
+   ]
+  },
+  {
+   "name": "container",
+   "component": "ContainerIcon",
+   "title": "Container",
+   "group": "Development",
+   "lucide": "container",
+   "keywords": [
+    "docker",
+    "deploy",
+    "shipping"
+   ]
+  },
+  {
+   "name": "git-compare",
+   "component": "GitCompareIcon",
+   "title": "Git compare",
+   "group": "Development",
+   "lucide": "git-compare",
+   "keywords": [
+    "diff",
+    "compare",
+    "changes"
+   ]
+  },
+  {
+   "name": "message-circle-more",
+   "component": "MessageCircleMoreIcon",
+   "title": "Message circle more",
+   "group": "Communication",
+   "lucide": "message-circle-more",
+   "keywords": [
+    "typing",
+    "chat",
+    "reply"
+   ]
+  },
+  {
+   "name": "message-circle-question",
+   "component": "MessageCircleQuestionIcon",
+   "title": "Message circle question",
+   "group": "Communication",
+   "lucide": "message-circle-question",
+   "keywords": [
+    "faq",
+    "help",
+    "ask"
+   ]
+  },
+  {
+   "name": "mail-check",
+   "component": "MailCheckIcon",
+   "title": "Mail check",
+   "group": "Communication",
+   "lucide": "mail-check",
+   "keywords": [
+    "verified",
+    "sent",
+    "email",
+    "confirmed"
+   ]
+  },
+  {
+   "name": "phone-incoming",
+   "component": "PhoneIncomingIcon",
+   "title": "Phone incoming",
+   "group": "Devices",
+   "lucide": "phone-incoming",
+   "keywords": [
+    "incoming",
+    "call",
+    "ringing"
+   ]
+  },
+  {
+   "name": "file-down",
+   "component": "FileDownIcon",
+   "title": "File down",
+   "group": "Files",
+   "lucide": "file-down",
+   "keywords": [
+    "export",
+    "download",
+    "document"
+   ]
+  },
+  {
+   "name": "file-up",
+   "component": "FileUpIcon",
+   "title": "File up",
+   "group": "Files",
+   "lucide": "file-up",
+   "keywords": [
+    "import",
+    "upload",
+    "document"
+   ]
+  },
+  {
+   "name": "file-lock",
+   "component": "FileLockIcon",
+   "title": "File lock",
+   "group": "Files",
+   "lucide": "file-lock",
+   "keywords": [
+    "private",
+    "permission",
+    "secure",
+    "document"
+   ]
+  },
+  {
+   "name": "image-up",
+   "component": "ImageUpIcon",
+   "title": "Image up",
+   "group": "Media",
+   "lucide": "image-up",
+   "keywords": [
+    "upload",
+    "image",
+    "photo"
+   ]
+  },
+  {
+   "name": "mouse-pointer-click",
+   "component": "MousePointerClickIcon",
+   "title": "Mouse pointer click",
+   "group": "Interface",
+   "lucide": "mouse-pointer-click",
+   "keywords": [
+    "click",
+    "cursor",
+    "cta"
+   ]
+  },
+  {
+   "name": "pin-off",
+   "component": "PinOffIcon",
+   "title": "Pin off",
+   "group": "Objects",
+   "lucide": "pin-off",
+   "keywords": [
+    "unpin"
+   ]
+  },
+  {
+   "name": "bookmark-plus",
+   "component": "BookmarkPlusIcon",
+   "title": "Bookmark plus",
+   "group": "Objects",
+   "lucide": "bookmark-plus",
+   "keywords": [
+    "save",
+    "add",
+    "bookmark"
+   ]
+  },
+  {
+   "name": "scan-line",
+   "component": "ScanLineIcon",
+   "title": "Scan line",
+   "group": "Interface",
+   "lucide": "scan-line",
+   "keywords": [
+    "scan",
+    "document",
+    "scanner"
+   ]
+  },
+  {
+   "name": "focus",
+   "component": "FocusIcon",
+   "title": "Focus",
+   "group": "Interface",
+   "lucide": "focus",
+   "keywords": [
+    "mode",
+    "center"
+   ]
+  },
+  {
+   "name": "locate",
+   "component": "LocateIcon",
+   "title": "Locate",
+   "group": "Navigation",
+   "lucide": "locate-fixed",
+   "keywords": [
+    "my",
+    "location",
+    "gps",
+    "current"
+   ]
+  },
+  {
+   "name": "delete",
+   "component": "DeleteIcon",
+   "title": "Delete",
+   "group": "Text",
+   "lucide": "delete",
+   "keywords": [
+    "backspace",
+    "erase",
+    "key"
+   ]
+  },
+  {
+   "name": "sun-moon",
+   "component": "SunMoonIcon",
+   "title": "Sun moon",
+   "group": "Interface",
+   "lucide": "sun-moon",
+   "keywords": [
+    "system",
+    "theme",
+    "appearance",
+    "auto"
+   ]
+  },
+  {
+   "name": "moon-star",
+   "component": "MoonStarIcon",
+   "title": "Moon star",
+   "group": "Interface",
+   "lucide": "moon-star",
+   "keywords": [
+    "night",
+    "dark",
+    "sleep"
+   ]
+  },
+  {
+   "name": "chart-candlestick",
+   "component": "ChartCandlestickIcon",
+   "title": "Chart candlestick",
+   "group": "Data",
+   "lucide": "chart-candlestick",
+   "keywords": [
+    "trading",
+    "finance",
+    "stocks"
+   ]
+  },
+  {
+   "name": "chart-scatter",
+   "component": "ChartScatterIcon",
+   "title": "Chart scatter",
+   "group": "Data",
+   "lucide": "chart-scatter",
+   "keywords": [
+    "scatter",
+    "plot",
+    "data",
+    "points"
+   ]
+  },
+  {
+   "name": "tags",
+   "component": "TagsIcon",
+   "title": "Tags",
+   "group": "Commerce",
+   "lucide": "tags",
+   "keywords": [
+    "labels",
+    "categories"
+   ]
+  },
+  {
+   "name": "ticket-percent",
+   "component": "TicketPercentIcon",
+   "title": "Ticket percent",
+   "group": "Commerce",
+   "lucide": "ticket-percent",
+   "keywords": [
+    "coupon",
+    "discount",
+    "promo"
+   ]
+  },
+  {
+   "name": "shirt",
+   "component": "ShirtIcon",
+   "title": "Shirt",
+   "group": "Commerce",
+   "lucide": "shirt",
+   "keywords": [
+    "clothing",
+    "apparel",
+    "fashion"
+   ]
+  },
+  {
+   "name": "warehouse",
+   "component": "WarehouseIcon",
+   "title": "Warehouse",
+   "group": "Commerce",
+   "lucide": "warehouse",
+   "keywords": [
+    "storage",
+    "inventory",
+    "logistics"
+   ]
+  },
+  {
+   "name": "monitor-smartphone",
+   "component": "MonitorSmartphoneIcon",
+   "title": "Monitor smartphone",
+   "group": "Devices",
+   "lucide": "monitor-smartphone",
+   "keywords": [
+    "responsive",
+    "devices",
+    "desktop",
+    "mobile"
+   ]
+  },
+  {
+   "name": "webcam",
+   "component": "WebcamIcon",
+   "title": "Webcam",
+   "group": "Devices",
+   "lucide": "webcam",
+   "keywords": [
+    "camera",
+    "video",
+    "call"
+   ]
+  },
+  {
+   "name": "router",
+   "component": "RouterIcon",
+   "title": "Router",
+   "group": "Devices",
+   "lucide": "router",
+   "keywords": [
+    "network",
+    "wifi",
+    "internet"
+   ]
+  },
+  {
+   "name": "battery-charging",
+   "component": "BatteryChargingIcon",
+   "title": "Battery charging",
+   "group": "Devices",
+   "lucide": "battery-charging",
+   "keywords": [
+    "charging",
+    "power"
+   ]
+  },
+  {
+   "name": "plug-zap",
+   "component": "PlugZapIcon",
+   "title": "Plug zap",
+   "group": "Devices",
+   "lucide": "plug-zap",
+   "keywords": [
+    "power",
+    "connected",
+    "electric"
+   ]
+  },
+  {
+   "name": "hammer",
+   "component": "HammerIcon",
+   "title": "Hammer",
+   "group": "Objects",
+   "lucide": "hammer",
+   "keywords": [
+    "build",
+    "tool",
+    "construct"
+   ]
+  },
+  {
+   "name": "presentation",
+   "component": "PresentationIcon",
+   "title": "Presentation",
+   "group": "Objects",
+   "lucide": "presentation",
+   "keywords": [
+    "slides",
+    "pitch",
+    "deck"
+   ]
+  },
+  {
+   "name": "clapperboard",
+   "component": "ClapperboardIcon",
+   "title": "Clapperboard",
+   "group": "Media",
+   "lucide": "clapperboard",
+   "keywords": [
+    "video",
+    "film",
+    "production"
+   ]
+  },
+  {
+   "name": "milestone",
+   "component": "MilestoneIcon",
+   "title": "Milestone",
+   "group": "Navigation",
+   "lucide": "milestone",
+   "keywords": [
+    "roadmap",
+    "goal",
+    "sign"
+   ]
+  },
+  {
+   "name": "signpost",
+   "component": "SignpostIcon",
+   "title": "Signpost",
+   "group": "Navigation",
+   "lucide": "signpost",
+   "keywords": [
+    "directions",
+    "guide"
+   ]
+  },
+  {
+   "name": "glasses",
+   "component": "GlassesIcon",
+   "title": "Glasses",
+   "group": "Objects",
+   "lucide": "glasses",
+   "keywords": [
+    "reading",
+    "view",
+    "read"
+   ]
+  },
+  {
+   "name": "gamepad",
+   "component": "GamepadIcon",
+   "title": "Gamepad",
+   "group": "Objects",
+   "lucide": "gamepad-2",
+   "keywords": [
+    "game",
+    "controller",
+    "play",
+    "gaming"
+   ]
+  },
+  {
+   "name": "dice",
+   "component": "DiceIcon",
+   "title": "Dice",
+   "group": "Objects",
+   "lucide": "dice-5",
+   "keywords": [
+    "random",
+    "game",
+    "chance"
+   ]
+  },
+  {
+   "name": "bed",
+   "component": "BedIcon",
+   "title": "Bed",
+   "group": "Objects",
+   "lucide": "bed",
+   "keywords": [
+    "hotel",
+    "sleep",
+    "stay",
+    "room"
+   ]
+  },
+  {
+   "name": "utensils",
+   "component": "UtensilsIcon",
+   "title": "Utensils",
+   "group": "Objects",
+   "lucide": "utensils",
+   "keywords": [
+    "food",
+    "restaurant",
+    "dining",
+    "eat"
+   ]
+  },
+  {
+   "name": "calendar-range",
+   "component": "CalendarRangeIcon",
+   "title": "Calendar range",
+   "group": "Objects",
+   "lucide": "calendar-range",
+   "keywords": [
+    "date",
+    "range",
+    "dates",
+    "booking"
+   ]
+  },
+  {
+   "name": "user-search",
+   "component": "UserSearchIcon",
+   "title": "User search",
+   "group": "People",
+   "lucide": "user-search",
+   "keywords": [
+    "find",
+    "people",
+    "member",
+    "lookup"
+   ]
+  },
+  {
+   "name": "hand-heart",
+   "component": "HandHeartIcon",
+   "title": "Hand heart",
+   "group": "People",
+   "lucide": "hand-heart",
+   "keywords": [
+    "donate",
+    "charity",
+    "care",
+    "give"
+   ]
+  },
+  {
+   "name": "dumbbell",
+   "component": "DumbbellIcon",
+   "title": "Dumbbell",
+   "group": "Health",
+   "lucide": "dumbbell",
+   "keywords": [
+    "fitness",
+    "gym",
+    "workout"
+   ]
+  },
+  {
+   "name": "stethoscope",
+   "component": "StethoscopeIcon",
+   "title": "Stethoscope",
+   "group": "Health",
+   "lucide": "stethoscope",
+   "keywords": [
+    "health",
+    "medical",
+    "doctor"
+   ]
+  },
+  {
+   "name": "pill",
+   "component": "PillIcon",
+   "title": "Pill",
+   "group": "Health",
+   "lucide": "pill",
+   "keywords": [
+    "medicine",
+    "pharmacy",
+    "health"
+   ]
+  },
+  {
+   "name": "paw-print",
+   "component": "PawPrintIcon",
+   "title": "Paw print",
+   "group": "Objects",
+   "lucide": "paw-print",
+   "keywords": [
+    "pets",
+    "animal",
+    "dog",
+    "cat"
+   ]
+  },
+  {
+   "name": "train",
+   "component": "TrainIcon",
+   "title": "Train",
+   "group": "Navigation",
+   "lucide": "train-front",
+   "keywords": [
+    "rail",
+    "transit"
+   ]
+  },
+  {
+   "name": "bike",
+   "component": "BikeIcon",
+   "title": "Bike",
+   "group": "Navigation",
+   "lucide": "bike",
+   "keywords": [
+    "bicycle",
+    "cycling",
+    "ride"
+   ]
+  },
+  {
+   "name": "cloud-off",
+   "component": "CloudOffIcon",
+   "title": "Cloud off",
+   "group": "Status",
+   "lucide": "cloud-off",
+   "keywords": [
+    "offline",
+    "disconnected",
+    "sync"
+   ]
+  },
+  {
+   "name": "cloud-lightning",
+   "component": "CloudLightningIcon",
+   "title": "Cloud lightning",
+   "group": "Nature",
+   "lucide": "cloud-lightning",
+   "keywords": [
+    "storm",
+    "thunder",
+    "weather",
+    "incident"
+   ]
+  },
+  {
+   "name": "wind",
+   "component": "WindIcon",
+   "title": "Wind",
+   "group": "Nature",
+   "lucide": "wind",
+   "keywords": [
+    "air",
+    "breeze",
+    "weather"
+   ]
+  },
+  {
+   "name": "flower",
+   "component": "FlowerIcon",
+   "title": "Flower",
+   "group": "Nature",
+   "lucide": "flower",
+   "keywords": [
+    "bloom",
+    "spring",
+    "nature",
+    "flower-2"
+   ]
+  },
+  {
+   "name": "mountain",
+   "component": "MountainIcon",
+   "title": "Mountain",
+   "group": "Nature",
+   "lucide": "mountain-snow",
+   "keywords": [
+    "peak",
+    "summit",
+    "goal"
+   ]
+  },
+  {
+   "name": "palmtree",
+   "component": "PalmtreeIcon",
+   "title": "Palmtree",
+   "group": "Nature",
+   "lucide": "tree-palm",
+   "keywords": [
+    "vacation",
+    "holiday",
+    "time",
+    "off",
+    "beach"
+   ]
+  },
+  {
+   "name": "heading-1",
+   "component": "Heading1Icon",
+   "title": "Heading 1",
+   "group": "Text",
+   "lucide": "heading-1",
+   "keywords": [
+    "h1",
+    "title",
+    "heading"
+   ]
+  },
+  {
+   "name": "heading-2",
+   "component": "Heading2Icon",
+   "title": "Heading 2",
+   "group": "Text",
+   "lucide": "heading-2",
+   "keywords": [
+    "h2",
+    "subtitle",
+    "heading"
+   ]
+  },
+  {
+   "name": "pilcrow",
+   "component": "PilcrowIcon",
+   "title": "Pilcrow",
+   "group": "Text",
+   "lucide": "pilcrow",
+   "keywords": [
+    "paragraph",
+    "text",
+    "block"
+   ]
+  },
+  {
+   "name": "indent",
+   "component": "IndentIcon",
+   "title": "Indent",
+   "group": "Text",
+   "lucide": "indent-increase",
+   "keywords": [
+    "tab",
+    "nest"
+   ]
+  },
+  {
+   "name": "outdent",
+   "component": "OutdentIcon",
+   "title": "Outdent",
+   "group": "Text",
+   "lucide": "indent-decrease",
+   "keywords": [
+    "unindent"
+   ]
+  },
+  {
+   "name": "align-justify",
+   "component": "AlignJustifyIcon",
+   "title": "Align justify",
+   "group": "Text",
+   "lucide": "align-justify",
+   "keywords": [
+    "justify",
+    "text"
+   ]
+  },
+  {
+   "name": "wrap-text",
+   "component": "WrapTextIcon",
+   "title": "Wrap text",
+   "group": "Text",
+   "lucide": "wrap-text",
+   "keywords": [
+    "wrap",
+    "line",
+    "break",
+    "text"
+   ]
+  },
+  {
+   "name": "sync",
+   "component": "SyncIcon",
+   "title": "Sync",
+   "group": "Actions",
+   "lucide": "refresh-cw",
+   "keywords": [
+    "reload",
+    "update",
+    "rotate"
+   ]
+  },
+  {
+   "name": "share-nodes",
+   "component": "ShareNodesIcon",
+   "title": "Share nodes",
+   "group": "Actions",
+   "lucide": "share-2",
+   "keywords": [
+    "share",
+    "network",
+    "social"
+   ]
+  },
+  {
+   "name": "arrow-down-to-line",
+   "component": "ArrowDownToLineIcon",
+   "title": "Arrow down to line",
+   "group": "Arrows",
+   "lucide": "arrow-down-to-line",
+   "keywords": [
+    "download",
+    "bottom",
+    "end"
+   ]
+  },
+  {
+   "name": "arrow-up-from-line",
+   "component": "ArrowUpFromLineIcon",
+   "title": "Arrow up from line",
+   "group": "Arrows",
+   "lucide": "arrow-up-from-line",
+   "keywords": [
+    "upload",
+    "lift",
+    "top"
+   ]
+  },
+  {
+   "name": "move-horizontal",
+   "component": "MoveHorizontalIcon",
+   "title": "Move horizontal",
+   "group": "Arrows",
+   "lucide": "move-horizontal",
+   "keywords": [
+    "resize",
+    "width",
+    "drag"
+   ]
+  },
+  {
+   "name": "circle-arrow-right",
+   "component": "CircleArrowRightIcon",
+   "title": "Circle arrow right",
+   "group": "Arrows",
+   "lucide": "circle-arrow-right",
+   "keywords": [
+    "next",
+    "continue",
+    "forward"
+   ]
+  },
+  {
+   "name": "panel-right-close",
+   "component": "PanelRightCloseIcon",
+   "title": "Panel right close",
+   "group": "Interface",
+   "lucide": "panel-right-close",
+   "keywords": [
+    "hide",
+    "inspector",
+    "collapse"
+   ]
+  },
+  {
+   "name": "panel-bottom",
+   "component": "PanelBottomIcon",
+   "title": "Panel bottom",
+   "group": "Interface",
+   "lucide": "panel-bottom",
+   "keywords": [
+    "console",
+    "footer",
+    "drawer"
+   ]
+  },
+  {
+   "name": "zap-off",
+   "component": "ZapOffIcon",
+   "title": "Zap off",
+   "group": "Status",
+   "lucide": "zap-off",
+   "keywords": [
+    "power",
+    "off",
+    "disabled"
+   ]
+  },
+  {
+   "name": "mail-plus",
+   "component": "MailPlusIcon",
+   "title": "Mail plus",
+   "group": "Communication",
+   "lucide": "mail-plus",
+   "keywords": [
+    "compose",
+    "new",
+    "email",
+    "invite"
+   ]
+  },
+  {
+   "name": "mail-x",
+   "component": "MailXIcon",
+   "title": "Mail x",
+   "group": "Communication",
+   "lucide": "mail-x",
+   "keywords": [
+    "unsubscribe",
+    "failed",
+    "email"
+   ]
+  },
+  {
+   "name": "bell-plus",
+   "component": "BellPlusIcon",
+   "title": "Bell plus",
+   "group": "Communication",
+   "lucide": "bell-plus",
+   "keywords": [
+    "add",
+    "reminder",
+    "subscribe",
+    "alert"
+   ]
+  },
+  {
+   "name": "phone-outgoing",
+   "component": "PhoneOutgoingIcon",
+   "title": "Phone outgoing",
+   "group": "Devices",
+   "lucide": "phone-outgoing",
+   "keywords": [
+    "call",
+    "dial",
+    "outgoing"
+   ]
+  },
+  {
+   "name": "usb",
+   "component": "UsbIcon",
+   "title": "Usb",
+   "group": "Devices",
+   "lucide": "usb",
+   "keywords": [
+    "connector",
+    "port",
+    "cable"
+   ]
+  },
+  {
+   "name": "speaker",
+   "component": "SpeakerIcon",
+   "title": "Speaker",
+   "group": "Devices",
+   "lucide": "speaker",
+   "keywords": [
+    "audio",
+    "sound",
+    "music"
+   ]
+  },
+  {
+   "name": "projector",
+   "component": "ProjectorIcon",
+   "title": "Projector",
+   "group": "Devices",
+   "lucide": "projector",
+   "keywords": [
+    "present",
+    "cinema",
+    "screen"
+   ]
+  },
+  {
+   "name": "cast",
+   "component": "CastIcon",
+   "title": "Cast",
+   "group": "Devices",
+   "lucide": "cast",
+   "keywords": [
+    "chromecast",
+    "airplay",
+    "screen",
+    "mirror"
+   ]
+  },
+  {
+   "name": "satellite-dish",
+   "component": "SatelliteDishIcon",
+   "title": "Satellite dish",
+   "group": "Devices",
+   "lucide": "satellite-dish",
+   "keywords": [
+    "signal",
+    "broadcast",
+    "antenna"
+   ]
+  },
+  {
+   "name": "file-audio",
+   "component": "FileAudioIcon",
+   "title": "File audio",
+   "group": "Files",
+   "lucide": "file-audio",
+   "keywords": [
+    "audio",
+    "music",
+    "sound",
+    "file"
+   ]
+  },
+  {
+   "name": "file-video",
+   "component": "FileVideoIcon",
+   "title": "File video",
+   "group": "Files",
+   "lucide": "file-video",
+   "keywords": [
+    "video",
+    "movie",
+    "clip",
+    "file"
+   ]
+  },
+  {
+   "name": "file-archive",
+   "component": "FileArchiveIcon",
+   "title": "File archive",
+   "group": "Files",
+   "lucide": "file-archive",
+   "keywords": [
+    "zip",
+    "archive",
+    "compressed"
+   ]
+  },
+  {
+   "name": "folder-input",
+   "component": "FolderInputIcon",
+   "title": "Folder input",
+   "group": "Files",
+   "lucide": "folder-input",
+   "keywords": [
+    "import",
+    "move",
+    "into",
+    "folder"
+   ]
+  },
+  {
+   "name": "folder-search",
+   "component": "FolderSearchIcon",
+   "title": "Folder search",
+   "group": "Files",
+   "lucide": "folder-search",
+   "keywords": [
+    "find",
+    "browse",
+    "files"
+   ]
+  },
+  {
+   "name": "euro",
+   "component": "EuroIcon",
+   "title": "Euro",
+   "group": "Commerce",
+   "lucide": "euro",
+   "keywords": [
+    "eur",
+    "currency",
+    "money",
+    "price"
+   ]
+  },
+  {
+   "name": "indian-rupee",
+   "component": "IndianRupeeIcon",
+   "title": "Indian rupee",
+   "group": "Commerce",
+   "lucide": "indian-rupee",
+   "keywords": [
+    "rupee",
+    "inr",
+    "currency",
+    "money",
+    "price"
+   ]
+  },
+  {
+   "name": "pound-sterling",
+   "component": "PoundSterlingIcon",
+   "title": "Pound sterling",
+   "group": "Commerce",
+   "lucide": "pound-sterling",
+   "keywords": [
+    "gbp",
+    "pound",
+    "currency",
+    "money"
+   ]
+  },
+  {
+   "name": "bitcoin",
+   "component": "BitcoinIcon",
+   "title": "Bitcoin",
+   "group": "Commerce",
+   "lucide": "bitcoin",
+   "keywords": [
+    "btc",
+    "crypto",
+    "currency"
+   ]
+  },
+  {
+   "name": "circle-dollar-sign",
+   "component": "CircleDollarSignIcon",
+   "title": "Circle dollar sign",
+   "group": "Commerce",
+   "lucide": "circle-dollar-sign",
+   "keywords": [
+    "price",
+    "paid",
+    "cost",
+    "money"
+   ]
+  },
+  {
+   "name": "lock-keyhole",
+   "component": "LockKeyholeIcon",
+   "title": "Lock keyhole",
+   "group": "Security",
+   "lucide": "lock-keyhole",
+   "keywords": [
+    "secure",
+    "private",
+    "locked"
+   ]
+  },
+  {
+   "name": "shield-question",
+   "component": "ShieldQuestionIcon",
+   "title": "Shield question",
+   "group": "Security",
+   "lucide": "shield-question",
+   "keywords": [
+    "security",
+    "unknown",
+    "verify"
+   ]
+  },
+  {
+   "name": "user-round-plus",
+   "component": "UserRoundPlusIcon",
+   "title": "User round plus",
+   "group": "People",
+   "lucide": "user-round-plus",
+   "keywords": [
+    "invite",
+    "add",
+    "member"
+   ]
+  },
+  {
+   "name": "footprints",
+   "component": "FootprintsIcon",
+   "title": "Footprints",
+   "group": "Health",
+   "lucide": "footprints",
+   "keywords": [
+    "steps",
+    "walk",
+    "fitness",
+    "activity"
+   ]
+  },
+  {
+   "name": "code-xml",
+   "component": "CodeXmlIcon",
+   "title": "Code xml",
+   "group": "Development",
+   "lucide": "code-xml",
+   "keywords": [
+    "html",
+    "markup",
+    "embed"
+   ]
+  },
+  {
+   "name": "binary",
+   "component": "BinaryIcon",
+   "title": "Binary",
+   "group": "Development",
+   "lucide": "binary",
+   "keywords": [
+    "bits",
+    "data",
+    "code"
+   ]
+  },
+  {
+   "name": "database-zap",
+   "component": "DatabaseZapIcon",
+   "title": "Database zap",
+   "group": "Data",
+   "lucide": "database-zap",
+   "keywords": [
+    "cache",
+    "fast",
+    "query"
+   ]
+  },
+  {
+   "name": "server-cog",
+   "component": "ServerCogIcon",
+   "title": "Server cog",
+   "group": "Data",
+   "lucide": "server-cog",
+   "keywords": [
+    "server",
+    "settings",
+    "configure",
+    "infrastructure"
+   ]
+  },
+  {
+   "name": "chart-spline",
+   "component": "ChartSplineIcon",
+   "title": "Chart spline",
+   "group": "Data",
+   "lucide": "chart-spline",
+   "keywords": [
+    "chart",
+    "curve",
+    "trend",
+    "graph"
+   ]
+  },
+  {
+   "name": "cursor",
+   "component": "CursorIcon",
+   "title": "Cursor",
+   "group": "Design",
+   "lucide": "mouse-pointer-2",
+   "keywords": [
+    "select",
+    "pointer",
+    "arrow"
+   ]
+  },
+  {
+   "name": "square-dashed",
+   "component": "SquareDashedIcon",
+   "title": "Square dashed",
+   "group": "Design",
+   "lucide": "square-dashed",
+   "keywords": [
+    "selection",
+    "marquee",
+    "frame"
+   ]
+  },
+  {
+   "name": "flip-horizontal",
+   "component": "FlipHorizontalIcon",
+   "title": "Flip horizontal",
+   "group": "Design",
+   "lucide": "flip-horizontal",
+   "keywords": [
+    "mirror",
+    "flip"
+   ]
+  },
+  {
+   "name": "bus",
+   "component": "BusIcon",
+   "title": "Bus",
+   "group": "Navigation",
+   "lucide": "bus",
+   "keywords": [
+    "transit",
+    "transport",
+    "commute"
+   ]
+  },
+  {
+   "name": "ship",
+   "component": "ShipIcon",
+   "title": "Ship",
+   "group": "Navigation",
+   "lucide": "ship",
+   "keywords": [
+    "boat",
+    "shipping",
+    "cruise"
+   ]
+  },
+  {
+   "name": "anchor",
+   "component": "AnchorIcon",
+   "title": "Anchor",
+   "group": "Navigation",
+   "lucide": "anchor",
+   "keywords": [
+    "dock",
+    "port",
+    "marine"
+   ]
+  },
+  {
+   "name": "tent",
+   "component": "TentIcon",
+   "title": "Tent",
+   "group": "Nature",
+   "lucide": "tent",
+   "keywords": [
+    "camping",
+    "outdoors"
+   ]
+  },
+  {
+   "name": "sunrise",
+   "component": "SunriseIcon",
+   "title": "Sunrise",
+   "group": "Nature",
+   "lucide": "sunrise",
+   "keywords": [
+    "morning",
+    "dawn"
+   ]
+  },
+  {
+   "name": "cloud-snow",
+   "component": "CloudSnowIcon",
+   "title": "Cloud snow",
+   "group": "Nature",
+   "lucide": "cloud-snow",
+   "keywords": [
+    "snow",
+    "winter",
+    "weather"
+   ]
+  },
+  {
+   "name": "rainbow",
+   "component": "RainbowIcon",
+   "title": "Rainbow",
+   "group": "Nature",
+   "lucide": "rainbow",
+   "keywords": [
+    "pride",
+    "colours",
+    "weather"
+   ]
+  },
+  {
+   "name": "waves",
+   "component": "WavesIcon",
+   "title": "Waves",
+   "group": "Nature",
+   "lucide": "waves",
+   "keywords": [
+    "water",
+    "sea",
+    "ocean",
+    "swim"
+   ]
+  },
+  {
+   "name": "tree-pine",
+   "component": "TreePineIcon",
+   "title": "Tree pine",
+   "group": "Nature",
+   "lucide": "tree-pine",
+   "keywords": [
+    "pine",
+    "forest",
+    "christmas"
+   ]
+  },
+  {
+   "name": "door-open",
+   "component": "DoorOpenIcon",
+   "title": "Door open",
+   "group": "Objects",
+   "lucide": "door-open",
+   "keywords": [
+    "exit",
+    "enter",
+    "open"
+   ]
+  },
+  {
+   "name": "sofa",
+   "component": "SofaIcon",
+   "title": "Sofa",
+   "group": "Objects",
+   "lucide": "sofa",
+   "keywords": [
+    "couch",
+    "lounge",
+    "living",
+    "room"
+   ]
+  },
+  {
+   "name": "cake",
+   "component": "CakeIcon",
+   "title": "Cake",
+   "group": "Objects",
+   "lucide": "cake",
+   "keywords": [
+    "birthday",
+    "celebrate",
+    "party"
+   ]
+  },
+  {
+   "name": "feather",
+   "component": "FeatherIcon",
+   "title": "Feather",
+   "group": "Objects",
+   "lucide": "feather",
+   "keywords": [
+    "light",
+    "write",
+    "quill"
+   ]
+  },
+  {
+   "name": "panel-top",
+   "component": "PanelTopIcon",
+   "title": "Panel top",
+   "group": "Interface",
+   "lucide": "panel-top",
+   "keywords": [
+    "header",
+    "topbar",
+    "layout"
+   ]
+  },
+  {
+   "name": "picture-in-picture",
+   "component": "PictureInPictureIcon",
+   "title": "Picture in picture",
+   "group": "Interface",
+   "lucide": "picture-in-picture-2",
+   "keywords": [
+    "pip",
+    "mini",
+    "player",
+    "window"
+   ]
+  },
+  {
+   "name": "grid-3x3",
+   "component": "Grid3x3Icon",
+   "title": "Grid 3x3",
+   "group": "Interface",
+   "lucide": "grid-3x3",
+   "keywords": [
+    "matrix",
+    "grid",
+    "cells",
+    "layout"
+   ]
+  },
+  {
+   "name": "blocks",
+   "component": "BlocksIcon",
+   "title": "Blocks",
+   "group": "Design",
+   "lucide": "blocks",
+   "keywords": [
+    "modular",
+    "widgets",
+    "puzzle",
+    "components"
+   ]
+  },
+  {
+   "name": "scan-search",
+   "component": "ScanSearchIcon",
+   "title": "Scan search",
+   "group": "Interface",
+   "lucide": "scan-search",
+   "keywords": [
+    "inspect",
+    "scan",
+    "find",
+    "detect"
+   ]
+  },
+  {
+   "name": "search-x",
+   "component": "SearchXIcon",
+   "title": "Search x",
+   "group": "Navigation",
+   "lucide": "search-x",
+   "keywords": [
+    "clear",
+    "empty",
+    "no",
+    "results"
+   ]
+  },
+  {
+   "name": "text-cursor-input",
+   "component": "TextCursorInputIcon",
+   "title": "Text cursor input",
+   "group": "Text",
+   "lucide": "text-cursor-input",
+   "keywords": [
+    "rename",
+    "input",
+    "field",
+    "cursor"
+   ]
+  },
+  {
+   "name": "case-sensitive",
+   "component": "CaseSensitiveIcon",
+   "title": "Case sensitive",
+   "group": "Text",
+   "lucide": "case-sensitive",
+   "keywords": [
+    "match",
+    "case",
+    "aa",
+    "text"
+   ]
+  },
+  {
+   "name": "captions",
+   "component": "CaptionsIcon",
+   "title": "Captions",
+   "group": "Media",
+   "lucide": "captions",
+   "keywords": [
+    "subtitles",
+    "cc",
+    "transcript"
+   ]
+  },
+  {
+   "name": "message-square-text",
+   "component": "MessageSquareTextIcon",
+   "title": "Message square text",
+   "group": "Communication",
+   "lucide": "message-square-text",
+   "keywords": [
+    "chat",
+    "message",
+    "comment",
+    "text"
+   ]
+  },
+  {
+   "name": "heart-off",
+   "component": "HeartOffIcon",
+   "title": "Heart off",
+   "group": "Objects",
+   "lucide": "heart-off",
+   "keywords": [
+    "unlike",
+    "unfavorite",
+    "dislike"
+   ]
+  },
+  {
+   "name": "power-off",
+   "component": "PowerOffIcon",
+   "title": "Power off",
+   "group": "Interface",
+   "lucide": "power-off",
+   "keywords": [
+    "shutdown",
+    "offline",
+    "off"
+   ]
+  },
+  {
+   "name": "camera-off",
+   "component": "CameraOffIcon",
+   "title": "Camera off",
+   "group": "Media",
+   "lucide": "camera-off",
+   "keywords": [
+    "no",
+    "camera",
+    "photo",
+    "off"
+   ]
+  },
+  {
+   "name": "phone-missed",
+   "component": "PhoneMissedIcon",
+   "title": "Phone missed",
+   "group": "Devices",
+   "lucide": "phone-missed",
+   "keywords": [
+    "missed",
+    "call",
+    "declined"
+   ]
+  },
+  {
+   "name": "calendar-x",
+   "component": "CalendarXIcon",
+   "title": "Calendar x",
+   "group": "Objects",
+   "lucide": "calendar-x",
+   "keywords": [
+    "cancel",
+    "event",
+    "unavailable",
+    "date"
+   ]
+  },
+  {
+   "name": "clock-alert",
+   "component": "ClockAlertIcon",
+   "title": "Clock alert",
+   "group": "Status",
+   "lucide": "clock-alert",
+   "keywords": [
+    "overdue",
+    "late",
+    "expired",
+    "time"
+   ]
+  },
+  {
+   "name": "user-pen",
+   "component": "UserPenIcon",
+   "title": "User pen",
+   "group": "People",
+   "lucide": "user-pen",
+   "keywords": [
+    "edit",
+    "profile",
+    "update",
+    "member"
+   ]
+  },
+  {
+   "name": "package-check",
+   "component": "PackageCheckIcon",
+   "title": "Package check",
+   "group": "Commerce",
+   "lucide": "package-check",
+   "keywords": [
+    "delivered",
+    "verified",
+    "shipment"
+   ]
+  },
+  {
+   "name": "badge-dollar-sign",
+   "component": "BadgeDollarSignIcon",
+   "title": "Badge dollar sign",
+   "group": "Commerce",
+   "lucide": "badge-dollar-sign",
+   "keywords": [
+    "price",
+    "paid",
+    "sale",
+    "billing"
+   ]
+  },
+  {
+   "name": "siren",
+   "component": "SirenIcon",
+   "title": "Siren",
+   "group": "Status",
+   "lucide": "siren",
+   "keywords": [
+    "incident",
+    "emergency",
+    "alarm",
+    "alert"
+   ]
+  },
+  {
+   "name": "circle-play",
+   "component": "CirclePlayIcon",
+   "title": "Circle play",
+   "group": "Media",
+   "lucide": "circle-play",
+   "keywords": [
+    "watch",
+    "demo",
+    "video",
+    "play"
+   ]
+  },
+  {
+   "name": "rewind",
+   "component": "RewindIcon",
+   "title": "Rewind",
+   "group": "Media",
+   "lucide": "rewind",
+   "keywords": [
+    "back",
+    "reverse",
+    "seek"
+   ]
+  },
+  {
+   "name": "fast-forward",
+   "component": "FastForwardIcon",
+   "title": "Fast forward",
+   "group": "Media",
+   "lucide": "fast-forward",
+   "keywords": [
+    "forward",
+    "skip",
+    "seek"
+   ]
+  },
+  {
+   "name": "disc",
+   "component": "DiscIcon",
+   "title": "Disc",
+   "group": "Media",
+   "lucide": "disc",
+   "keywords": [
+    "cd",
+    "album",
+    "record",
+    "vinyl"
+   ]
+  },
+  {
+   "name": "podcast",
+   "component": "PodcastIcon",
+   "title": "Podcast",
+   "group": "Media",
+   "lucide": "podcast",
+   "keywords": [
+    "audio",
+    "show",
+    "episode",
+    "broadcast"
+   ]
+  },
+  {
+   "name": "mic-vocal",
+   "component": "MicVocalIcon",
+   "title": "Mic vocal",
+   "group": "Media",
+   "lucide": "mic-vocal",
+   "keywords": [
+    "sing",
+    "stage",
+    "karaoke",
+    "microphone"
+   ]
+  },
+  {
+   "name": "brackets",
+   "component": "BracketsIcon",
+   "title": "Brackets",
+   "group": "Development",
+   "lucide": "brackets",
+   "keywords": [
+    "array",
+    "code",
+    "square"
+   ]
+  },
+  {
+   "name": "network",
+   "component": "NetworkIcon",
+   "title": "Network",
+   "group": "Data",
+   "lucide": "network",
+   "keywords": [
+    "hierarchy",
+    "nodes",
+    "topology",
+    "org"
+   ]
+  },
+  {
+   "name": "chart-gantt",
+   "component": "ChartGanttIcon",
+   "title": "Chart gantt",
+   "group": "Data",
+   "lucide": "chart-gantt",
+   "keywords": [
+    "timeline",
+    "roadmap",
+    "schedule",
+    "bars"
+   ]
+  },
+  {
+   "name": "cable",
+   "component": "CableIcon",
+   "title": "Cable",
+   "group": "Devices",
+   "lucide": "cable",
+   "keywords": [
+    "wire",
+    "plug",
+    "cord",
+    "connect"
+   ]
+  },
+  {
+   "name": "radio-tower",
+   "component": "RadioTowerIcon",
+   "title": "Radio tower",
+   "group": "Communication",
+   "lucide": "radio-tower",
+   "keywords": [
+    "broadcast",
+    "signal",
+    "tower",
+    "antenna"
+   ]
+  },
+  {
+   "name": "atom",
+   "component": "AtomIcon",
+   "title": "Atom",
+   "group": "Development",
+   "lucide": "atom",
+   "keywords": [
+    "science",
+    "react",
+    "physics",
+    "nuclear"
+   ]
+  },
+  {
+   "name": "corner-down-right",
+   "component": "CornerDownRightIcon",
+   "title": "Corner down right",
+   "group": "Arrows",
+   "lucide": "corner-down-right",
+   "keywords": [
+    "indent",
+    "subitem",
+    "nested",
+    "reply"
+   ]
+  },
+  {
+   "name": "move-vertical",
+   "component": "MoveVerticalIcon",
+   "title": "Move vertical",
+   "group": "Arrows",
+   "lucide": "move-vertical",
+   "keywords": [
+    "resize",
+    "height",
+    "drag"
+   ]
+  },
+  {
+   "name": "triangle",
+   "component": "TriangleIcon",
+   "title": "Triangle",
+   "group": "Design",
+   "lucide": "triangle",
+   "keywords": [
+    "shape",
+    "delta",
+    "geometry"
+   ]
+  },
+  {
+   "name": "key-square",
+   "component": "KeySquareIcon",
+   "title": "Key square",
+   "group": "Security",
+   "lucide": "key-square",
+   "keywords": [
+    "api",
+    "key",
+    "token",
+    "secret",
+    "access"
+   ]
+  },
+  {
+   "name": "meh",
+   "component": "MehIcon",
+   "title": "Meh",
+   "group": "People",
+   "lucide": "meh",
+   "keywords": [
+    "neutral",
+    "okay",
+    "face",
+    "feedback"
+   ]
+  },
+  {
+   "name": "baby",
+   "component": "BabyIcon",
+   "title": "Baby",
+   "group": "People",
+   "lucide": "baby",
+   "keywords": [
+    "child",
+    "infant",
+    "family",
+    "kid"
+   ]
+  },
+  {
+   "name": "vote",
+   "component": "VoteIcon",
+   "title": "Vote",
+   "group": "Objects",
+   "lucide": "vote",
+   "keywords": [
+    "ballot",
+    "poll",
+    "election",
+    "choose"
+   ]
+  },
+  {
+   "name": "syringe",
+   "component": "SyringeIcon",
+   "title": "Syringe",
+   "group": "Health",
+   "lucide": "syringe",
+   "keywords": [
+    "vaccine",
+    "shot",
+    "medical",
+    "injection"
+   ]
+  },
+  {
+   "name": "hospital",
+   "component": "HospitalIcon",
+   "title": "Hospital",
+   "group": "Health",
+   "lucide": "hospital",
+   "keywords": [
+    "clinic",
+    "medical",
+    "healthcare",
+    "building"
+   ]
+  },
+  {
+   "name": "lamp",
+   "component": "LampIcon",
+   "title": "Lamp",
+   "group": "Objects",
+   "lucide": "lamp",
+   "keywords": [
+    "desk",
+    "light",
+    "interior"
+   ]
+  },
+  {
+   "name": "pizza",
+   "component": "PizzaIcon",
+   "title": "Pizza",
+   "group": "Objects",
+   "lucide": "pizza",
+   "keywords": [
+    "food",
+    "slice",
+    "meal"
+   ]
+  },
+  {
+   "name": "wine",
+   "component": "WineIcon",
+   "title": "Wine",
+   "group": "Objects",
+   "lucide": "wine",
+   "keywords": [
+    "drink",
+    "glass",
+    "bar",
+    "dining"
+   ]
+  },
+  {
+   "name": "ice-cream",
+   "component": "IceCreamIcon",
+   "title": "Ice cream",
+   "group": "Objects",
+   "lucide": "ice-cream-cone",
+   "keywords": [
+    "dessert",
+    "treat",
+    "sweet",
+    "cone"
+   ]
+  },
+  {
+   "name": "medal",
+   "component": "MedalIcon",
+   "title": "Medal",
+   "group": "Objects",
+   "lucide": "medal",
+   "keywords": [
+    "prize",
+    "winner",
+    "achievement",
+    "ribbon"
+   ]
+  },
+  {
+   "name": "swords",
+   "component": "SwordsIcon",
+   "title": "Swords",
+   "group": "Objects",
+   "lucide": "swords",
+   "keywords": [
+    "battle",
+    "game",
+    "conflict",
+    "combat"
+   ]
+  },
+  {
+   "name": "factory",
+   "component": "FactoryIcon",
+   "title": "Factory",
+   "group": "Objects",
+   "lucide": "factory",
+   "keywords": [
+    "industry",
+    "manufacturing",
+    "plant"
+   ]
+  },
+  {
+   "name": "construction",
+   "component": "ConstructionIcon",
+   "title": "Construction",
+   "group": "Objects",
+   "lucide": "construction",
+   "keywords": [
+    "wip",
+    "barrier",
+    "maintenance",
+    "roadwork"
+   ]
+  },
+  {
+   "name": "luggage",
+   "component": "LuggageIcon",
+   "title": "Luggage",
+   "group": "Objects",
+   "lucide": "luggage",
+   "keywords": [
+    "suitcase",
+    "travel",
+    "bag",
+    "baggage"
+   ]
+  },
+  {
+   "name": "fuel",
+   "component": "FuelIcon",
+   "title": "Fuel",
+   "group": "Navigation",
+   "lucide": "fuel",
+   "keywords": [
+    "gas",
+    "station",
+    "pump",
+    "petrol",
+    "ev"
+   ]
+  },
+  {
+   "name": "earth",
+   "component": "EarthIcon",
+   "title": "Earth",
+   "group": "Objects",
+   "lucide": "earth",
+   "keywords": [
+    "planet",
+    "world",
+    "global",
+    "nature"
+   ]
+  },
+  {
+   "name": "sunset",
+   "component": "SunsetIcon",
+   "title": "Sunset",
+   "group": "Nature",
+   "lucide": "sunset",
+   "keywords": [
+    "evening",
+    "dusk",
+    "nightfall"
+   ]
+  },
+  {
+   "name": "cloud-fog",
+   "component": "CloudFogIcon",
+   "title": "Cloud fog",
+   "group": "Nature",
+   "lucide": "cloud-fog",
+   "keywords": [
+    "fog",
+    "mist",
+    "haze",
+    "weather"
+   ]
+  },
+  {
+   "name": "droplets",
+   "component": "DropletsIcon",
+   "title": "Droplets",
+   "group": "Nature",
+   "lucide": "droplets",
+   "keywords": [
+    "humidity",
+    "water",
+    "rain",
+    "drops"
+   ]
+  },
+  {
+   "name": "dog",
+   "component": "DogIcon",
+   "title": "Dog",
+   "group": "Nature",
+   "lucide": "dog",
+   "keywords": [
+    "pet",
+    "puppy",
+    "animal"
+   ]
+  },
+  {
+   "name": "cat",
+   "component": "CatIcon",
+   "title": "Cat",
+   "group": "Nature",
+   "lucide": "cat",
+   "keywords": [
+    "pet",
+    "kitten",
+    "animal"
+   ]
+  },
+  {
+   "name": "bird",
+   "component": "BirdIcon",
+   "title": "Bird",
+   "group": "Nature",
+   "lucide": "bird",
+   "keywords": [
+    "animal",
+    "wildlife",
+    "fly"
+   ]
+  },
+  {
+   "name": "fish",
+   "component": "FishIcon",
+   "title": "Fish",
+   "group": "Nature",
+   "lucide": "fish",
+   "keywords": [
+    "seafood",
+    "ocean",
+    "animal"
+   ]
+  },
+  {
+   "name": "shopping-basket",
+   "component": "ShoppingBasketIcon",
+   "title": "Shopping basket",
+   "group": "Commerce",
+   "lucide": "shopping-basket",
+   "keywords": [
+    "groceries",
+    "market",
+    "checkout",
+    "basket"
+   ]
+  },
+  {
+   "name": "layout-template",
+   "component": "LayoutTemplateIcon",
+   "title": "Layout template",
+   "group": "Interface",
+   "lucide": "layout-template",
+   "keywords": [
+    "wireframe",
+    "page",
+    "layout",
+    "header"
+   ]
+  },
+  {
+   "name": "layout-list",
+   "component": "LayoutListIcon",
+   "title": "Layout list",
+   "group": "Interface",
+   "lucide": "layout-list",
+   "keywords": [
+    "feed",
+    "cards",
+    "list",
+    "view"
+   ]
+  },
+  {
+   "name": "rows",
+   "component": "RowsIcon",
+   "title": "Rows",
+   "group": "Interface",
+   "lucide": "rows-2",
+   "keywords": [
+    "split",
+    "horizontal",
+    "layout"
+   ]
+  },
+  {
+   "name": "panel-right-open",
+   "component": "PanelRightOpenIcon",
+   "title": "Panel right open",
+   "group": "Interface",
+   "lucide": "panel-right-open",
+   "keywords": [
+    "show",
+    "inspector",
+    "expand"
+   ]
+  },
+  {
+   "name": "panel-top-close",
+   "component": "PanelTopCloseIcon",
+   "title": "Panel top close",
+   "group": "Interface",
+   "lucide": "panel-top-close",
+   "keywords": [
+    "collapse",
+    "header",
+    "hide",
+    "topbar"
+   ]
+  },
+  {
+   "name": "panel-bottom-close",
+   "component": "PanelBottomCloseIcon",
+   "title": "Panel bottom close",
+   "group": "Interface",
+   "lucide": "panel-bottom-close",
+   "keywords": [
+    "collapse",
+    "drawer",
+    "hide",
+    "footer"
+   ]
+  },
+  {
+   "name": "gallery-vertical-end",
+   "component": "GalleryVerticalEndIcon",
+   "title": "Gallery vertical end",
+   "group": "Interface",
+   "lucide": "gallery-vertical-end",
+   "keywords": [
+    "stack",
+    "deck",
+    "slides",
+    "history"
+   ]
+  },
+  {
+   "name": "fold-horizontal",
+   "component": "FoldHorizontalIcon",
+   "title": "Fold horizontal",
+   "group": "Arrows",
+   "lucide": "fold-horizontal",
+   "keywords": [
+    "collapse",
+    "narrow",
+    "compress"
+   ]
+  },
+  {
+   "name": "unfold-horizontal",
+   "component": "UnfoldHorizontalIcon",
+   "title": "Unfold horizontal",
+   "group": "Arrows",
+   "lucide": "unfold-horizontal",
+   "keywords": [
+    "expand",
+    "widen",
+    "stretch"
+   ]
+  },
+  {
+   "name": "fold-vertical",
+   "component": "FoldVerticalIcon",
+   "title": "Fold vertical",
+   "group": "Arrows",
+   "lucide": "fold-vertical",
+   "keywords": [
+    "collapse",
+    "compress",
+    "height"
+   ]
+  },
+  {
+   "name": "unfold-vertical",
+   "component": "UnfoldVerticalIcon",
+   "title": "Unfold vertical",
+   "group": "Arrows",
+   "lucide": "unfold-vertical",
+   "keywords": [
+    "expand",
+    "stretch",
+    "height"
+   ]
+  },
+  {
+   "name": "chevrons-up",
+   "component": "ChevronsUpIcon",
+   "title": "Chevrons up",
+   "group": "Arrows",
+   "lucide": "chevrons-up",
+   "keywords": [
+    "top",
+    "jump",
+    "double",
+    "up"
+   ]
+  },
+  {
+   "name": "chevrons-down",
+   "component": "ChevronsDownIcon",
+   "title": "Chevrons down",
+   "group": "Arrows",
+   "lucide": "chevrons-down",
+   "keywords": [
+    "bottom",
+    "jump",
+    "double",
+    "down"
+   ]
+  },
+  {
+   "name": "corner-up-left",
+   "component": "CornerUpLeftIcon",
+   "title": "Corner up left",
+   "group": "Arrows",
+   "lucide": "corner-up-left",
+   "keywords": [
+    "reply",
+    "back",
+    "parent"
+   ]
+  },
+  {
+   "name": "corner-up-right",
+   "component": "CornerUpRightIcon",
+   "title": "Corner up right",
+   "group": "Arrows",
+   "lucide": "corner-up-right",
+   "keywords": [
+    "forward",
+    "jump",
+    "branch"
+   ]
+  },
+  {
+   "name": "circle-arrow-left",
+   "component": "CircleArrowLeftIcon",
+   "title": "Circle arrow left",
+   "group": "Arrows",
+   "lucide": "circle-arrow-left",
+   "keywords": [
+    "back",
+    "previous",
+    "left"
+   ]
+  },
+  {
+   "name": "circle-arrow-up",
+   "component": "CircleArrowUpIcon",
+   "title": "Circle arrow up",
+   "group": "Arrows",
+   "lucide": "circle-arrow-up",
+   "keywords": [
+    "top",
+    "upload",
+    "upgrade"
+   ]
+  },
+  {
+   "name": "circle-arrow-down",
+   "component": "CircleArrowDownIcon",
+   "title": "Circle arrow down",
+   "group": "Arrows",
+   "lucide": "circle-arrow-down",
+   "keywords": [
+    "download",
+    "expand",
+    "down"
+   ]
+  },
+  {
+   "name": "arrow-right-from-line",
+   "component": "ArrowRightFromLineIcon",
+   "title": "Arrow right from line",
+   "group": "Arrows",
+   "lucide": "arrow-right-from-line",
+   "keywords": [
+    "indent",
+    "start",
+    "export"
+   ]
+  },
+  {
+   "name": "arrow-right-to-line",
+   "component": "ArrowRightToLineIcon",
+   "title": "Arrow right to line",
+   "group": "Arrows",
+   "lucide": "arrow-right-to-line",
+   "keywords": [
+    "end",
+    "tab",
+    "stop"
+   ]
+  },
+  {
+   "name": "heading-3",
+   "component": "Heading3Icon",
+   "title": "Heading 3",
+   "group": "Text",
+   "lucide": "heading-3",
+   "keywords": [
+    "h3",
+    "subheading",
+    "title"
+   ]
+  },
+  {
+   "name": "subscript",
+   "component": "SubscriptIcon",
+   "title": "Subscript",
+   "group": "Text",
+   "lucide": "subscript",
+   "keywords": [
+    "sub",
+    "formula",
+    "math"
+   ]
+  },
+  {
+   "name": "superscript",
+   "component": "SuperscriptIcon",
+   "title": "Superscript",
+   "group": "Text",
+   "lucide": "superscript",
+   "keywords": [
+    "sup",
+    "exponent",
+    "footnote"
+   ]
+  },
+  {
+   "name": "regex",
+   "component": "RegexIcon",
+   "title": "Regex",
+   "group": "Development",
+   "lucide": "regex",
+   "keywords": [
+    "regular",
+    "expression",
+    "pattern",
+    "match"
+   ]
+  },
+  {
+   "name": "whole-word",
+   "component": "WholeWordIcon",
+   "title": "Whole word",
+   "group": "Text",
+   "lucide": "whole-word",
+   "keywords": [
+    "exact",
+    "match",
+    "search",
+    "word"
+   ]
+  },
+  {
+   "name": "signature",
+   "component": "SignatureIcon",
+   "title": "Signature",
+   "group": "Text",
+   "lucide": "signature",
+   "keywords": [
+    "sign",
+    "autograph",
+    "contract"
+   ]
+  },
+  {
+   "name": "remove-formatting",
+   "component": "RemoveFormattingIcon",
+   "title": "Remove formatting",
+   "group": "Text",
+   "lucide": "remove-formatting",
+   "keywords": [
+    "clear",
+    "style",
+    "plain",
+    "text"
+   ]
+  },
+  {
+   "name": "baseline",
+   "component": "BaselineIcon",
+   "title": "Baseline",
+   "group": "Text",
+   "lucide": "baseline",
+   "keywords": [
+    "text",
+    "color",
+    "font",
+    "highlight"
+   ]
+  },
+  {
+   "name": "book-open-text",
+   "component": "BookOpenTextIcon",
+   "title": "Book open text",
+   "group": "Objects",
+   "lucide": "book-open-text",
+   "keywords": [
+    "docs",
+    "manual",
+    "reading",
+    "guide"
+   ]
+  },
+  {
+   "name": "text-quote",
+   "component": "TextQuoteIcon",
+   "title": "Text quote",
+   "group": "Text",
+   "lucide": "text-quote",
+   "keywords": [
+    "blockquote",
+    "cite",
+    "excerpt"
+   ]
+  },
+  {
+   "name": "file-x",
+   "component": "FileXIcon",
+   "title": "File x",
+   "group": "Files",
+   "lucide": "file-x",
+   "keywords": [
+    "delete",
+    "invalid",
+    "broken",
+    "file"
+   ]
+  },
+  {
+   "name": "file-warning",
+   "component": "FileWarningIcon",
+   "title": "File warning",
+   "group": "Files",
+   "lucide": "file-warning",
+   "keywords": [
+    "alert",
+    "error",
+    "corrupt",
+    "document"
+   ]
+  },
+  {
+   "name": "folder-minus",
+   "component": "FolderMinusIcon",
+   "title": "Folder minus",
+   "group": "Files",
+   "lucide": "folder-minus",
+   "keywords": [
+    "remove",
+    "folder",
+    "delete",
+    "directory"
+   ]
+  },
+  {
+   "name": "folder-x",
+   "component": "FolderXIcon",
+   "title": "Folder x",
+   "group": "Files",
+   "lucide": "folder-x",
+   "keywords": [
+    "close",
+    "remove",
+    "invalid",
+    "folder"
+   ]
+  },
+  {
+   "name": "folder-lock",
+   "component": "FolderLockIcon",
+   "title": "Folder lock",
+   "group": "Files",
+   "lucide": "folder-lock",
+   "keywords": [
+    "private",
+    "protected",
+    "secure",
+    "folder"
+   ]
+  },
+  {
+   "name": "folder-down",
+   "component": "FolderDownIcon",
+   "title": "Folder down",
+   "group": "Files",
+   "lucide": "folder-down",
+   "keywords": [
+    "download",
+    "archive",
+    "folder"
+   ]
+  },
+  {
+   "name": "folder-up",
+   "component": "FolderUpIcon",
+   "title": "Folder up",
+   "group": "Files",
+   "lucide": "folder-up",
+   "keywords": [
+    "upload",
+    "export",
+    "folder"
+   ]
+  },
+  {
+   "name": "mail-warning",
+   "component": "MailWarningIcon",
+   "title": "Mail warning",
+   "group": "Communication",
+   "lucide": "mail-warning",
+   "keywords": [
+    "bounce",
+    "failed",
+    "alert",
+    "email"
+   ]
+  },
+  {
+   "name": "mail-search",
+   "component": "MailSearchIcon",
+   "title": "Mail search",
+   "group": "Communication",
+   "lucide": "mail-search",
+   "keywords": [
+    "find",
+    "lookup",
+    "inbox",
+    "email"
+   ]
+  },
+  {
+   "name": "message-square-off",
+   "component": "MessageSquareOffIcon",
+   "title": "Message square off",
+   "group": "Communication",
+   "lucide": "message-square-off",
+   "keywords": [
+    "mute",
+    "disable",
+    "comments",
+    "chat"
+   ]
+  },
+  {
+   "name": "star-off",
+   "component": "StarOffIcon",
+   "title": "Star off",
+   "group": "Objects",
+   "lucide": "star-off",
+   "keywords": [
+    "unstar",
+    "unfavorite",
+    "remove",
+    "rating"
+   ]
+  },
+  {
+   "name": "alarm-clock-off",
+   "component": "AlarmClockOffIcon",
+   "title": "Alarm clock off",
+   "group": "Objects",
+   "lucide": "alarm-clock-off",
+   "keywords": [
+    "dismiss",
+    "snooze",
+    "alarm",
+    "off"
+   ]
+  },
+  {
+   "name": "bookmark-x",
+   "component": "BookmarkXIcon",
+   "title": "Bookmark x",
+   "group": "Objects",
+   "lucide": "bookmark-x",
+   "keywords": [
+    "remove",
+    "unbookmark",
+    "clear"
+   ]
+  },
+  {
+   "name": "bookmark-minus",
+   "component": "BookmarkMinusIcon",
+   "title": "Bookmark minus",
+   "group": "Objects",
+   "lucide": "bookmark-minus",
+   "keywords": [
+    "remove",
+    "saved",
+    "bookmark"
+   ]
+  },
+  {
+   "name": "lock-keyhole-open",
+   "component": "LockKeyholeOpenIcon",
+   "title": "Lock keyhole open",
+   "group": "Security",
+   "lucide": "lock-keyhole-open",
+   "keywords": [
+    "unlocked",
+    "open",
+    "access"
+   ]
+  },
+  {
+   "name": "shield-x",
+   "component": "ShieldXIcon",
+   "title": "Shield x",
+   "group": "Security",
+   "lucide": "shield-x",
+   "keywords": [
+    "blocked",
+    "danger",
+    "invalid",
+    "security"
+   ]
+  },
+  {
+   "name": "shield-plus",
+   "component": "ShieldPlusIcon",
+   "title": "Shield plus",
+   "group": "Security",
+   "lucide": "shield-plus",
+   "keywords": [
+    "protect",
+    "add",
+    "security",
+    "guard"
+   ]
+  },
+  {
+   "name": "scan-eye",
+   "component": "ScanEyeIcon",
+   "title": "Scan eye",
+   "group": "Security",
+   "lucide": "scan-eye",
+   "keywords": [
+    "inspect",
+    "biometric",
+    "vision",
+    "detect"
+   ]
+  },
+  {
+   "name": "badge-x",
+   "component": "BadgeXIcon",
+   "title": "Badge x",
+   "group": "Status",
+   "lucide": "badge-x",
+   "keywords": [
+    "rejected",
+    "revoked",
+    "unverified",
+    "failed"
+   ]
+  },
+  {
+   "name": "badge-info",
+   "component": "BadgeInfoIcon",
+   "title": "Badge info",
+   "group": "Status",
+   "lucide": "badge-info",
+   "keywords": [
+    "details",
+    "info",
+    "notice",
+    "badge"
+   ]
+  },
+  {
+   "name": "user-round-check",
+   "component": "UserRoundCheckIcon",
+   "title": "User round check",
+   "group": "People",
+   "lucide": "user-round-check",
+   "keywords": [
+    "verified",
+    "approved",
+    "member"
+   ]
+  },
+  {
+   "name": "user-round-x",
+   "component": "UserRoundXIcon",
+   "title": "User round x",
+   "group": "People",
+   "lucide": "user-round-x",
+   "keywords": [
+    "remove",
+    "block",
+    "member"
+   ]
+  },
+  {
+   "name": "user-round-minus",
+   "component": "UserRoundMinusIcon",
+   "title": "User round minus",
+   "group": "People",
+   "lucide": "user-round-minus",
+   "keywords": [
+    "remove",
+    "unfollow",
+    "member"
+   ]
+  },
+  {
+   "name": "user-round-search",
+   "component": "UserRoundSearchIcon",
+   "title": "User round search",
+   "group": "People",
+   "lucide": "user-round-search",
+   "keywords": [
+    "find",
+    "member",
+    "directory"
+   ]
+  },
+  {
+   "name": "chart-no-axes-combined",
+   "component": "ChartNoAxesCombinedIcon",
+   "title": "Chart no axes combined",
+   "group": "Data",
+   "lucide": "chart-no-axes-combined",
+   "keywords": [
+    "growth",
+    "revenue",
+    "analytics",
+    "chart"
+   ]
+  },
+  {
+   "name": "database-backup",
+   "component": "DatabaseBackupIcon",
+   "title": "Database backup",
+   "group": "Data",
+   "lucide": "database-backup",
+   "keywords": [
+    "restore",
+    "snapshot",
+    "backup",
+    "db"
+   ]
+  },
+  {
+   "name": "server-off",
+   "component": "ServerOffIcon",
+   "title": "Server off",
+   "group": "Data",
+   "lucide": "server-off",
+   "keywords": [
+    "outage",
+    "down",
+    "offline",
+    "server"
+   ]
+  },
+  {
+   "name": "circle-percent",
+   "component": "CirclePercentIcon",
+   "title": "Circle percent",
+   "group": "Commerce",
+   "lucide": "circle-percent",
+   "keywords": [
+    "discount",
+    "promo",
+    "rate"
+   ]
+  },
+  {
+   "name": "japanese-yen",
+   "component": "JapaneseYenIcon",
+   "title": "Japanese yen",
+   "group": "Commerce",
+   "lucide": "japanese-yen",
+   "keywords": [
+    "jpy",
+    "yen",
+    "cny",
+    "currency"
+   ]
+  },
+  {
+   "name": "vault",
+   "component": "VaultIcon",
+   "title": "Vault",
+   "group": "Commerce",
+   "lucide": "vault",
+   "keywords": [
+    "safe",
+    "treasury",
+    "secure",
+    "custody"
+   ]
+  },
+  {
+   "name": "paint-bucket",
+   "component": "PaintBucketIcon",
+   "title": "Paint bucket",
+   "group": "Design",
+   "lucide": "paint-bucket",
+   "keywords": [
+    "fill",
+    "flood",
+    "color",
+    "paint"
+   ]
+  },
+  {
+   "name": "hexagon",
+   "component": "HexagonIcon",
+   "title": "Hexagon",
+   "group": "Design",
+   "lucide": "hexagon",
+   "keywords": [
+    "polygon",
+    "shape",
+    "geometry"
+   ]
+  },
+  {
+   "name": "octagon",
+   "component": "OctagonIcon",
+   "title": "Octagon",
+   "group": "Design",
+   "lucide": "octagon",
+   "keywords": [
+    "polygon",
+    "stop",
+    "shape",
+    "geometry"
+   ]
+  },
+  {
+   "name": "pentagon",
+   "component": "PentagonIcon",
+   "title": "Pentagon",
+   "group": "Design",
+   "lucide": "pentagon",
+   "keywords": [
+    "polygon",
+    "shape",
+    "geometry"
+   ]
+  },
+  {
+   "name": "diamond",
+   "component": "DiamondIcon",
+   "title": "Diamond",
+   "group": "Design",
+   "lucide": "diamond",
+   "keywords": [
+    "rhombus",
+    "shape",
+    "geometry"
+   ]
+  },
+  {
+   "name": "flip-vertical",
+   "component": "FlipVerticalIcon",
+   "title": "Flip vertical",
+   "group": "Design",
+   "lucide": "flip-vertical",
+   "keywords": [
+    "mirror",
+    "reflect",
+    "vertical"
+   ]
+  },
+  {
+   "name": "blend",
+   "component": "BlendIcon",
+   "title": "Blend",
+   "group": "Design",
+   "lucide": "blend",
+   "keywords": [
+    "mix",
+    "overlay",
+    "opacity",
+    "color"
+   ]
+  },
+  {
+   "name": "contrast",
+   "component": "ContrastIcon",
+   "title": "Contrast",
+   "group": "Design",
+   "lucide": "contrast",
+   "keywords": [
+    "theme",
+    "balance",
+    "exposure"
+   ]
+  },
+  {
+   "name": "bring-to-front",
+   "component": "BringToFrontIcon",
+   "title": "Bring to front",
+   "group": "Design",
+   "lucide": "bring-to-front",
+   "keywords": [
+    "layer",
+    "forward",
+    "arrange",
+    "z-index"
+   ]
+  },
+  {
+   "name": "send-to-back",
+   "component": "SendToBackIcon",
+   "title": "Send to back",
+   "group": "Design",
+   "lucide": "send-to-back",
+   "keywords": [
+    "layer",
+    "backward",
+    "arrange",
+    "z-index"
+   ]
+  },
+  {
+   "name": "git-branch-plus",
+   "component": "GitBranchPlusIcon",
+   "title": "Git branch plus",
+   "group": "Development",
+   "lucide": "git-branch-plus",
+   "keywords": [
+    "new",
+    "branch",
+    "create",
+    "git"
+   ]
+  },
+  {
+   "name": "git-commit-vertical",
+   "component": "GitCommitVerticalIcon",
+   "title": "Git commit vertical",
+   "group": "Development",
+   "lucide": "git-commit-vertical",
+   "keywords": [
+    "timeline",
+    "commit",
+    "git"
+   ]
+  },
+  {
+   "name": "bug-off",
+   "component": "BugOffIcon",
+   "title": "Bug off",
+   "group": "Development",
+   "lucide": "bug-off",
+   "keywords": [
+    "fixed",
+    "resolved",
+    "debugged",
+    "clean"
+   ]
+  },
+  {
+   "name": "memory-stick",
+   "component": "MemoryStickIcon",
+   "title": "Memory stick",
+   "group": "Devices",
+   "lucide": "memory-stick",
+   "keywords": [
+    "ram",
+    "hardware",
+    "memory",
+    "module"
+   ]
+  },
+  {
+   "name": "battery-full",
+   "component": "BatteryFullIcon",
+   "title": "Battery full",
+   "group": "Devices",
+   "lucide": "battery-full",
+   "keywords": [
+    "charged",
+    "full",
+    "power",
+    "battery"
+   ]
+  },
+  {
+   "name": "battery-warning",
+   "component": "BatteryWarningIcon",
+   "title": "Battery warning",
+   "group": "Devices",
+   "lucide": "battery-warning",
+   "keywords": [
+    "low",
+    "power",
+    "alert",
+    "battery"
+   ]
+  },
+  {
+   "name": "keyboard-off",
+   "component": "KeyboardOffIcon",
+   "title": "Keyboard off",
+   "group": "Devices",
+   "lucide": "keyboard-off",
+   "keywords": [
+    "hide",
+    "keyboard",
+    "disable",
+    "input"
+   ]
+  },
+  {
+   "name": "volume-off",
+   "component": "VolumeOffIcon",
+   "title": "Volume off",
+   "group": "Media",
+   "lucide": "volume-off",
+   "keywords": [
+    "silent",
+    "muted",
+    "speaker",
+    "off"
+   ]
+  },
+  {
+   "name": "repeat-1",
+   "component": "Repeat1Icon",
+   "title": "Repeat 1",
+   "group": "Media",
+   "lucide": "repeat-1",
+   "keywords": [
+    "repeat",
+    "one",
+    "loop",
+    "single",
+    "track"
+   ]
+  },
+  {
+   "name": "square-play",
+   "component": "SquarePlayIcon",
+   "title": "Square play",
+   "group": "Media",
+   "lucide": "square-play",
+   "keywords": [
+    "video",
+    "player",
+    "demo",
+    "play"
+   ]
+  },
+  {
+   "name": "list-music",
+   "component": "ListMusicIcon",
+   "title": "List music",
+   "group": "Media",
+   "lucide": "list-music",
+   "keywords": [
+    "playlist",
+    "queue",
+    "songs",
+    "audio"
+   ]
+  },
+  {
+   "name": "list-video",
+   "component": "ListVideoIcon",
+   "title": "List video",
+   "group": "Media",
+   "lucide": "list-video",
+   "keywords": [
+    "playlist",
+    "queue",
+    "episodes",
+    "video"
+   ]
+  },
+  {
+   "name": "map-pinned",
+   "component": "MapPinnedIcon",
+   "title": "Map pinned",
+   "group": "Navigation",
+   "lucide": "map-pinned",
+   "keywords": [
+    "location",
+    "pinned",
+    "address",
+    "place"
+   ]
+  },
+  {
+   "name": "map-pin-off",
+   "component": "MapPinOffIcon",
+   "title": "Map pin off",
+   "group": "Navigation",
+   "lucide": "map-pin-off",
+   "keywords": [
+    "location",
+    "disabled",
+    "no",
+    "gps"
+   ]
+  },
+  {
+   "name": "map-pin-plus",
+   "component": "MapPinPlusIcon",
+   "title": "Map pin plus",
+   "group": "Navigation",
+   "lucide": "map-pin-plus",
+   "keywords": [
+    "add",
+    "location",
+    "drop",
+    "pin"
+   ]
+  },
+  {
+   "name": "sailboat",
+   "component": "SailboatIcon",
+   "title": "Sailboat",
+   "group": "Navigation",
+   "lucide": "sailboat",
+   "keywords": [
+    "yacht",
+    "sailing",
+    "boat",
+    "marine"
+   ]
+  },
+  {
+   "name": "plane-takeoff",
+   "component": "PlaneTakeoffIcon",
+   "title": "Plane takeoff",
+   "group": "Navigation",
+   "lucide": "plane-takeoff",
+   "keywords": [
+    "departure",
+    "flight",
+    "launch",
+    "travel"
+   ]
+  },
+  {
+   "name": "plane-landing",
+   "component": "PlaneLandingIcon",
+   "title": "Plane landing",
+   "group": "Navigation",
+   "lucide": "plane-landing",
+   "keywords": [
+    "arrival",
+    "flight",
+    "touch",
+    "down"
+   ]
+  },
+  {
+   "name": "traffic-cone",
+   "component": "TrafficConeIcon",
+   "title": "Traffic cone",
+   "group": "Navigation",
+   "lucide": "traffic-cone",
+   "keywords": [
+    "roadwork",
+    "warning",
+    "caution",
+    "cone"
+   ]
+  },
+  {
+   "name": "lightbulb-off",
+   "component": "LightbulbOffIcon",
+   "title": "Lightbulb off",
+   "group": "Objects",
+   "lucide": "lightbulb-off",
+   "keywords": [
+    "dark",
+    "lights",
+    "out",
+    "off"
+   ]
+  },
+  {
+   "name": "wheat",
+   "component": "WheatIcon",
+   "title": "Wheat",
+   "group": "Nature",
+   "lucide": "wheat",
+   "keywords": [
+    "grain",
+    "harvest",
+    "agriculture",
+    "food"
+   ]
+  },
+  {
+   "name": "apple",
+   "component": "AppleIcon",
+   "title": "Apple",
+   "group": "Nature",
+   "lucide": "apple",
+   "keywords": [
+    "fruit",
+    "food",
+    "nutrition",
+    "fresh"
+   ]
+  },
+  {
+   "name": "cherry",
+   "component": "CherryIcon",
+   "title": "Cherry",
+   "group": "Nature",
+   "lucide": "cherry",
+   "keywords": [
+    "fruit",
+    "berry",
+    "food",
+    "sweet"
+   ]
+  },
+  {
+   "name": "carrot",
+   "component": "CarrotIcon",
+   "title": "Carrot",
+   "group": "Nature",
+   "lucide": "carrot",
+   "keywords": [
+    "vegetable",
+    "food",
+    "nutrition",
+    "garden"
+   ]
+  },
+  {
+   "name": "cup-soda",
+   "component": "CupSodaIcon",
+   "title": "Cup soda",
+   "group": "Objects",
+   "lucide": "cup-soda",
+   "keywords": [
+    "drink",
+    "beverage",
+    "takeaway",
+    "cup"
+   ]
+  },
+  {
+   "name": "cake-slice",
+   "component": "CakeSliceIcon",
+   "title": "Cake slice",
+   "group": "Objects",
+   "lucide": "cake-slice",
+   "keywords": [
+    "dessert",
+    "pastry",
+    "slice",
+    "bakery"
+   ]
+  },
+  {
+   "name": "bandage",
+   "component": "BandageIcon",
+   "title": "Bandage",
+   "group": "Health",
+   "lucide": "bandage",
+   "keywords": [
+    "first",
+    "aid",
+    "plaster",
+    "medical",
+    "heal"
+   ]
+  },
+  {
+   "name": "bone",
+   "component": "BoneIcon",
+   "title": "Bone",
+   "group": "Health",
+   "lucide": "bone",
+   "keywords": [
+    "pet",
+    "dog",
+    "skeleton",
+    "anatomy"
+   ]
+  },
+  {
+   "name": "magnet",
+   "component": "MagnetIcon",
+   "title": "Magnet",
+   "group": "Objects",
+   "lucide": "magnet",
+   "keywords": [
+    "snap",
+    "attract",
+    "lead",
+    "pull"
+   ]
+  },
+  {
+   "name": "ghost",
+   "component": "GhostIcon",
+   "title": "Ghost",
+   "group": "Objects",
+   "lucide": "ghost",
+   "keywords": [
+    "empty",
+    "404",
+    "stealth",
+    "incognito"
+   ]
+  }
+ ]
+}

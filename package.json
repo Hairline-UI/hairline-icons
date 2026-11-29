@@ -1,0 +1,53 @@
+{
+  "name": "hairline-icons",
+  "version": "0.1.0",
+  "description": "640 free React icons in Outline and Solid, drawn for 16 and 20 px so they stay sharp on everyday screens. Every icon fills in when selected. MIT.",
+  "license": "MIT",
+  "homepage": "https://hairlineui.com/icons",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Hairline-UI/hairline-icons.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Hairline-UI/hairline-icons/issues"
+  },
+  "type": "module",
+  "sideEffects": false,
+  "main": "./index.js",
+  "module": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js"
+    },
+    "./svg/*": "./svg/*"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "svg",
+    "meta.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "peerDependencies": {
+    "react": ">=19"
+  },
+  "keywords": [
+    "icons",
+    "icon-set",
+    "react",
+    "react-icons",
+    "svg",
+    "svg-icons",
+    "outline",
+    "solid",
+    "lucide",
+    "lucide-alternative",
+    "shadcn",
+    "nextjs",
+    "tailwind",
+    "hairline"
+  ]
+}
