@@ -9225,6 +9225,669 @@
     "compare",
     "same"
    ]
+  },
+  {
+   "name": "copy-check",
+   "component": "CopyCheckIcon",
+   "title": "Copy check",
+   "group": "Actions",
+   "lucide": "copy-check",
+   "keywords": [
+    "copied",
+    "clipboard",
+    "success",
+    "done"
+   ]
+  },
+  {
+   "name": "copy-plus",
+   "component": "CopyPlusIcon",
+   "title": "Copy plus",
+   "group": "Actions",
+   "lucide": "copy-plus",
+   "keywords": [
+    "duplicate",
+    "add",
+    "clone"
+   ]
+  },
+  {
+   "name": "copy-x",
+   "component": "CopyXIcon",
+   "title": "Copy x",
+   "group": "Actions",
+   "lucide": "copy-x",
+   "keywords": [
+    "copy",
+    "failed",
+    "clear",
+    "cancel"
+   ]
+  },
+  {
+   "name": "copy-minus",
+   "component": "CopyMinusIcon",
+   "title": "Copy minus",
+   "group": "Actions",
+   "lucide": "copy-minus",
+   "keywords": [
+    "remove",
+    "duplicate",
+    "copy"
+   ]
+  },
+  {
+   "name": "clipboard-plus",
+   "component": "ClipboardPlusIcon",
+   "title": "Clipboard plus",
+   "group": "Files",
+   "lucide": "clipboard-plus",
+   "keywords": [
+    "add",
+    "task",
+    "new",
+    "note",
+    "clipboard"
+   ]
+  },
+  {
+   "name": "clipboard-minus",
+   "component": "ClipboardMinusIcon",
+   "title": "Clipboard minus",
+   "group": "Files",
+   "lucide": "clipboard-minus",
+   "keywords": [
+    "remove",
+    "task",
+    "clipboard"
+   ]
+  },
+  {
+   "name": "clipboard-pen",
+   "component": "ClipboardPenIcon",
+   "title": "Clipboard pen",
+   "group": "Files",
+   "lucide": "clipboard-pen",
+   "keywords": [
+    "edit",
+    "form",
+    "survey",
+    "clipboard"
+   ]
+  },
+  {
+   "name": "file-terminal",
+   "component": "FileTerminalIcon",
+   "title": "File terminal",
+   "group": "Files",
+   "lucide": "file-terminal",
+   "keywords": [
+    "shell",
+    "script",
+    "bash",
+    "sh",
+    "cli",
+    "file"
+   ]
+  },
+  {
+   "name": "file-cog",
+   "component": "FileCogIcon",
+   "title": "File cog",
+   "group": "Files",
+   "lucide": "file-cog",
+   "keywords": [
+    "config",
+    "settings",
+    "json",
+    "yaml",
+    "env",
+    "file"
+   ]
+  },
+  {
+   "name": "file-key",
+   "component": "FileKeyIcon",
+   "title": "File key",
+   "group": "Files",
+   "lucide": "file-key",
+   "keywords": [
+    "pem",
+    "cert",
+    "secret",
+    "private",
+    "key",
+    "file"
+   ]
+  },
+  {
+   "name": "file-input",
+   "component": "FileInputIcon",
+   "title": "File input",
+   "group": "Files",
+   "lucide": "file-input",
+   "keywords": [
+    "import",
+    "file",
+    "open",
+    "load"
+   ]
+  },
+  {
+   "name": "file-output",
+   "component": "FileOutputIcon",
+   "title": "File output",
+   "group": "Files",
+   "lucide": "file-output",
+   "keywords": [
+    "export",
+    "file",
+    "save",
+    "out"
+   ]
+  },
+  {
+   "name": "file-stack",
+   "component": "FileStackIcon",
+   "title": "File stack",
+   "group": "Files",
+   "lucide": "file-stack",
+   "keywords": [
+    "batch",
+    "documents",
+    "multiple",
+    "files",
+    "stack"
+   ]
+  },
+  {
+   "name": "file-type",
+   "component": "FileTypeIcon",
+   "title": "File type",
+   "group": "Files",
+   "lucide": "file-type",
+   "keywords": [
+    "font",
+    "typography",
+    "rich",
+    "text",
+    "file"
+   ]
+  },
+  {
+   "name": "file-question",
+   "component": "FileQuestionIcon",
+   "title": "File question",
+   "group": "Files",
+   "lucide": "file-question",
+   "keywords": [
+    "unknown",
+    "missing",
+    "help",
+    "doc",
+    "file"
+   ]
+  },
+  {
+   "name": "file-heart",
+   "component": "FileHeartIcon",
+   "title": "File heart",
+   "group": "Files",
+   "lucide": "file-heart",
+   "keywords": [
+    "favorite",
+    "starred",
+    "saved",
+    "document"
+   ]
+  },
+  {
+   "name": "folder-git",
+   "component": "FolderGitIcon",
+   "title": "Folder git",
+   "group": "Files",
+   "lucide": "folder-git",
+   "keywords": [
+    "repository",
+    "repo",
+    "project",
+    "directory"
+   ]
+  },
+  {
+   "name": "folder-cog",
+   "component": "FolderCogIcon",
+   "title": "Folder cog",
+   "group": "Files",
+   "lucide": "folder-cog",
+   "keywords": [
+    "directory",
+    "settings",
+    "config",
+    "folder"
+   ]
+  },
+  {
+   "name": "folder-sync",
+   "component": "FolderSyncIcon",
+   "title": "Folder sync",
+   "group": "Files",
+   "lucide": "folder-sync",
+   "keywords": [
+    "cloud",
+    "sync",
+    "refresh",
+    "directory"
+   ]
+  },
+  {
+   "name": "folder-tree",
+   "component": "FolderTreeIcon",
+   "title": "Folder tree",
+   "group": "Files",
+   "lucide": "folder-tree",
+   "keywords": [
+    "hierarchy",
+    "nested",
+    "explorer",
+    "directory"
+   ]
+  },
+  {
+   "name": "folder-clock",
+   "component": "FolderClockIcon",
+   "title": "Folder clock",
+   "group": "Files",
+   "lucide": "folder-clock",
+   "keywords": [
+    "recent",
+    "history",
+    "backup",
+    "folder"
+   ]
+  },
+  {
+   "name": "folder-archive",
+   "component": "FolderArchiveIcon",
+   "title": "Folder archive",
+   "group": "Files",
+   "lucide": "folder-archive",
+   "keywords": [
+    "zip",
+    "compressed",
+    "backup",
+    "folder"
+   ]
+  },
+  {
+   "name": "folder-key",
+   "component": "FolderKeyIcon",
+   "title": "Folder key",
+   "group": "Files",
+   "lucide": "folder-key",
+   "keywords": [
+    "encrypted",
+    "private",
+    "secret",
+    "folder"
+   ]
+  },
+  {
+   "name": "folders",
+   "component": "FoldersIcon",
+   "title": "Folders",
+   "group": "Files",
+   "lucide": "folders",
+   "keywords": [
+    "multiple",
+    "directories",
+    "workspace"
+   ]
+  },
+  {
+   "name": "table-of-contents",
+   "component": "TableOfContentsIcon",
+   "title": "Table of contents",
+   "group": "Text",
+   "lucide": "table-of-contents",
+   "keywords": [
+    "toc",
+    "outline",
+    "docs",
+    "index"
+   ]
+  },
+  {
+   "name": "table-properties",
+   "component": "TablePropertiesIcon",
+   "title": "Table properties",
+   "group": "Interface",
+   "lucide": "table-properties",
+   "keywords": [
+    "inspector",
+    "columns",
+    "sidebar",
+    "table"
+   ]
+  },
+  {
+   "name": "table-cells-merge",
+   "component": "TableCellsMergeIcon",
+   "title": "Table cells merge",
+   "group": "Interface",
+   "lucide": "table-cells-merge",
+   "keywords": [
+    "combine",
+    "join",
+    "cells",
+    "spreadsheet"
+   ]
+  },
+  {
+   "name": "table-cells-split",
+   "component": "TableCellsSplitIcon",
+   "title": "Table cells split",
+   "group": "Interface",
+   "lucide": "table-cells-split",
+   "keywords": [
+    "unmerge",
+    "divide",
+    "cells",
+    "spreadsheet"
+   ]
+  },
+  {
+   "name": "table-columns-split",
+   "component": "TableColumnsSplitIcon",
+   "title": "Table columns split",
+   "group": "Interface",
+   "lucide": "table-columns-split",
+   "keywords": [
+    "split",
+    "columns",
+    "table",
+    "diff"
+   ]
+  },
+  {
+   "name": "table-rows-split",
+   "component": "TableRowsSplitIcon",
+   "title": "Table rows split",
+   "group": "Interface",
+   "lucide": "table-rows-split",
+   "keywords": [
+    "split",
+    "rows",
+    "table",
+    "insert"
+   ]
+  },
+  {
+   "name": "list-check",
+   "component": "ListCheckIcon",
+   "title": "List check",
+   "group": "Text",
+   "lucide": "list-check",
+   "keywords": [
+    "completed",
+    "queue",
+    "tasks",
+    "done",
+    "list"
+   ]
+  },
+  {
+   "name": "list-collapse",
+   "component": "ListCollapseIcon",
+   "title": "List collapse",
+   "group": "Text",
+   "lucide": "list-collapse",
+   "keywords": [
+    "fold",
+    "compact",
+    "shrink",
+    "list"
+   ]
+  },
+  {
+   "name": "list-filter-plus",
+   "component": "ListFilterPlusIcon",
+   "title": "List filter plus",
+   "group": "Interface",
+   "lucide": "list-filter-plus",
+   "keywords": [
+    "add",
+    "filter",
+    "rule",
+    "query"
+   ]
+  },
+  {
+   "name": "list-minus",
+   "component": "ListMinusIcon",
+   "title": "List minus",
+   "group": "Text",
+   "lucide": "list-minus",
+   "keywords": [
+    "remove",
+    "from",
+    "queue",
+    "list"
+   ]
+  },
+  {
+   "name": "replace",
+   "component": "ReplaceIcon",
+   "title": "Replace",
+   "group": "Text",
+   "lucide": "replace",
+   "keywords": [
+    "find",
+    "swap",
+    "substitute",
+    "edit",
+    "text"
+   ]
+  },
+  {
+   "name": "heading-4",
+   "component": "Heading4Icon",
+   "title": "Heading 4",
+   "group": "Text",
+   "lucide": "heading-4",
+   "keywords": [
+    "h4",
+    "subheading",
+    "title",
+    "markdown"
+   ]
+  },
+  {
+   "name": "divide",
+   "component": "DivideIcon",
+   "title": "Divide",
+   "group": "Development",
+   "lucide": "divide",
+   "keywords": [
+    "division",
+    "math",
+    "operator",
+    "split"
+   ]
+  },
+  {
+   "name": "text-cursor",
+   "component": "TextCursorIcon",
+   "title": "Text cursor",
+   "group": "Text",
+   "lucide": "text-cursor",
+   "keywords": [
+    "ibeam",
+    "caret",
+    "edit",
+    "text"
+   ]
+  },
+  {
+   "name": "text-select",
+   "component": "TextSelectIcon",
+   "title": "Text select",
+   "group": "Text",
+   "lucide": "text-select",
+   "keywords": [
+    "highlight",
+    "selection",
+    "range",
+    "text"
+   ]
+  },
+  {
+   "name": "a-arrow-up",
+   "component": "AArrowUpIcon",
+   "title": "A arrow up",
+   "group": "Text",
+   "lucide": "a-arrow-up",
+   "keywords": [
+    "increase",
+    "font",
+    "size",
+    "bigger",
+    "text"
+   ]
+  },
+  {
+   "name": "a-arrow-down",
+   "component": "AArrowDownIcon",
+   "title": "A arrow down",
+   "group": "Text",
+   "lucide": "a-arrow-down",
+   "keywords": [
+    "decrease",
+    "font",
+    "size",
+    "smaller",
+    "text"
+   ]
+  },
+  {
+   "name": "case-upper",
+   "component": "CaseUpperIcon",
+   "title": "Case upper",
+   "group": "Text",
+   "lucide": "case-upper",
+   "keywords": [
+    "uppercase",
+    "caps",
+    "transform",
+    "text"
+   ]
+  },
+  {
+   "name": "case-lower",
+   "component": "CaseLowerIcon",
+   "title": "Case lower",
+   "group": "Text",
+   "lucide": "case-lower",
+   "keywords": [
+    "lowercase",
+    "small",
+    "caps",
+    "transform",
+    "text"
+   ]
+  },
+  {
+   "name": "notebook",
+   "component": "NotebookIcon",
+   "title": "Notebook",
+   "group": "Objects",
+   "lucide": "notebook",
+   "keywords": [
+    "journal",
+    "diary",
+    "notes",
+    "pad"
+   ]
+  },
+  {
+   "name": "notebook-text",
+   "component": "NotebookTextIcon",
+   "title": "Notebook text",
+   "group": "Objects",
+   "lucide": "notebook-text",
+   "keywords": [
+    "notes",
+    "docs",
+    "journal",
+    "page"
+   ]
+  },
+  {
+   "name": "book-open-check",
+   "component": "BookOpenCheckIcon",
+   "title": "Book open check",
+   "group": "Objects",
+   "lucide": "book-open-check",
+   "keywords": [
+    "finished",
+    "reading",
+    "verified",
+    "docs"
+   ]
+  },
+  {
+   "name": "pencil-off",
+   "component": "PencilOffIcon",
+   "title": "Pencil off",
+   "group": "Actions",
+   "lucide": "pencil-off",
+   "keywords": [
+    "readonly",
+    "locked",
+    "no",
+    "edit"
+   ]
+  },
+  {
+   "name": "save-off",
+   "component": "SaveOffIcon",
+   "title": "Save off",
+   "group": "Files",
+   "lucide": "save-off",
+   "keywords": [
+    "unsaved",
+    "disable",
+    "autosave",
+    "readonly"
+   ]
+  },
+  {
+   "name": "copyright",
+   "component": "CopyrightIcon",
+   "title": "Copyright",
+   "group": "Text",
+   "lucide": "copyright",
+   "keywords": [
+    "legal",
+    "footer",
+    "trademark",
+    "license",
+    "c"
+   ]
+  },
+  {
+   "name": "equal-not",
+   "component": "EqualNotIcon",
+   "title": "Equal not",
+   "group": "Development",
+   "lucide": "equal-not",
+   "keywords": [
+    "not",
+    "equal",
+    "neq",
+    "math",
+    "operator"
+   ]
   }
  ]
 }

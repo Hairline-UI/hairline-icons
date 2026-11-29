@@ -1511,3 +1511,103 @@ export declare const SquareSplitHorizontalIcon: (props: IconProps) => JSX.Elemen
 export declare const SquareSplitVerticalIcon: (props: IconProps) => JSX.Element;
 /** Equal */
 export declare const EqualIcon: (props: IconProps) => JSX.Element;
+/** Copy check */
+export declare const CopyCheckIcon: (props: IconProps) => JSX.Element;
+/** Copy plus */
+export declare const CopyPlusIcon: (props: IconProps) => JSX.Element;
+/** Copy x */
+export declare const CopyXIcon: (props: IconProps) => JSX.Element;
+/** Copy minus */
+export declare const CopyMinusIcon: (props: IconProps) => JSX.Element;
+/** Clipboard plus */
+export declare const ClipboardPlusIcon: (props: IconProps) => JSX.Element;
+/** Clipboard minus */
+export declare const ClipboardMinusIcon: (props: IconProps) => JSX.Element;
+/** Clipboard pen */
+export declare const ClipboardPenIcon: (props: IconProps) => JSX.Element;
+/** File terminal */
+export declare const FileTerminalIcon: (props: IconProps) => JSX.Element;
+/** File cog */
+export declare const FileCogIcon: (props: IconProps) => JSX.Element;
+/** File key */
+export declare const FileKeyIcon: (props: IconProps) => JSX.Element;
+/** File input */
+export declare const FileInputIcon: (props: IconProps) => JSX.Element;
+/** File output */
+export declare const FileOutputIcon: (props: IconProps) => JSX.Element;
+/** File stack */
+export declare const FileStackIcon: (props: IconProps) => JSX.Element;
+/** File type */
+export declare const FileTypeIcon: (props: IconProps) => JSX.Element;
+/** File question */
+export declare const FileQuestionIcon: (props: IconProps) => JSX.Element;
+/** File heart */
+export declare const FileHeartIcon: (props: IconProps) => JSX.Element;
+/** Folder git */
+export declare const FolderGitIcon: (props: IconProps) => JSX.Element;
+/** Folder cog */
+export declare const FolderCogIcon: (props: IconProps) => JSX.Element;
+/** Folder sync */
+export declare const FolderSyncIcon: (props: IconProps) => JSX.Element;
+/** Folder tree */
+export declare const FolderTreeIcon: (props: IconProps) => JSX.Element;
+/** Folder clock */
+export declare const FolderClockIcon: (props: IconProps) => JSX.Element;
+/** Folder archive */
+export declare const FolderArchiveIcon: (props: IconProps) => JSX.Element;
+/** Folder key */
+export declare const FolderKeyIcon: (props: IconProps) => JSX.Element;
+/** Folders */
+export declare const FoldersIcon: (props: IconProps) => JSX.Element;
+/** Table of contents */
+export declare const TableOfContentsIcon: (props: IconProps) => JSX.Element;
+/** Table properties */
+export declare const TablePropertiesIcon: (props: IconProps) => JSX.Element;
+/** Table cells merge */
+export declare const TableCellsMergeIcon: (props: IconProps) => JSX.Element;
+/** Table cells split */
+export declare const TableCellsSplitIcon: (props: IconProps) => JSX.Element;
+/** Table columns split */
+export declare const TableColumnsSplitIcon: (props: IconProps) => JSX.Element;
+/** Table rows split */
+export declare const TableRowsSplitIcon: (props: IconProps) => JSX.Element;
+/** List check */
+export declare const ListCheckIcon: (props: IconProps) => JSX.Element;
+/** List collapse */
+export declare const ListCollapseIcon: (props: IconProps) => JSX.Element;
+/** List filter plus */
+export declare const ListFilterPlusIcon: (props: IconProps) => JSX.Element;
+/** List minus */
+export declare const ListMinusIcon: (props: IconProps) => JSX.Element;
+/** Replace */
+export declare const ReplaceIcon: (props: IconProps) => JSX.Element;
+/** Heading 4 */
+export declare const Heading4Icon: (props: IconProps) => JSX.Element;
+/** Divide */
+export declare const DivideIcon: (props: IconProps) => JSX.Element;
+/** Text cursor */
+export declare const TextCursorIcon: (props: IconProps) => JSX.Element;
+/** Text select */
+export declare const TextSelectIcon: (props: IconProps) => JSX.Element;
+/** A arrow up */
+export declare const AArrowUpIcon: (props: IconProps) => JSX.Element;
+/** A arrow down */
+export declare const AArrowDownIcon: (props: IconProps) => JSX.Element;
+/** Case upper */
+export declare const CaseUpperIcon: (props: IconProps) => JSX.Element;
+/** Case lower */
+export declare const CaseLowerIcon: (props: IconProps) => JSX.Element;
+/** Notebook */
+export declare const NotebookIcon: (props: IconProps) => JSX.Element;
+/** Notebook text */
+export declare const NotebookTextIcon: (props: IconProps) => JSX.Element;
+/** Book open check */
+export declare const BookOpenCheckIcon: (props: IconProps) => JSX.Element;
+/** Pencil off */
+export declare const PencilOffIcon: (props: IconProps) => JSX.Element;
+/** Save off */
+export declare const SaveOffIcon: (props: IconProps) => JSX.Element;
+/** Copyright */
+export declare const CopyrightIcon: (props: IconProps) => JSX.Element;
+/** Equal not */
+export declare const EqualNotIcon: (props: IconProps) => JSX.Element;
