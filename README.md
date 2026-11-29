@@ -8,11 +8,7 @@ Browse and search them, by the Lucide name you already use, at https://hairlineu
 
 ## Install
 
-```bash
-npm install github:Hairline-UI/hairline-icons
-```
-
-Or copy them into your project as files you own, with the shadcn CLI:
+Copy them into your project as files you own, with the shadcn CLI:
 
 ```bash
 npx shadcn@latest add @hairline/icons       # all of them
@@ -22,7 +18,8 @@ npx shadcn@latest add @hairline/icon-bell   # one
 ## Use
 
 ```tsx
-import { HomeIcon, BellIcon } from 'hairline-icons';
+import { HomeIcon } from '@/components/icons/home';
+import { BellIcon } from '@/components/icons/bell';
 
 <HomeIcon />                        // 20 px outline
 <HomeIcon size={16} />              // the drawing fitted to 16 px
