@@ -11858,6 +11858,694 @@
     "occurrences",
     "edit"
    ]
+  },
+  {
+   "name": "handshake",
+   "component": "HandshakeIcon",
+   "title": "Handshake",
+   "group": "People",
+   "lucide": "handshake",
+   "keywords": [
+    "deal",
+    "partner",
+    "agreement",
+    "trust",
+    "collaborate"
+   ]
+  },
+  {
+   "name": "heart-handshake",
+   "component": "HeartHandshakeIcon",
+   "title": "Heart handshake",
+   "group": "People",
+   "lucide": "heart-handshake",
+   "keywords": [
+    "charity",
+    "nonprofit",
+    "care",
+    "support",
+    "partner"
+   ]
+  },
+  {
+   "name": "angry",
+   "component": "AngryIcon",
+   "title": "Angry",
+   "group": "People",
+   "lucide": "angry",
+   "keywords": [
+    "mad",
+    "upset",
+    "frown",
+    "emoji",
+    "reaction"
+   ]
+  },
+  {
+   "name": "annoyed",
+   "component": "AnnoyedIcon",
+   "title": "Annoyed",
+   "group": "People",
+   "lucide": "annoyed",
+   "keywords": [
+    "unamused",
+    "bored",
+    "flat",
+    "emoji",
+    "reaction"
+   ]
+  },
+  {
+   "name": "contact-round",
+   "component": "ContactRoundIcon",
+   "title": "Contact round",
+   "group": "People",
+   "lucide": "contact-round",
+   "keywords": [
+    "profile",
+    "directory",
+    "address",
+    "book",
+    "person"
+   ]
+  },
+  {
+   "name": "badge-minus",
+   "component": "BadgeMinusIcon",
+   "title": "Badge minus",
+   "group": "Status",
+   "lucide": "badge-minus",
+   "keywords": [
+    "remove",
+    "revoke",
+    "status",
+    "sticker"
+   ]
+  },
+  {
+   "name": "ticket-minus",
+   "component": "TicketMinusIcon",
+   "title": "Ticket minus",
+   "group": "Commerce",
+   "lucide": "ticket-minus",
+   "keywords": [
+    "remove",
+    "pass",
+    "coupon",
+    "voucher"
+   ]
+  },
+  {
+   "name": "tickets-plane",
+   "component": "TicketsPlaneIcon",
+   "title": "Tickets plane",
+   "group": "Navigation",
+   "lucide": "tickets-plane",
+   "keywords": [
+    "boarding",
+    "pass",
+    "flight",
+    "travel",
+    "ticket"
+   ]
+  },
+  {
+   "name": "hand-helping",
+   "component": "HandHelpingIcon",
+   "title": "Hand helping",
+   "group": "People",
+   "lucide": "hand-helping",
+   "keywords": [
+    "support",
+    "care",
+    "volunteer",
+    "assist",
+    "give"
+   ]
+  },
+  {
+   "name": "sticker",
+   "component": "StickerIcon",
+   "title": "Sticker",
+   "group": "Objects",
+   "lucide": "sticker",
+   "keywords": [
+    "peel",
+    "emoji",
+    "decal",
+    "label",
+    "note"
+   ]
+  },
+  {
+   "name": "ethernet-port",
+   "component": "EthernetPortIcon",
+   "title": "Ethernet port",
+   "group": "Devices",
+   "lucide": "ethernet-port",
+   "keywords": [
+    "lan",
+    "rj45",
+    "network",
+    "cable",
+    "wired"
+   ]
+  },
+  {
+   "name": "hdmi-port",
+   "component": "HdmiPortIcon",
+   "title": "Hdmi port",
+   "group": "Devices",
+   "lucide": "hdmi-port",
+   "keywords": [
+    "video",
+    "display",
+    "cable",
+    "port",
+    "monitor"
+   ]
+  },
+  {
+   "name": "microchip",
+   "component": "MicrochipIcon",
+   "title": "Microchip",
+   "group": "Devices",
+   "lucide": "microchip",
+   "keywords": [
+    "silicon",
+    "ic",
+    "chip",
+    "hardware",
+    "circuit"
+   ]
+  },
+  {
+   "name": "circuit-board",
+   "component": "CircuitBoardIcon",
+   "title": "Circuit board",
+   "group": "Devices",
+   "lucide": "circuit-board",
+   "keywords": [
+    "pcb",
+    "electronics",
+    "motherboard",
+    "hardware"
+   ]
+  },
+  {
+   "name": "bluetooth-searching",
+   "component": "BluetoothSearchingIcon",
+   "title": "Bluetooth searching",
+   "group": "Devices",
+   "lucide": "bluetooth-searching",
+   "keywords": [
+    "pair",
+    "scan",
+    "wireless",
+    "device"
+   ]
+  },
+  {
+   "name": "nfc",
+   "component": "NfcIcon",
+   "title": "Nfc",
+   "group": "Devices",
+   "lucide": "nfc",
+   "keywords": [
+    "contactless",
+    "tap",
+    "pay",
+    "rfid",
+    "wireless"
+   ]
+  },
+  {
+   "name": "pc-case",
+   "component": "PcCaseIcon",
+   "title": "Pc case",
+   "group": "Devices",
+   "lucide": "pc-case",
+   "keywords": [
+    "desktop",
+    "tower",
+    "computer",
+    "workstation",
+    "hardware"
+   ]
+  },
+  {
+   "name": "cctv",
+   "component": "CctvIcon",
+   "title": "Cctv",
+   "group": "Security",
+   "lucide": "cctv",
+   "keywords": [
+    "security",
+    "camera",
+    "surveillance",
+    "monitor",
+    "guard"
+   ]
+  },
+  {
+   "name": "satellite",
+   "component": "SatelliteIcon",
+   "title": "Satellite",
+   "group": "Devices",
+   "lucide": "satellite",
+   "keywords": [
+    "space",
+    "orbit",
+    "gps",
+    "signal",
+    "antenna"
+   ]
+  },
+  {
+   "name": "joystick",
+   "component": "JoystickIcon",
+   "title": "Joystick",
+   "group": "Devices",
+   "lucide": "joystick",
+   "keywords": [
+    "arcade",
+    "game",
+    "controller",
+    "retro",
+    "play"
+   ]
+  },
+  {
+   "name": "printer-check",
+   "component": "PrinterCheckIcon",
+   "title": "Printer check",
+   "group": "Files",
+   "lucide": "printer-check",
+   "keywords": [
+    "printed",
+    "ready",
+    "success",
+    "document"
+   ]
+  },
+  {
+   "name": "monitor-x",
+   "component": "MonitorXIcon",
+   "title": "Monitor x",
+   "group": "Devices",
+   "lucide": "monitor-x",
+   "keywords": [
+    "disconnect",
+    "close",
+    "error",
+    "screen",
+    "display"
+   ]
+  },
+  {
+   "name": "proportions",
+   "component": "ProportionsIcon",
+   "title": "Proportions",
+   "group": "Design",
+   "lucide": "proportions",
+   "keywords": [
+    "aspect",
+    "layout",
+    "scale",
+    "frame",
+    "design"
+   ]
+  },
+  {
+   "name": "ratio",
+   "component": "RatioIcon",
+   "title": "Ratio",
+   "group": "Design",
+   "lucide": "ratio",
+   "keywords": [
+    "aspect",
+    "orientation",
+    "portrait",
+    "landscape",
+    "design"
+   ]
+  },
+  {
+   "name": "scale-3d",
+   "component": "Scale3dIcon",
+   "title": "Scale 3d",
+   "group": "Design",
+   "lucide": "scale-3d",
+   "keywords": [
+    "resize",
+    "transform",
+    "axes",
+    "modeling",
+    "3d"
+   ]
+  },
+  {
+   "name": "move-3d",
+   "component": "Move3dIcon",
+   "title": "Move 3d",
+   "group": "Design",
+   "lucide": "move-3d",
+   "keywords": [
+    "translate",
+    "gizmo",
+    "axes",
+    "modeling",
+    "3d"
+   ]
+  },
+  {
+   "name": "rotate-3d",
+   "component": "Rotate3dIcon",
+   "title": "Rotate 3d",
+   "group": "Design",
+   "lucide": "rotate-3d",
+   "keywords": [
+    "orbit",
+    "spin",
+    "gimbal",
+    "modeling",
+    "3d"
+   ]
+  },
+  {
+   "name": "axis-3d",
+   "component": "Axis3dIcon",
+   "title": "Axis 3d",
+   "group": "Design",
+   "lucide": "axis-3d",
+   "keywords": [
+    "coordinates",
+    "xyz",
+    "origin",
+    "modeling",
+    "3d"
+   ]
+  },
+  {
+   "name": "squircle",
+   "component": "SquircleIcon",
+   "title": "Squircle",
+   "group": "Design",
+   "lucide": "squircle",
+   "keywords": [
+    "superellipse",
+    "rounded",
+    "shape",
+    "app",
+    "icon"
+   ]
+  },
+  {
+   "name": "ampersand",
+   "component": "AmpersandIcon",
+   "title": "Ampersand",
+   "group": "Text",
+   "lucide": "ampersand",
+   "keywords": [
+    "and",
+    "symbol",
+    "typography",
+    "punctuation"
+   ]
+  },
+  {
+   "name": "pi",
+   "component": "PiIcon",
+   "title": "Pi",
+   "group": "Text",
+   "lucide": "pi",
+   "keywords": [
+    "math",
+    "constant",
+    "geometry",
+    "formula",
+    "number"
+   ]
+  },
+  {
+   "name": "slash",
+   "component": "SlashIcon",
+   "title": "Slash",
+   "group": "Text",
+   "lucide": "slash",
+   "keywords": [
+    "divide",
+    "command",
+    "forward",
+    "path",
+    "separator"
+   ]
+  },
+  {
+   "name": "scan",
+   "component": "ScanIcon",
+   "title": "Scan",
+   "group": "Security",
+   "lucide": "scan",
+   "keywords": [
+    "frame",
+    "viewfinder",
+    "capture",
+    "camera",
+    "detect"
+   ]
+  },
+  {
+   "name": "rectangle-ellipsis",
+   "component": "RectangleEllipsisIcon",
+   "title": "Rectangle ellipsis",
+   "group": "Interface",
+   "lucide": "rectangle-ellipsis",
+   "keywords": [
+    "password",
+    "masked",
+    "input",
+    "passcode",
+    "dots"
+   ]
+  },
+  {
+   "name": "circle-gauge",
+   "component": "CircleGaugeIcon",
+   "title": "Circle gauge",
+   "group": "Data",
+   "lucide": "circle-gauge",
+   "keywords": [
+    "speedometer",
+    "performance",
+    "meter",
+    "dashboard"
+   ]
+  },
+  {
+   "name": "circle-fading-plus",
+   "component": "CircleFadingPlusIcon",
+   "title": "Circle fading plus",
+   "group": "Status",
+   "lucide": "circle-fading-plus",
+   "keywords": [
+    "add",
+    "story",
+    "create",
+    "new",
+    "status"
+   ]
+  },
+  {
+   "name": "gallery-vertical",
+   "component": "GalleryVerticalIcon",
+   "title": "Gallery vertical",
+   "group": "Interface",
+   "lucide": "gallery-vertical",
+   "keywords": [
+    "carousel",
+    "stack",
+    "slides",
+    "feed"
+   ]
+  },
+  {
+   "name": "image-minus",
+   "component": "ImageMinusIcon",
+   "title": "Image minus",
+   "group": "Media",
+   "lucide": "image-minus",
+   "keywords": [
+    "remove",
+    "photo",
+    "picture",
+    "delete",
+    "media"
+   ]
+  },
+  {
+   "name": "notepad-text",
+   "component": "NotepadTextIcon",
+   "title": "Notepad text",
+   "group": "Files",
+   "lucide": "notepad-text",
+   "keywords": [
+    "memo",
+    "pad",
+    "notes",
+    "document",
+    "writing"
+   ]
+  },
+  {
+   "name": "notebook-tabs",
+   "component": "NotebookTabsIcon",
+   "title": "Notebook tabs",
+   "group": "Files",
+   "lucide": "notebook-tabs",
+   "keywords": [
+    "dividers",
+    "chapters",
+    "binder",
+    "journal"
+   ]
+  },
+  {
+   "name": "map-plus",
+   "component": "MapPlusIcon",
+   "title": "Map plus",
+   "group": "Navigation",
+   "lucide": "map-plus",
+   "keywords": [
+    "add",
+    "location",
+    "area",
+    "route",
+    "navigation"
+   ]
+  },
+  {
+   "name": "map-pin-minus",
+   "component": "MapPinMinusIcon",
+   "title": "Map pin minus",
+   "group": "Navigation",
+   "lucide": "map-pin-minus",
+   "keywords": [
+    "remove",
+    "marker",
+    "location",
+    "place"
+   ]
+  },
+  {
+   "name": "navigation-off",
+   "component": "NavigationOffIcon",
+   "title": "Navigation off",
+   "group": "Navigation",
+   "lucide": "navigation-off",
+   "keywords": [
+    "disable",
+    "gps",
+    "compass",
+    "location"
+   ]
+  },
+  {
+   "name": "cloud-sun-rain",
+   "component": "CloudSunRainIcon",
+   "title": "Cloud sun rain",
+   "group": "Nature",
+   "lucide": "cloud-sun-rain",
+   "keywords": [
+    "sunshower",
+    "weather",
+    "forecast",
+    "climate"
+   ]
+  },
+  {
+   "name": "eclipse",
+   "component": "EclipseIcon",
+   "title": "Eclipse",
+   "group": "Nature",
+   "lucide": "eclipse",
+   "keywords": [
+    "solar",
+    "shadow",
+    "dark",
+    "theme",
+    "astronomy"
+   ]
+  },
+  {
+   "name": "orbit",
+   "component": "OrbitIcon",
+   "title": "Orbit",
+   "group": "Nature",
+   "lucide": "orbit",
+   "keywords": [
+    "planet",
+    "space",
+    "solar",
+    "system",
+    "gravity"
+   ]
+  },
+  {
+   "name": "dna",
+   "component": "DnaIcon",
+   "title": "Dna",
+   "group": "Health",
+   "lucide": "dna",
+   "keywords": [
+    "genetics",
+    "helix",
+    "biology",
+    "science",
+    "genome"
+   ]
+  },
+  {
+   "name": "binoculars",
+   "component": "BinocularsIcon",
+   "title": "Binoculars",
+   "group": "Objects",
+   "lucide": "binoculars",
+   "keywords": [
+    "look",
+    "explore",
+    "watch",
+    "discover",
+    "zoom"
+   ]
+  },
+  {
+   "name": "school",
+   "component": "SchoolIcon",
+   "title": "School",
+   "group": "Navigation",
+   "lucide": "school",
+   "keywords": [
+    "education",
+    "campus",
+    "academy",
+    "university",
+    "building"
+   ]
+  },
+  {
+   "name": "skull",
+   "component": "SkullIcon",
+   "title": "Skull",
+   "group": "Health",
+   "lucide": "skull",
+   "keywords": [
+    "danger",
+    "death",
+    "toxic",
+    "pirate",
+    "skeleton"
+   ]
   }
  ]
 }

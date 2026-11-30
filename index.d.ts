@@ -1911,3 +1911,103 @@ export declare const ListEndIcon: (props: IconProps) => JSX.Element;
 export declare const ListRestartIcon: (props: IconProps) => JSX.Element;
 /** Replace all */
 export declare const ReplaceAllIcon: (props: IconProps) => JSX.Element;
+/** Handshake */
+export declare const HandshakeIcon: (props: IconProps) => JSX.Element;
+/** Heart handshake */
+export declare const HeartHandshakeIcon: (props: IconProps) => JSX.Element;
+/** Angry */
+export declare const AngryIcon: (props: IconProps) => JSX.Element;
+/** Annoyed */
+export declare const AnnoyedIcon: (props: IconProps) => JSX.Element;
+/** Contact round */
+export declare const ContactRoundIcon: (props: IconProps) => JSX.Element;
+/** Badge minus */
+export declare const BadgeMinusIcon: (props: IconProps) => JSX.Element;
+/** Ticket minus */
+export declare const TicketMinusIcon: (props: IconProps) => JSX.Element;
+/** Tickets plane */
+export declare const TicketsPlaneIcon: (props: IconProps) => JSX.Element;
+/** Hand helping */
+export declare const HandHelpingIcon: (props: IconProps) => JSX.Element;
+/** Sticker */
+export declare const StickerIcon: (props: IconProps) => JSX.Element;
+/** Ethernet port */
+export declare const EthernetPortIcon: (props: IconProps) => JSX.Element;
+/** Hdmi port */
+export declare const HdmiPortIcon: (props: IconProps) => JSX.Element;
+/** Microchip */
+export declare const MicrochipIcon: (props: IconProps) => JSX.Element;
+/** Circuit board */
+export declare const CircuitBoardIcon: (props: IconProps) => JSX.Element;
+/** Bluetooth searching */
+export declare const BluetoothSearchingIcon: (props: IconProps) => JSX.Element;
+/** Nfc */
+export declare const NfcIcon: (props: IconProps) => JSX.Element;
+/** Pc case */
+export declare const PcCaseIcon: (props: IconProps) => JSX.Element;
+/** Cctv */
+export declare const CctvIcon: (props: IconProps) => JSX.Element;
+/** Satellite */
+export declare const SatelliteIcon: (props: IconProps) => JSX.Element;
+/** Joystick */
+export declare const JoystickIcon: (props: IconProps) => JSX.Element;
+/** Printer check */
+export declare const PrinterCheckIcon: (props: IconProps) => JSX.Element;
+/** Monitor x */
+export declare const MonitorXIcon: (props: IconProps) => JSX.Element;
+/** Proportions */
+export declare const ProportionsIcon: (props: IconProps) => JSX.Element;
+/** Ratio */
+export declare const RatioIcon: (props: IconProps) => JSX.Element;
+/** Scale 3d */
+export declare const Scale3dIcon: (props: IconProps) => JSX.Element;
+/** Move 3d */
+export declare const Move3dIcon: (props: IconProps) => JSX.Element;
+/** Rotate 3d */
+export declare const Rotate3dIcon: (props: IconProps) => JSX.Element;
+/** Axis 3d */
+export declare const Axis3dIcon: (props: IconProps) => JSX.Element;
+/** Squircle */
+export declare const SquircleIcon: (props: IconProps) => JSX.Element;
+/** Ampersand */
+export declare const AmpersandIcon: (props: IconProps) => JSX.Element;
+/** Pi */
+export declare const PiIcon: (props: IconProps) => JSX.Element;
+/** Slash */
+export declare const SlashIcon: (props: IconProps) => JSX.Element;
+/** Scan */
+export declare const ScanIcon: (props: IconProps) => JSX.Element;
+/** Rectangle ellipsis */
+export declare const RectangleEllipsisIcon: (props: IconProps) => JSX.Element;
+/** Circle gauge */
+export declare const CircleGaugeIcon: (props: IconProps) => JSX.Element;
+/** Circle fading plus */
+export declare const CircleFadingPlusIcon: (props: IconProps) => JSX.Element;
+/** Gallery vertical */
+export declare const GalleryVerticalIcon: (props: IconProps) => JSX.Element;
+/** Image minus */
+export declare const ImageMinusIcon: (props: IconProps) => JSX.Element;
+/** Notepad text */
+export declare const NotepadTextIcon: (props: IconProps) => JSX.Element;
+/** Notebook tabs */
+export declare const NotebookTabsIcon: (props: IconProps) => JSX.Element;
+/** Map plus */
+export declare const MapPlusIcon: (props: IconProps) => JSX.Element;
+/** Map pin minus */
+export declare const MapPinMinusIcon: (props: IconProps) => JSX.Element;
+/** Navigation off */
+export declare const NavigationOffIcon: (props: IconProps) => JSX.Element;
+/** Cloud sun rain */
+export declare const CloudSunRainIcon: (props: IconProps) => JSX.Element;
+/** Eclipse */
+export declare const EclipseIcon: (props: IconProps) => JSX.Element;
+/** Orbit */
+export declare const OrbitIcon: (props: IconProps) => JSX.Element;
+/** Dna */
+export declare const DnaIcon: (props: IconProps) => JSX.Element;
+/** Binoculars */
+export declare const BinocularsIcon: (props: IconProps) => JSX.Element;
+/** School */
+export declare const SchoolIcon: (props: IconProps) => JSX.Element;
+/** Skull */
+export declare const SkullIcon: (props: IconProps) => JSX.Element;

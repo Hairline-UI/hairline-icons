@@ -2,7 +2,7 @@
 
 ![Hairline Icons: sharp on your users' screens, not just yours](https://hairlineui.com/og/icons.png)
 
-950 free React icons in Outline and Solid, drawn for the 16 and 20 px of buttons, menus and sidebars, so they stay sharp on everyday screens, not only on retina ones. Every icon fills in when it's selected. MIT licensed.
+1000 free React icons in Outline and Solid, drawn for the 16 and 20 px of buttons, menus and sidebars, so they stay sharp on everyday screens, not only on retina ones. Every icon fills in when it's selected. MIT licensed.
 
 Browse and search them, by the Lucide name you already use, at https://hairlineui.com/icons.
 
