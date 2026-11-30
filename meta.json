@@ -11202,6 +11202,662 @@
     "thinking",
     "config"
    ]
+  },
+  {
+   "name": "square-arrow-left",
+   "component": "SquareArrowLeftIcon",
+   "title": "Square arrow left",
+   "group": "Arrows",
+   "lucide": "square-arrow-left",
+   "keywords": [
+    "back",
+    "previous",
+    "boxed",
+    "arrow"
+   ]
+  },
+  {
+   "name": "square-arrow-up",
+   "component": "SquareArrowUpIcon",
+   "title": "Square arrow up",
+   "group": "Arrows",
+   "lucide": "square-arrow-up",
+   "keywords": [
+    "top",
+    "upload",
+    "boxed",
+    "arrow"
+   ]
+  },
+  {
+   "name": "square-arrow-down",
+   "component": "SquareArrowDownIcon",
+   "title": "Square arrow down",
+   "group": "Arrows",
+   "lucide": "square-arrow-down",
+   "keywords": [
+    "bottom",
+    "download",
+    "boxed",
+    "arrow"
+   ]
+  },
+  {
+   "name": "square-arrow-up-right",
+   "component": "SquareArrowUpRightIcon",
+   "title": "Square arrow up right",
+   "group": "Arrows",
+   "lucide": "square-arrow-up-right",
+   "keywords": [
+    "open",
+    "external",
+    "launch",
+    "boxed",
+    "arrow"
+   ]
+  },
+  {
+   "name": "square-chevron-left",
+   "component": "SquareChevronLeftIcon",
+   "title": "Square chevron left",
+   "group": "Arrows",
+   "lucide": "square-chevron-left",
+   "keywords": [
+    "previous",
+    "collapse",
+    "boxed",
+    "chevron"
+   ]
+  },
+  {
+   "name": "square-chevron-right",
+   "component": "SquareChevronRightIcon",
+   "title": "Square chevron right",
+   "group": "Arrows",
+   "lucide": "square-chevron-right",
+   "keywords": [
+    "next",
+    "expand",
+    "boxed",
+    "chevron"
+   ]
+  },
+  {
+   "name": "square-chevron-up",
+   "component": "SquareChevronUpIcon",
+   "title": "Square chevron up",
+   "group": "Arrows",
+   "lucide": "square-chevron-up",
+   "keywords": [
+    "collapse",
+    "top",
+    "boxed",
+    "chevron"
+   ]
+  },
+  {
+   "name": "square-chevron-down",
+   "component": "SquareChevronDownIcon",
+   "title": "Square chevron down",
+   "group": "Arrows",
+   "lucide": "square-chevron-down",
+   "keywords": [
+    "dropdown",
+    "expand",
+    "boxed",
+    "chevron"
+   ]
+  },
+  {
+   "name": "square-menu",
+   "component": "SquareMenuIcon",
+   "title": "Square menu",
+   "group": "Interface",
+   "lucide": "square-menu",
+   "keywords": [
+    "navigation",
+    "button",
+    "hamburger",
+    "menu"
+   ]
+  },
+  {
+   "name": "square-activity",
+   "component": "SquareActivityIcon",
+   "title": "Square activity",
+   "group": "Data",
+   "lucide": "square-activity",
+   "keywords": [
+    "health",
+    "monitor",
+    "status",
+    "telemetry",
+    "pulse"
+   ]
+  },
+  {
+   "name": "square-mouse-pointer",
+   "component": "SquareMousePointerIcon",
+   "title": "Square mouse pointer",
+   "group": "Interface",
+   "lucide": "square-mouse-pointer",
+   "keywords": [
+    "interactive",
+    "select",
+    "inspect",
+    "click"
+   ]
+  },
+  {
+   "name": "square-power",
+   "component": "SquarePowerIcon",
+   "title": "Square power",
+   "group": "Status",
+   "lucide": "square-power",
+   "keywords": [
+    "power",
+    "switch",
+    "toggle",
+    "button"
+   ]
+  },
+  {
+   "name": "rows-3",
+   "component": "Rows3Icon",
+   "title": "Rows 3",
+   "group": "Interface",
+   "lucide": "rows-3",
+   "keywords": [
+    "horizontal",
+    "layout",
+    "stack",
+    "list",
+    "rows"
+   ]
+  },
+  {
+   "name": "chevrons-left-right",
+   "component": "ChevronsLeftRightIcon",
+   "title": "Chevrons left right",
+   "group": "Arrows",
+   "lucide": "chevrons-left-right",
+   "keywords": [
+    "resize",
+    "expand",
+    "width",
+    "horizontal"
+   ]
+  },
+  {
+   "name": "chevrons-right-left",
+   "component": "ChevronsRightLeftIcon",
+   "title": "Chevrons right left",
+   "group": "Arrows",
+   "lucide": "chevrons-right-left",
+   "keywords": [
+    "collapse",
+    "shrink",
+    "width",
+    "horizontal"
+   ]
+  },
+  {
+   "name": "arrow-down-z-a",
+   "component": "ArrowDownZAIcon",
+   "title": "Arrow down z a",
+   "group": "Arrows",
+   "lucide": "arrow-down-z-a",
+   "keywords": [
+    "sort",
+    "descending",
+    "alphabetical",
+    "reverse"
+   ]
+  },
+  {
+   "name": "arrow-up-z-a",
+   "component": "ArrowUpZAIcon",
+   "title": "Arrow up z a",
+   "group": "Arrows",
+   "lucide": "arrow-up-z-a",
+   "keywords": [
+    "sort",
+    "ascending",
+    "reverse",
+    "alphabetical"
+   ]
+  },
+  {
+   "name": "arrow-up-0-1",
+   "component": "ArrowUp01Icon",
+   "title": "Arrow up 0 1",
+   "group": "Arrows",
+   "lucide": "arrow-up-0-1",
+   "keywords": [
+    "sort",
+    "numeric",
+    "ascending",
+    "numbers"
+   ]
+  },
+  {
+   "name": "arrow-down-1-0",
+   "component": "ArrowDown10Icon",
+   "title": "Arrow down 1 0",
+   "group": "Arrows",
+   "lucide": "arrow-down-1-0",
+   "keywords": [
+    "sort",
+    "numeric",
+    "descending",
+    "numbers"
+   ]
+  },
+  {
+   "name": "import",
+   "component": "ImportIcon",
+   "title": "Import",
+   "group": "Actions",
+   "lucide": "import",
+   "keywords": [
+    "load",
+    "ingest",
+    "bring",
+    "in",
+    "data"
+   ]
+  },
+  {
+   "name": "arrow-big-up",
+   "component": "ArrowBigUpIcon",
+   "title": "Arrow big up",
+   "group": "Arrows",
+   "lucide": "arrow-big-up",
+   "keywords": [
+    "upvote",
+    "shift",
+    "bold",
+    "arrow"
+   ]
+  },
+  {
+   "name": "arrow-big-right",
+   "component": "ArrowBigRightIcon",
+   "title": "Arrow big right",
+   "group": "Arrows",
+   "lucide": "arrow-big-right",
+   "keywords": [
+    "forward",
+    "next",
+    "bold",
+    "arrow"
+   ]
+  },
+  {
+   "name": "arrow-big-down",
+   "component": "ArrowBigDownIcon",
+   "title": "Arrow big down",
+   "group": "Arrows",
+   "lucide": "arrow-big-down",
+   "keywords": [
+    "downvote",
+    "bold",
+    "arrow"
+   ]
+  },
+  {
+   "name": "arrow-big-left",
+   "component": "ArrowBigLeftIcon",
+   "title": "Arrow big left",
+   "group": "Arrows",
+   "lucide": "arrow-big-left",
+   "keywords": [
+    "back",
+    "bold",
+    "arrow"
+   ]
+  },
+  {
+   "name": "save-all",
+   "component": "SaveAllIcon",
+   "title": "Save all",
+   "group": "Files",
+   "lucide": "save-all",
+   "keywords": [
+    "save",
+    "tabs",
+    "multiple",
+    "floppy",
+    "disk"
+   ]
+  },
+  {
+   "name": "wifi-high",
+   "component": "WifiHighIcon",
+   "title": "Wifi high",
+   "group": "Devices",
+   "lucide": "wifi-high",
+   "keywords": [
+    "strong",
+    "signal",
+    "wireless",
+    "bars"
+   ]
+  },
+  {
+   "name": "wifi-low",
+   "component": "WifiLowIcon",
+   "title": "Wifi low",
+   "group": "Devices",
+   "lucide": "wifi-low",
+   "keywords": [
+    "weak",
+    "signal",
+    "wireless",
+    "bars"
+   ]
+  },
+  {
+   "name": "wifi-zero",
+   "component": "WifiZeroIcon",
+   "title": "Wifi zero",
+   "group": "Devices",
+   "lucide": "wifi-zero",
+   "keywords": [
+    "no",
+    "signal",
+    "disconnected",
+    "wireless"
+   ]
+  },
+  {
+   "name": "signal-high",
+   "component": "SignalHighIcon",
+   "title": "Signal high",
+   "group": "Data",
+   "lucide": "signal-high",
+   "keywords": [
+    "strong",
+    "cellular",
+    "reception",
+    "bars"
+   ]
+  },
+  {
+   "name": "signal-medium",
+   "component": "SignalMediumIcon",
+   "title": "Signal medium",
+   "group": "Data",
+   "lucide": "signal-medium",
+   "keywords": [
+    "moderate",
+    "cellular",
+    "reception",
+    "bars"
+   ]
+  },
+  {
+   "name": "signal-low",
+   "component": "SignalLowIcon",
+   "title": "Signal low",
+   "group": "Data",
+   "lucide": "signal-low",
+   "keywords": [
+    "weak",
+    "cellular",
+    "reception",
+    "bars"
+   ]
+  },
+  {
+   "name": "signal-zero",
+   "component": "SignalZeroIcon",
+   "title": "Signal zero",
+   "group": "Data",
+   "lucide": "signal-zero",
+   "keywords": [
+    "no",
+    "cellular",
+    "service",
+    "signal"
+   ]
+  },
+  {
+   "name": "battery-low",
+   "component": "BatteryLowIcon",
+   "title": "Battery low",
+   "group": "Devices",
+   "lucide": "battery-low",
+   "keywords": [
+    "critical",
+    "low",
+    "power",
+    "charge"
+   ]
+  },
+  {
+   "name": "file-scan",
+   "component": "FileScanIcon",
+   "title": "File scan",
+   "group": "Files",
+   "lucide": "file-scan",
+   "keywords": [
+    "ocr",
+    "scan",
+    "inspect",
+    "document"
+   ]
+  },
+  {
+   "name": "file-sliders",
+   "component": "FileSlidersIcon",
+   "title": "File sliders",
+   "group": "Files",
+   "lucide": "file-sliders",
+   "keywords": [
+    "config",
+    "settings",
+    "properties",
+    "document"
+   ]
+  },
+  {
+   "name": "file-symlink",
+   "component": "FileSymlinkIcon",
+   "title": "File symlink",
+   "group": "Files",
+   "lucide": "file-symlink",
+   "keywords": [
+    "shortcut",
+    "alias",
+    "link",
+    "document"
+   ]
+  },
+  {
+   "name": "file-user",
+   "component": "FileUserIcon",
+   "title": "File user",
+   "group": "Files",
+   "lucide": "file-user",
+   "keywords": [
+    "resume",
+    "cv",
+    "profile",
+    "document"
+   ]
+  },
+  {
+   "name": "folder-pen",
+   "component": "FolderPenIcon",
+   "title": "Folder pen",
+   "group": "Files",
+   "lucide": "folder-pen",
+   "keywords": [
+    "rename",
+    "edit",
+    "directory",
+    "folder"
+   ]
+  },
+  {
+   "name": "folder-symlink",
+   "component": "FolderSymlinkIcon",
+   "title": "Folder symlink",
+   "group": "Files",
+   "lucide": "folder-symlink",
+   "keywords": [
+    "shortcut",
+    "alias",
+    "link",
+    "directory"
+   ]
+  },
+  {
+   "name": "folder-heart",
+   "component": "FolderHeartIcon",
+   "title": "Folder heart",
+   "group": "Files",
+   "lucide": "folder-heart",
+   "keywords": [
+    "favorite",
+    "starred",
+    "directory",
+    "folder"
+   ]
+  },
+  {
+   "name": "message-square-quote",
+   "component": "MessageSquareQuoteIcon",
+   "title": "Message square quote",
+   "group": "Communication",
+   "lucide": "message-square-quote",
+   "keywords": [
+    "cite",
+    "reply",
+    "excerpt",
+    "chat"
+   ]
+  },
+  {
+   "name": "message-square-diff",
+   "component": "MessageSquareDiffIcon",
+   "title": "Message square diff",
+   "group": "Communication",
+   "lucide": "message-square-diff",
+   "keywords": [
+    "suggestion",
+    "review",
+    "changes",
+    "comment"
+   ]
+  },
+  {
+   "name": "message-square-lock",
+   "component": "MessageSquareLockIcon",
+   "title": "Message square lock",
+   "group": "Security",
+   "lucide": "message-square-lock",
+   "keywords": [
+    "encrypted",
+    "private",
+    "secret",
+    "chat"
+   ]
+  },
+  {
+   "name": "a-large-small",
+   "component": "ALargeSmallIcon",
+   "title": "A large small",
+   "group": "Text",
+   "lucide": "a-large-small",
+   "keywords": [
+    "typography",
+    "font",
+    "scale",
+    "text",
+    "size"
+   ]
+  },
+  {
+   "name": "heading-5",
+   "component": "Heading5Icon",
+   "title": "Heading 5",
+   "group": "Text",
+   "lucide": "heading-5",
+   "keywords": [
+    "h5",
+    "subheading",
+    "title",
+    "markdown"
+   ]
+  },
+  {
+   "name": "heading-6",
+   "component": "Heading6Icon",
+   "title": "Heading 6",
+   "group": "Text",
+   "lucide": "heading-6",
+   "keywords": [
+    "h6",
+    "subheading",
+    "title",
+    "markdown"
+   ]
+  },
+  {
+   "name": "list-start",
+   "component": "ListStartIcon",
+   "title": "List start",
+   "group": "Text",
+   "lucide": "list-start",
+   "keywords": [
+    "play",
+    "next",
+    "top",
+    "queue",
+    "list"
+   ]
+  },
+  {
+   "name": "list-end",
+   "component": "ListEndIcon",
+   "title": "List end",
+   "group": "Text",
+   "lucide": "list-end",
+   "keywords": [
+    "append",
+    "bottom",
+    "queue",
+    "list"
+   ]
+  },
+  {
+   "name": "list-restart",
+   "component": "ListRestartIcon",
+   "title": "List restart",
+   "group": "Text",
+   "lucide": "list-restart",
+   "keywords": [
+    "reset",
+    "replay",
+    "queue",
+    "list"
+   ]
+  },
+  {
+   "name": "replace-all",
+   "component": "ReplaceAllIcon",
+   "title": "Replace all",
+   "group": "Text",
+   "lucide": "replace-all",
+   "keywords": [
+    "find",
+    "substitute",
+    "all",
+    "occurrences",
+    "edit"
+   ]
   }
  ]
 }
