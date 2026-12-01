@@ -2011,3 +2011,103 @@ export declare const BinocularsIcon: (props: IconProps) => JSX.Element;
 export declare const SchoolIcon: (props: IconProps) => JSX.Element;
 /** Skull */
 export declare const SkullIcon: (props: IconProps) => JSX.Element;
+/** Arrow down up */
+export declare const ArrowDownUpIcon: (props: IconProps) => JSX.Element;
+/** Arrow right left */
+export declare const ArrowRightLeftIcon: (props: IconProps) => JSX.Element;
+/** Arrow down narrow wide */
+export declare const ArrowDownNarrowWideIcon: (props: IconProps) => JSX.Element;
+/** Arrow up wide narrow */
+export declare const ArrowUpWideNarrowIcon: (props: IconProps) => JSX.Element;
+/** Arrow down to dot */
+export declare const ArrowDownToDotIcon: (props: IconProps) => JSX.Element;
+/** Arrow up from dot */
+export declare const ArrowUpFromDotIcon: (props: IconProps) => JSX.Element;
+/** Move diagonal */
+export declare const MoveDiagonalIcon: (props: IconProps) => JSX.Element;
+/** Move diagonal 2 */
+export declare const MoveDiagonal2Icon: (props: IconProps) => JSX.Element;
+/** Iteration cw */
+export declare const IterationCwIcon: (props: IconProps) => JSX.Element;
+/** Iteration ccw */
+export declare const IterationCcwIcon: (props: IconProps) => JSX.Element;
+/** Settings 2 */
+export declare const Settings2Icon: (props: IconProps) => JSX.Element;
+/** Columns 4 */
+export declare const Columns4Icon: (props: IconProps) => JSX.Element;
+/** Rows 4 */
+export declare const Rows4Icon: (props: IconProps) => JSX.Element;
+/** Grid 2x2 check */
+export declare const Grid2x2CheckIcon: (props: IconProps) => JSX.Element;
+/** Grid 2x2 plus */
+export declare const Grid2x2PlusIcon: (props: IconProps) => JSX.Element;
+/** Grid 2x2 x */
+export declare const Grid2x2XIcon: (props: IconProps) => JSX.Element;
+/** Panels left bottom */
+export declare const PanelsLeftBottomIcon: (props: IconProps) => JSX.Element;
+/** Panels right bottom */
+export declare const PanelsRightBottomIcon: (props: IconProps) => JSX.Element;
+/** Panel left dashed */
+export declare const PanelLeftDashedIcon: (props: IconProps) => JSX.Element;
+/** Panel right dashed */
+export declare const PanelRightDashedIcon: (props: IconProps) => JSX.Element;
+/** Message circle reply */
+export declare const MessageCircleReplyIcon: (props: IconProps) => JSX.Element;
+/** Message circle warning */
+export declare const MessageCircleWarningIcon: (props: IconProps) => JSX.Element;
+/** Message circle dashed */
+export declare const MessageCircleDashedIcon: (props: IconProps) => JSX.Element;
+/** Message square dashed */
+export declare const MessageSquareDashedIcon: (props: IconProps) => JSX.Element;
+/** Calendar arrow up */
+export declare const CalendarArrowUpIcon: (props: IconProps) => JSX.Element;
+/** Calendar arrow down */
+export declare const CalendarArrowDownIcon: (props: IconProps) => JSX.Element;
+/** Calendar heart */
+export declare const CalendarHeartIcon: (props: IconProps) => JSX.Element;
+/** Calendar 1 */
+export declare const Calendar1Icon: (props: IconProps) => JSX.Element;
+/** Book text */
+export declare const BookTextIcon: (props: IconProps) => JSX.Element;
+/** Book check */
+export declare const BookCheckIcon: (props: IconProps) => JSX.Element;
+/** Book plus */
+export declare const BookPlusIcon: (props: IconProps) => JSX.Element;
+/** Book lock */
+export declare const BookLockIcon: (props: IconProps) => JSX.Element;
+/** Book user */
+export declare const BookUserIcon: (props: IconProps) => JSX.Element;
+/** Folder closed */
+export declare const FolderClosedIcon: (props: IconProps) => JSX.Element;
+/** Folder root */
+export declare const FolderRootIcon: (props: IconProps) => JSX.Element;
+/** Folder dot */
+export declare const FolderDotIcon: (props: IconProps) => JSX.Element;
+/** Receipt text */
+export declare const ReceiptTextIcon: (props: IconProps) => JSX.Element;
+/** Pencil line */
+export declare const PencilLineIcon: (props: IconProps) => JSX.Element;
+/** File pen line */
+export declare const FilePenLineIcon: (props: IconProps) => JSX.Element;
+/** Clipboard pen line */
+export declare const ClipboardPenLineIcon: (props: IconProps) => JSX.Element;
+/** Chart no axes column */
+export declare const ChartNoAxesColumnIcon: (props: IconProps) => JSX.Element;
+/** Chart no axes column increasing */
+export declare const ChartNoAxesColumnIncreasingIcon: (props: IconProps) => JSX.Element;
+/** Chart no axes column decreasing */
+export declare const ChartNoAxesColumnDecreasingIcon: (props: IconProps) => JSX.Element;
+/** Chart no axes gantt */
+export declare const ChartNoAxesGanttIcon: (props: IconProps) => JSX.Element;
+/** Chart network */
+export declare const ChartNetworkIcon: (props: IconProps) => JSX.Element;
+/** Git pull request arrow */
+export declare const GitPullRequestArrowIcon: (props: IconProps) => JSX.Element;
+/** Square dashed bottom code */
+export declare const SquareDashedBottomCodeIcon: (props: IconProps) => JSX.Element;
+/** Square dashed kanban */
+export declare const SquareDashedKanbanIcon: (props: IconProps) => JSX.Element;
+/** Square stack */
+export declare const SquareStackIcon: (props: IconProps) => JSX.Element;
+/** Layers 2 */
+export declare const Layers2Icon: (props: IconProps) => JSX.Element;

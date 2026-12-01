@@ -12546,6 +12546,690 @@
     "pirate",
     "skeleton"
    ]
+  },
+  {
+   "name": "arrow-down-up",
+   "component": "ArrowDownUpIcon",
+   "title": "Arrow down up",
+   "group": "Arrows",
+   "lucide": "arrow-down-up",
+   "keywords": [
+    "swap",
+    "sort",
+    "reorder",
+    "transfer",
+    "vertical"
+   ]
+  },
+  {
+   "name": "arrow-right-left",
+   "component": "ArrowRightLeftIcon",
+   "title": "Arrow right left",
+   "group": "Arrows",
+   "lucide": "arrow-right-left",
+   "keywords": [
+    "swap",
+    "exchange",
+    "convert",
+    "transfer",
+    "horizontal"
+   ]
+  },
+  {
+   "name": "arrow-down-narrow-wide",
+   "component": "ArrowDownNarrowWideIcon",
+   "title": "Arrow down narrow wide",
+   "group": "Arrows",
+   "lucide": "arrow-down-narrow-wide",
+   "keywords": [
+    "sort",
+    "ascending",
+    "smallest",
+    "largest",
+    "order"
+   ]
+  },
+  {
+   "name": "arrow-up-wide-narrow",
+   "component": "ArrowUpWideNarrowIcon",
+   "title": "Arrow up wide narrow",
+   "group": "Arrows",
+   "lucide": "arrow-up-wide-narrow",
+   "keywords": [
+    "sort",
+    "descending",
+    "largest",
+    "smallest",
+    "order"
+   ]
+  },
+  {
+   "name": "arrow-down-to-dot",
+   "component": "ArrowDownToDotIcon",
+   "title": "Arrow down to dot",
+   "group": "Arrows",
+   "lucide": "arrow-down-to-dot",
+   "keywords": [
+    "anchor",
+    "target",
+    "scroll",
+    "drop",
+    "point"
+   ]
+  },
+  {
+   "name": "arrow-up-from-dot",
+   "component": "ArrowUpFromDotIcon",
+   "title": "Arrow up from dot",
+   "group": "Arrows",
+   "lucide": "arrow-up-from-dot",
+   "keywords": [
+    "lift",
+    "eject",
+    "rise",
+    "start",
+    "point"
+   ]
+  },
+  {
+   "name": "move-diagonal",
+   "component": "MoveDiagonalIcon",
+   "title": "Move diagonal",
+   "group": "Arrows",
+   "lucide": "move-diagonal",
+   "keywords": [
+    "resize",
+    "scale",
+    "corner",
+    "diagonal",
+    "arrows"
+   ]
+  },
+  {
+   "name": "move-diagonal-2",
+   "component": "MoveDiagonal2Icon",
+   "title": "Move diagonal 2",
+   "group": "Arrows",
+   "lucide": "move-diagonal-2",
+   "keywords": [
+    "resize",
+    "scale",
+    "corner",
+    "diagonal",
+    "arrows"
+   ]
+  },
+  {
+   "name": "iteration-cw",
+   "component": "IterationCwIcon",
+   "title": "Iteration cw",
+   "group": "Arrows",
+   "lucide": "iteration-cw",
+   "keywords": [
+    "step",
+    "forward",
+    "loop",
+    "iterate",
+    "cycle"
+   ]
+  },
+  {
+   "name": "iteration-ccw",
+   "component": "IterationCcwIcon",
+   "title": "Iteration ccw",
+   "group": "Arrows",
+   "lucide": "iteration-ccw",
+   "keywords": [
+    "step",
+    "back",
+    "loop",
+    "iterate",
+    "cycle"
+   ]
+  },
+  {
+   "name": "settings-2",
+   "component": "Settings2Icon",
+   "title": "Settings 2",
+   "group": "Interface",
+   "lucide": "settings-2",
+   "keywords": [
+    "preferences",
+    "sliders",
+    "options",
+    "filter",
+    "controls"
+   ]
+  },
+  {
+   "name": "columns-4",
+   "component": "Columns4Icon",
+   "title": "Columns 4",
+   "group": "Interface",
+   "lucide": "columns-4",
+   "keywords": [
+    "four",
+    "grid",
+    "layout",
+    "columns",
+    "table"
+   ]
+  },
+  {
+   "name": "rows-4",
+   "component": "Rows4Icon",
+   "title": "Rows 4",
+   "group": "Interface",
+   "lucide": "rows-4",
+   "keywords": [
+    "four",
+    "grid",
+    "layout",
+    "rows",
+    "table"
+   ]
+  },
+  {
+   "name": "grid-2x2-check",
+   "component": "Grid2x2CheckIcon",
+   "title": "Grid 2x2 check",
+   "group": "Interface",
+   "lucide": "grid-2x2-check",
+   "keywords": [
+    "dashboard",
+    "widgets",
+    "verified",
+    "layout",
+    "grid"
+   ]
+  },
+  {
+   "name": "grid-2x2-plus",
+   "component": "Grid2x2PlusIcon",
+   "title": "Grid 2x2 plus",
+   "group": "Interface",
+   "lucide": "grid-2x2-plus",
+   "keywords": [
+    "add",
+    "widget",
+    "tile",
+    "dashboard",
+    "grid"
+   ]
+  },
+  {
+   "name": "grid-2x2-x",
+   "component": "Grid2x2XIcon",
+   "title": "Grid 2x2 x",
+   "group": "Interface",
+   "lucide": "grid-2x2-x",
+   "keywords": [
+    "remove",
+    "widget",
+    "close",
+    "dashboard",
+    "grid"
+   ]
+  },
+  {
+   "name": "panels-left-bottom",
+   "component": "PanelsLeftBottomIcon",
+   "title": "Panels left bottom",
+   "group": "Interface",
+   "lucide": "panels-left-bottom",
+   "keywords": [
+    "sidebar",
+    "drawer",
+    "layout",
+    "workspace"
+   ]
+  },
+  {
+   "name": "panels-right-bottom",
+   "component": "PanelsRightBottomIcon",
+   "title": "Panels right bottom",
+   "group": "Interface",
+   "lucide": "panels-right-bottom",
+   "keywords": [
+    "inspector",
+    "drawer",
+    "layout",
+    "workspace"
+   ]
+  },
+  {
+   "name": "panel-left-dashed",
+   "component": "PanelLeftDashedIcon",
+   "title": "Panel left dashed",
+   "group": "Interface",
+   "lucide": "panel-left-dashed",
+   "keywords": [
+    "collapsible",
+    "placeholder",
+    "sidebar",
+    "layout"
+   ]
+  },
+  {
+   "name": "panel-right-dashed",
+   "component": "PanelRightDashedIcon",
+   "title": "Panel right dashed",
+   "group": "Interface",
+   "lucide": "panel-right-dashed",
+   "keywords": [
+    "collapsible",
+    "placeholder",
+    "inspector",
+    "layout"
+   ]
+  },
+  {
+   "name": "message-circle-reply",
+   "component": "MessageCircleReplyIcon",
+   "title": "Message circle reply",
+   "group": "Communication",
+   "lucide": "message-circle-reply",
+   "keywords": [
+    "respond",
+    "thread",
+    "comment",
+    "chat"
+   ]
+  },
+  {
+   "name": "message-circle-warning",
+   "component": "MessageCircleWarningIcon",
+   "title": "Message circle warning",
+   "group": "Communication",
+   "lucide": "message-circle-warning",
+   "keywords": [
+    "report",
+    "alert",
+    "moderation",
+    "chat"
+   ]
+  },
+  {
+   "name": "message-circle-dashed",
+   "component": "MessageCircleDashedIcon",
+   "title": "Message circle dashed",
+   "group": "Communication",
+   "lucide": "message-circle-dashed",
+   "keywords": [
+    "draft",
+    "ephemeral",
+    "temporary",
+    "chat"
+   ]
+  },
+  {
+   "name": "message-square-dashed",
+   "component": "MessageSquareDashedIcon",
+   "title": "Message square dashed",
+   "group": "Communication",
+   "lucide": "message-square-dashed",
+   "keywords": [
+    "draft",
+    "placeholder",
+    "comment",
+    "chat"
+   ]
+  },
+  {
+   "name": "calendar-arrow-up",
+   "component": "CalendarArrowUpIcon",
+   "title": "Calendar arrow up",
+   "group": "Objects",
+   "lucide": "calendar-arrow-up",
+   "keywords": [
+    "reschedule",
+    "export",
+    "push",
+    "event",
+    "date"
+   ]
+  },
+  {
+   "name": "calendar-arrow-down",
+   "component": "CalendarArrowDownIcon",
+   "title": "Calendar arrow down",
+   "group": "Objects",
+   "lucide": "calendar-arrow-down",
+   "keywords": [
+    "import",
+    "save",
+    "download",
+    "event",
+    "date"
+   ]
+  },
+  {
+   "name": "calendar-heart",
+   "component": "CalendarHeartIcon",
+   "title": "Calendar heart",
+   "group": "Objects",
+   "lucide": "calendar-heart",
+   "keywords": [
+    "anniversary",
+    "special",
+    "save",
+    "date",
+    "event"
+   ]
+  },
+  {
+   "name": "calendar-1",
+   "component": "Calendar1Icon",
+   "title": "Calendar 1",
+   "group": "Objects",
+   "lucide": "calendar-1",
+   "keywords": [
+    "first",
+    "day",
+    "single",
+    "date",
+    "schedule"
+   ]
+  },
+  {
+   "name": "book-text",
+   "component": "BookTextIcon",
+   "title": "Book text",
+   "group": "Files",
+   "lucide": "book-text",
+   "keywords": [
+    "documentation",
+    "manual",
+    "guide",
+    "handbook",
+    "docs"
+   ]
+  },
+  {
+   "name": "book-check",
+   "component": "BookCheckIcon",
+   "title": "Book check",
+   "group": "Files",
+   "lucide": "book-check",
+   "keywords": [
+    "completed",
+    "verified",
+    "syllabus",
+    "reading",
+    "docs"
+   ]
+  },
+  {
+   "name": "book-plus",
+   "component": "BookPlusIcon",
+   "title": "Book plus",
+   "group": "Files",
+   "lucide": "book-plus",
+   "keywords": [
+    "add",
+    "guide",
+    "create",
+    "library",
+    "docs"
+   ]
+  },
+  {
+   "name": "book-lock",
+   "component": "BookLockIcon",
+   "title": "Book lock",
+   "group": "Security",
+   "lucide": "book-lock",
+   "keywords": [
+    "private",
+    "restricted",
+    "confidential",
+    "manual",
+    "docs"
+   ]
+  },
+  {
+   "name": "book-user",
+   "component": "BookUserIcon",
+   "title": "Book user",
+   "group": "People",
+   "lucide": "book-user",
+   "keywords": [
+    "manual",
+    "profile",
+    "directory",
+    "author",
+    "handbook"
+   ]
+  },
+  {
+   "name": "folder-closed",
+   "component": "FolderClosedIcon",
+   "title": "Folder closed",
+   "group": "Files",
+   "lucide": "folder-closed",
+   "keywords": [
+    "collapsed",
+    "sealed",
+    "directory",
+    "files"
+   ]
+  },
+  {
+   "name": "folder-root",
+   "component": "FolderRootIcon",
+   "title": "Folder root",
+   "group": "Files",
+   "lucide": "folder-root",
+   "keywords": [
+    "home",
+    "repository",
+    "base",
+    "directory",
+    "project"
+   ]
+  },
+  {
+   "name": "folder-dot",
+   "component": "FolderDotIcon",
+   "title": "Folder dot",
+   "group": "Files",
+   "lucide": "folder-dot",
+   "keywords": [
+    "active",
+    "modified",
+    "unread",
+    "directory",
+    "files"
+   ]
+  },
+  {
+   "name": "receipt-text",
+   "component": "ReceiptTextIcon",
+   "title": "Receipt text",
+   "group": "Commerce",
+   "lucide": "receipt-text",
+   "keywords": [
+    "invoice",
+    "statement",
+    "itemized",
+    "billing",
+    "document"
+   ]
+  },
+  {
+   "name": "pencil-line",
+   "component": "PencilLineIcon",
+   "title": "Pencil line",
+   "group": "Actions",
+   "lucide": "pencil-line",
+   "keywords": [
+    "edit",
+    "write",
+    "inline",
+    "rename",
+    "draw"
+   ]
+  },
+  {
+   "name": "file-pen-line",
+   "component": "FilePenLineIcon",
+   "title": "File pen line",
+   "group": "Files",
+   "lucide": "file-pen-line",
+   "keywords": [
+    "edit",
+    "sign",
+    "document",
+    "draft",
+    "write"
+   ]
+  },
+  {
+   "name": "clipboard-pen-line",
+   "component": "ClipboardPenLineIcon",
+   "title": "Clipboard pen line",
+   "group": "Files",
+   "lucide": "clipboard-pen-line",
+   "keywords": [
+    "fill",
+    "form",
+    "sign",
+    "notes",
+    "edit"
+   ]
+  },
+  {
+   "name": "chart-no-axes-column",
+   "component": "ChartNoAxesColumnIcon",
+   "title": "Chart no axes column",
+   "group": "Data",
+   "lucide": "chart-no-axes-column",
+   "keywords": [
+    "bars",
+    "analytics",
+    "stats",
+    "metrics"
+   ]
+  },
+  {
+   "name": "chart-no-axes-column-increasing",
+   "component": "ChartNoAxesColumnIncreasingIcon",
+   "title": "Chart no axes column increasing",
+   "group": "Data",
+   "lucide": "chart-no-axes-column-increasing",
+   "keywords": [
+    "growth",
+    "rising",
+    "metrics",
+    "stats"
+   ]
+  },
+  {
+   "name": "chart-no-axes-column-decreasing",
+   "component": "ChartNoAxesColumnDecreasingIcon",
+   "title": "Chart no axes column decreasing",
+   "group": "Data",
+   "lucide": "chart-no-axes-column-decreasing",
+   "keywords": [
+    "decline",
+    "falling",
+    "metrics",
+    "stats"
+   ]
+  },
+  {
+   "name": "chart-no-axes-gantt",
+   "component": "ChartNoAxesGanttIcon",
+   "title": "Chart no axes gantt",
+   "group": "Data",
+   "lucide": "chart-no-axes-gantt",
+   "keywords": [
+    "timeline",
+    "roadmap",
+    "schedule",
+    "bars"
+   ]
+  },
+  {
+   "name": "chart-network",
+   "component": "ChartNetworkIcon",
+   "title": "Chart network",
+   "group": "Data",
+   "lucide": "chart-network",
+   "keywords": [
+    "graph",
+    "nodes",
+    "relationships",
+    "cluster",
+    "analytics"
+   ]
+  },
+  {
+   "name": "git-pull-request-arrow",
+   "component": "GitPullRequestArrowIcon",
+   "title": "Git pull request arrow",
+   "group": "Development",
+   "lucide": "git-pull-request-arrow",
+   "keywords": [
+    "pr",
+    "merge",
+    "review",
+    "branch",
+    "git"
+   ]
+  },
+  {
+   "name": "square-dashed-bottom-code",
+   "component": "SquareDashedBottomCodeIcon",
+   "title": "Square dashed bottom code",
+   "group": "Development",
+   "lucide": "square-dashed-bottom-code",
+   "keywords": [
+    "snippet",
+    "embed",
+    "block",
+    "code"
+   ]
+  },
+  {
+   "name": "square-dashed-kanban",
+   "component": "SquareDashedKanbanIcon",
+   "title": "Square dashed kanban",
+   "group": "Interface",
+   "lucide": "square-dashed-kanban",
+   "keywords": [
+    "template",
+    "board",
+    "columns",
+    "empty"
+   ]
+  },
+  {
+   "name": "square-stack",
+   "component": "SquareStackIcon",
+   "title": "Square stack",
+   "group": "Design",
+   "lucide": "square-stack",
+   "keywords": [
+    "artboards",
+    "versions",
+    "duplicate",
+    "layers"
+   ]
+  },
+  {
+   "name": "layers-2",
+   "component": "Layers2Icon",
+   "title": "Layers 2",
+   "group": "Design",
+   "lucide": "layers-2",
+   "keywords": [
+    "stack",
+    "overlay",
+    "dual",
+    "sheets",
+    "depth"
+   ]
   }
  ]
 }
