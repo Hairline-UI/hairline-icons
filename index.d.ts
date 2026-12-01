@@ -2111,3 +2111,103 @@ export declare const SquareDashedKanbanIcon: (props: IconProps) => JSX.Element;
 export declare const SquareStackIcon: (props: IconProps) => JSX.Element;
 /** Layers 2 */
 export declare const Layers2Icon: (props: IconProps) => JSX.Element;
+/** Laptop minimal */
+export declare const LaptopMinimalIcon: (props: IconProps) => JSX.Element;
+/** Laptop minimal check */
+export declare const LaptopMinimalCheckIcon: (props: IconProps) => JSX.Element;
+/** Tv minimal */
+export declare const TvMinimalIcon: (props: IconProps) => JSX.Element;
+/** Tv minimal play */
+export declare const TvMinimalPlayIcon: (props: IconProps) => JSX.Element;
+/** Monitor dot */
+export declare const MonitorDotIcon: (props: IconProps) => JSX.Element;
+/** Monitor down */
+export declare const MonitorDownIcon: (props: IconProps) => JSX.Element;
+/** Monitor up */
+export declare const MonitorUpIcon: (props: IconProps) => JSX.Element;
+/** Monitor speaker */
+export declare const MonitorSpeakerIcon: (props: IconProps) => JSX.Element;
+/** Cassette tape */
+export declare const CassetteTapeIcon: (props: IconProps) => JSX.Element;
+/** Disc 3 */
+export declare const Disc3Icon: (props: IconProps) => JSX.Element;
+/** Gallery horizontal end */
+export declare const GalleryHorizontalEndIcon: (props: IconProps) => JSX.Element;
+/** Image upscale */
+export declare const ImageUpscaleIcon: (props: IconProps) => JSX.Element;
+/** Lasso select */
+export declare const LassoSelectIcon: (props: IconProps) => JSX.Element;
+/** Stretch horizontal */
+export declare const StretchHorizontalIcon: (props: IconProps) => JSX.Element;
+/** Stretch vertical */
+export declare const StretchVerticalIcon: (props: IconProps) => JSX.Element;
+/** Between horizontal start */
+export declare const BetweenHorizontalStartIcon: (props: IconProps) => JSX.Element;
+/** Between vertical start */
+export declare const BetweenVerticalStartIcon: (props: IconProps) => JSX.Element;
+/** Scan heart */
+export declare const ScanHeartIcon: (props: IconProps) => JSX.Element;
+/** Touchpad */
+export declare const TouchpadIcon: (props: IconProps) => JSX.Element;
+/** Mouse pointer ban */
+export declare const MousePointerBanIcon: (props: IconProps) => JSX.Element;
+/** Box */
+export declare const BoxIcon: (props: IconProps) => JSX.Element;
+/** Cylinder */
+export declare const CylinderIcon: (props: IconProps) => JSX.Element;
+/** Cone */
+export declare const ConeIcon: (props: IconProps) => JSX.Element;
+/** Pyramid */
+export declare const PyramidIcon: (props: IconProps) => JSX.Element;
+/** Cuboid */
+export declare const CuboidIcon: (props: IconProps) => JSX.Element;
+/** Square percent */
+export declare const SquarePercentIcon: (props: IconProps) => JSX.Element;
+/** Square divide */
+export declare const SquareDivideIcon: (props: IconProps) => JSX.Element;
+/** Square equal */
+export declare const SquareEqualIcon: (props: IconProps) => JSX.Element;
+/** Square asterisk */
+export declare const SquareAsteriskIcon: (props: IconProps) => JSX.Element;
+/** Circle fading arrow up */
+export declare const CircleFadingArrowUpIcon: (props: IconProps) => JSX.Element;
+/** University */
+export declare const UniversityIcon: (props: IconProps) => JSX.Element;
+/** Hotel */
+export declare const HotelIcon: (props: IconProps) => JSX.Element;
+/** Castle */
+export declare const CastleIcon: (props: IconProps) => JSX.Element;
+/** Church */
+export declare const ChurchIcon: (props: IconProps) => JSX.Element;
+/** Car front */
+export declare const CarFrontIcon: (props: IconProps) => JSX.Element;
+/** Bus front */
+export declare const BusFrontIcon: (props: IconProps) => JSX.Element;
+/** Train track */
+export declare const TrainTrackIcon: (props: IconProps) => JSX.Element;
+/** Trees */
+export declare const TreesIcon: (props: IconProps) => JSX.Element;
+/** Cloud hail */
+export declare const CloudHailIcon: (props: IconProps) => JSX.Element;
+/** Sun medium */
+export declare const SunMediumIcon: (props: IconProps) => JSX.Element;
+/** Earth lock */
+export declare const EarthLockIcon: (props: IconProps) => JSX.Element;
+/** Wallet minimal */
+export declare const WalletMinimalIcon: (props: IconProps) => JSX.Element;
+/** Briefcase business */
+export declare const BriefcaseBusinessIcon: (props: IconProps) => JSX.Element;
+/** Flashlight */
+export declare const FlashlightIcon: (props: IconProps) => JSX.Element;
+/** Fire extinguisher */
+export declare const FireExtinguisherIcon: (props: IconProps) => JSX.Element;
+/** Hard hat */
+export declare const HardHatIcon: (props: IconProps) => JSX.Element;
+/** Chef hat */
+export declare const ChefHatIcon: (props: IconProps) => JSX.Element;
+/** Guitar */
+export declare const GuitarIcon: (props: IconProps) => JSX.Element;
+/** Test tube diagonal */
+export declare const TestTubeDiagonalIcon: (props: IconProps) => JSX.Element;
+/** Washing machine */
+export declare const WashingMachineIcon: (props: IconProps) => JSX.Element;

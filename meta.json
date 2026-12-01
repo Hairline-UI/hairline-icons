@@ -13230,6 +13230,698 @@
     "sheets",
     "depth"
    ]
+  },
+  {
+   "name": "laptop-minimal",
+   "component": "LaptopMinimalIcon",
+   "title": "Laptop minimal",
+   "group": "Devices",
+   "lucide": "laptop-minimal",
+   "keywords": [
+    "computer",
+    "notebook",
+    "macbook",
+    "screen",
+    "device"
+   ]
+  },
+  {
+   "name": "laptop-minimal-check",
+   "component": "LaptopMinimalCheckIcon",
+   "title": "Laptop minimal check",
+   "group": "Devices",
+   "lucide": "laptop-minimal-check",
+   "keywords": [
+    "computer",
+    "verified",
+    "ready",
+    "device"
+   ]
+  },
+  {
+   "name": "tv-minimal",
+   "component": "TvMinimalIcon",
+   "title": "Tv minimal",
+   "group": "Devices",
+   "lucide": "tv-minimal",
+   "keywords": [
+    "television",
+    "display",
+    "screen",
+    "monitor",
+    "stream"
+   ]
+  },
+  {
+   "name": "tv-minimal-play",
+   "component": "TvMinimalPlayIcon",
+   "title": "Tv minimal play",
+   "group": "Media",
+   "lucide": "tv-minimal-play",
+   "keywords": [
+    "television",
+    "watch",
+    "video",
+    "stream",
+    "play"
+   ]
+  },
+  {
+   "name": "monitor-dot",
+   "component": "MonitorDotIcon",
+   "title": "Monitor dot",
+   "group": "Devices",
+   "lucide": "monitor-dot",
+   "keywords": [
+    "screen",
+    "notification",
+    "active",
+    "live",
+    "display"
+   ]
+  },
+  {
+   "name": "monitor-down",
+   "component": "MonitorDownIcon",
+   "title": "Monitor down",
+   "group": "Devices",
+   "lucide": "monitor-down",
+   "keywords": [
+    "desktop",
+    "download",
+    "install",
+    "screen",
+    "app"
+   ]
+  },
+  {
+   "name": "monitor-up",
+   "component": "MonitorUpIcon",
+   "title": "Monitor up",
+   "group": "Devices",
+   "lucide": "monitor-up",
+   "keywords": [
+    "desktop",
+    "upload",
+    "cast",
+    "share",
+    "screen"
+   ]
+  },
+  {
+   "name": "monitor-speaker",
+   "component": "MonitorSpeakerIcon",
+   "title": "Monitor speaker",
+   "group": "Media",
+   "lucide": "monitor-speaker",
+   "keywords": [
+    "desktop",
+    "audio",
+    "studio",
+    "workstation"
+   ]
+  },
+  {
+   "name": "cassette-tape",
+   "component": "CassetteTapeIcon",
+   "title": "Cassette tape",
+   "group": "Media",
+   "lucide": "cassette-tape",
+   "keywords": [
+    "retro",
+    "audio",
+    "podcast",
+    "recording",
+    "tape"
+   ]
+  },
+  {
+   "name": "disc-3",
+   "component": "Disc3Icon",
+   "title": "Disc 3",
+   "group": "Media",
+   "lucide": "disc-3",
+   "keywords": [
+    "vinyl",
+    "record",
+    "music",
+    "track",
+    "album",
+    "audio"
+   ]
+  },
+  {
+   "name": "gallery-horizontal-end",
+   "component": "GalleryHorizontalEndIcon",
+   "title": "Gallery horizontal end",
+   "group": "Interface",
+   "lucide": "gallery-horizontal-end",
+   "keywords": [
+    "carousel",
+    "stack",
+    "slides",
+    "feed"
+   ]
+  },
+  {
+   "name": "image-upscale",
+   "component": "ImageUpscaleIcon",
+   "title": "Image upscale",
+   "group": "Media",
+   "lucide": "image-upscale",
+   "keywords": [
+    "resize",
+    "enhance",
+    "ai",
+    "photo",
+    "enlarge"
+   ]
+  },
+  {
+   "name": "lasso-select",
+   "component": "LassoSelectIcon",
+   "title": "Lasso select",
+   "group": "Design",
+   "lucide": "lasso-select",
+   "keywords": [
+    "freeform",
+    "marquee",
+    "tool",
+    "selection",
+    "design"
+   ]
+  },
+  {
+   "name": "stretch-horizontal",
+   "component": "StretchHorizontalIcon",
+   "title": "Stretch horizontal",
+   "group": "Design",
+   "lucide": "stretch-horizontal",
+   "keywords": [
+    "expand",
+    "width",
+    "align",
+    "layout",
+    "design"
+   ]
+  },
+  {
+   "name": "stretch-vertical",
+   "component": "StretchVerticalIcon",
+   "title": "Stretch vertical",
+   "group": "Design",
+   "lucide": "stretch-vertical",
+   "keywords": [
+    "expand",
+    "height",
+    "align",
+    "layout",
+    "design"
+   ]
+  },
+  {
+   "name": "between-horizontal-start",
+   "component": "BetweenHorizontalStartIcon",
+   "title": "Between horizontal start",
+   "group": "Interface",
+   "lucide": "between-horizontal-start",
+   "keywords": [
+    "insert",
+    "row",
+    "block",
+    "layout"
+   ]
+  },
+  {
+   "name": "between-vertical-start",
+   "component": "BetweenVerticalStartIcon",
+   "title": "Between vertical start",
+   "group": "Interface",
+   "lucide": "between-vertical-start",
+   "keywords": [
+    "insert",
+    "column",
+    "block",
+    "layout"
+   ]
+  },
+  {
+   "name": "scan-heart",
+   "component": "ScanHeartIcon",
+   "title": "Scan heart",
+   "group": "Health",
+   "lucide": "scan-heart",
+   "keywords": [
+    "health",
+    "biometric",
+    "pulse",
+    "monitor",
+    "check"
+   ]
+  },
+  {
+   "name": "touchpad",
+   "component": "TouchpadIcon",
+   "title": "Touchpad",
+   "group": "Devices",
+   "lucide": "touchpad",
+   "keywords": [
+    "trackpad",
+    "gesture",
+    "laptop",
+    "input",
+    "device"
+   ]
+  },
+  {
+   "name": "mouse-pointer-ban",
+   "component": "MousePointerBanIcon",
+   "title": "Mouse pointer ban",
+   "group": "Interface",
+   "lucide": "mouse-pointer-ban",
+   "keywords": [
+    "disabled",
+    "cursor",
+    "blocked",
+    "pointer"
+   ]
+  },
+  {
+   "name": "box",
+   "component": "BoxIcon",
+   "title": "Box",
+   "group": "Objects",
+   "lucide": "box",
+   "keywords": [
+    "cube",
+    "3d",
+    "wireframe",
+    "container",
+    "package",
+    "geometry"
+   ]
+  },
+  {
+   "name": "cylinder",
+   "component": "CylinderIcon",
+   "title": "Cylinder",
+   "group": "Design",
+   "lucide": "cylinder",
+   "keywords": [
+    "3d",
+    "shape",
+    "tube",
+    "drum",
+    "geometry",
+    "primitive"
+   ]
+  },
+  {
+   "name": "cone",
+   "component": "ConeIcon",
+   "title": "Cone",
+   "group": "Design",
+   "lucide": "cone",
+   "keywords": [
+    "3d",
+    "shape",
+    "funnel",
+    "geometry",
+    "primitive"
+   ]
+  },
+  {
+   "name": "pyramid",
+   "component": "PyramidIcon",
+   "title": "Pyramid",
+   "group": "Design",
+   "lucide": "pyramid",
+   "keywords": [
+    "3d",
+    "shape",
+    "triangle",
+    "geometry",
+    "primitive"
+   ]
+  },
+  {
+   "name": "cuboid",
+   "component": "CuboidIcon",
+   "title": "Cuboid",
+   "group": "Design",
+   "lucide": "cuboid",
+   "keywords": [
+    "3d",
+    "prism",
+    "block",
+    "container",
+    "geometry"
+   ]
+  },
+  {
+   "name": "square-percent",
+   "component": "SquarePercentIcon",
+   "title": "Square percent",
+   "group": "Commerce",
+   "lucide": "square-percent",
+   "keywords": [
+    "discount",
+    "promo",
+    "tax",
+    "rate",
+    "badge"
+   ]
+  },
+  {
+   "name": "square-divide",
+   "component": "SquareDivideIcon",
+   "title": "Square divide",
+   "group": "Data",
+   "lucide": "square-divide",
+   "keywords": [
+    "math",
+    "calculator",
+    "division",
+    "operator"
+   ]
+  },
+  {
+   "name": "square-equal",
+   "component": "SquareEqualIcon",
+   "title": "Square equal",
+   "group": "Data",
+   "lucide": "square-equal",
+   "keywords": [
+    "math",
+    "calculator",
+    "equals",
+    "result"
+   ]
+  },
+  {
+   "name": "square-asterisk",
+   "component": "SquareAsteriskIcon",
+   "title": "Square asterisk",
+   "group": "Security",
+   "lucide": "square-asterisk",
+   "keywords": [
+    "password",
+    "wildcard",
+    "required",
+    "secret"
+   ]
+  },
+  {
+   "name": "circle-fading-arrow-up",
+   "component": "CircleFadingArrowUpIcon",
+   "title": "Circle fading arrow up",
+   "group": "Actions",
+   "lucide": "circle-fading-arrow-up",
+   "keywords": [
+    "upgrade",
+    "boost",
+    "upload",
+    "progress"
+   ]
+  },
+  {
+   "name": "university",
+   "component": "UniversityIcon",
+   "title": "University",
+   "group": "Navigation",
+   "lucide": "university",
+   "keywords": [
+    "college",
+    "campus",
+    "institution",
+    "academy",
+    "building"
+   ]
+  },
+  {
+   "name": "hotel",
+   "component": "HotelIcon",
+   "title": "Hotel",
+   "group": "Navigation",
+   "lucide": "hotel",
+   "keywords": [
+    "lodging",
+    "stay",
+    "accommodation",
+    "travel",
+    "building"
+   ]
+  },
+  {
+   "name": "castle",
+   "component": "CastleIcon",
+   "title": "Castle",
+   "group": "Navigation",
+   "lucide": "castle",
+   "keywords": [
+    "fortress",
+    "palace",
+    "stronghold",
+    "game",
+    "building"
+   ]
+  },
+  {
+   "name": "church",
+   "component": "ChurchIcon",
+   "title": "Church",
+   "group": "Navigation",
+   "lucide": "church",
+   "keywords": [
+    "chapel",
+    "cathedral",
+    "worship",
+    "religion",
+    "building"
+   ]
+  },
+  {
+   "name": "car-front",
+   "component": "CarFrontIcon",
+   "title": "Car front",
+   "group": "Navigation",
+   "lucide": "car-front",
+   "keywords": [
+    "vehicle",
+    "auto",
+    "drive",
+    "transport",
+    "ride"
+   ]
+  },
+  {
+   "name": "bus-front",
+   "component": "BusFrontIcon",
+   "title": "Bus front",
+   "group": "Navigation",
+   "lucide": "bus-front",
+   "keywords": [
+    "transit",
+    "shuttle",
+    "coach",
+    "public",
+    "transport"
+   ]
+  },
+  {
+   "name": "train-track",
+   "component": "TrainTrackIcon",
+   "title": "Train track",
+   "group": "Navigation",
+   "lucide": "train-track",
+   "keywords": [
+    "railway",
+    "rails",
+    "commute",
+    "station",
+    "transit"
+   ]
+  },
+  {
+   "name": "trees",
+   "component": "TreesIcon",
+   "title": "Trees",
+   "group": "Nature",
+   "lucide": "trees",
+   "keywords": [
+    "forest",
+    "woods",
+    "park",
+    "nature",
+    "environment"
+   ]
+  },
+  {
+   "name": "cloud-hail",
+   "component": "CloudHailIcon",
+   "title": "Cloud hail",
+   "group": "Nature",
+   "lucide": "cloud-hail",
+   "keywords": [
+    "storm",
+    "sleet",
+    "weather",
+    "ice",
+    "precipitation"
+   ]
+  },
+  {
+   "name": "sun-medium",
+   "component": "SunMediumIcon",
+   "title": "Sun medium",
+   "group": "Nature",
+   "lucide": "sun-medium",
+   "keywords": [
+    "brightness",
+    "daylight",
+    "light",
+    "weather",
+    "mode"
+   ]
+  },
+  {
+   "name": "earth-lock",
+   "component": "EarthLockIcon",
+   "title": "Earth lock",
+   "group": "Security",
+   "lucide": "earth-lock",
+   "keywords": [
+    "vpn",
+    "private",
+    "encrypted",
+    "globe",
+    "security"
+   ]
+  },
+  {
+   "name": "wallet-minimal",
+   "component": "WalletMinimalIcon",
+   "title": "Wallet minimal",
+   "group": "Commerce",
+   "lucide": "wallet-minimal",
+   "keywords": [
+    "payment",
+    "card",
+    "balance",
+    "money",
+    "finance"
+   ]
+  },
+  {
+   "name": "briefcase-business",
+   "component": "BriefcaseBusinessIcon",
+   "title": "Briefcase business",
+   "group": "Commerce",
+   "lucide": "briefcase-business",
+   "keywords": [
+    "work",
+    "executive",
+    "corporate",
+    "job",
+    "bag"
+   ]
+  },
+  {
+   "name": "flashlight",
+   "component": "FlashlightIcon",
+   "title": "Flashlight",
+   "group": "Objects",
+   "lucide": "flashlight",
+   "keywords": [
+    "torch",
+    "light",
+    "beam",
+    "lamp",
+    "emergency"
+   ]
+  },
+  {
+   "name": "fire-extinguisher",
+   "component": "FireExtinguisherIcon",
+   "title": "Fire extinguisher",
+   "group": "Security",
+   "lucide": "fire-extinguisher",
+   "keywords": [
+    "safety",
+    "emergency",
+    "incident",
+    "response"
+   ]
+  },
+  {
+   "name": "hard-hat",
+   "component": "HardHatIcon",
+   "title": "Hard hat",
+   "group": "Objects",
+   "lucide": "hard-hat",
+   "keywords": [
+    "construction",
+    "safety",
+    "builder",
+    "helmet",
+    "wip"
+   ]
+  },
+  {
+   "name": "chef-hat",
+   "component": "ChefHatIcon",
+   "title": "Chef hat",
+   "group": "Objects",
+   "lucide": "chef-hat",
+   "keywords": [
+    "cooking",
+    "recipe",
+    "culinary",
+    "kitchen",
+    "restaurant"
+   ]
+  },
+  {
+   "name": "guitar",
+   "component": "GuitarIcon",
+   "title": "Guitar",
+   "group": "Media",
+   "lucide": "guitar",
+   "keywords": [
+    "music",
+    "acoustic",
+    "instrument",
+    "rock",
+    "concert"
+   ]
+  },
+  {
+   "name": "test-tube-diagonal",
+   "component": "TestTubeDiagonalIcon",
+   "title": "Test tube diagonal",
+   "group": "Objects",
+   "lucide": "test-tube-diagonal",
+   "keywords": [
+    "lab",
+    "experiment",
+    "chemistry",
+    "science",
+    "test"
+   ]
+  },
+  {
+   "name": "washing-machine",
+   "component": "WashingMachineIcon",
+   "title": "Washing machine",
+   "group": "Objects",
+   "lucide": "washing-machine",
+   "keywords": [
+    "laundry",
+    "appliance",
+    "smart",
+    "home",
+    "clean"
+   ]
   }
  ]
 }
