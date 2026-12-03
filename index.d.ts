@@ -2311,3 +2311,103 @@ export declare const KeyOffIcon: (props: IconProps) => JSX.Element;
 export declare const GlobeCheckIcon: (props: IconProps) => JSX.Element;
 /** Globe alert */
 export declare const GlobeAlertIcon: (props: IconProps) => JSX.Element;
+/** Folder alert */
+export declare const FolderAlertIcon: (props: IconProps) => JSX.Element;
+/** Folder off */
+export declare const FolderOffIcon: (props: IconProps) => JSX.Element;
+/** Folder open dot */
+export declare const FolderOpenDotIcon: (props: IconProps) => JSX.Element;
+/** File dot */
+export declare const FileDotIcon: (props: IconProps) => JSX.Element;
+/** File off */
+export declare const FileOffIcon: (props: IconProps) => JSX.Element;
+/** File badge */
+export declare const FileBadgeIcon: (props: IconProps) => JSX.Element;
+/** Book minus */
+export declare const BookMinusIcon: (props: IconProps) => JSX.Element;
+/** Book x */
+export declare const BookXIcon: (props: IconProps) => JSX.Element;
+/** Book key */
+export declare const BookKeyIcon: (props: IconProps) => JSX.Element;
+/** Book heart */
+export declare const BookHeartIcon: (props: IconProps) => JSX.Element;
+/** Book dashed */
+export declare const BookDashedIcon: (props: IconProps) => JSX.Element;
+/** Bell check */
+export declare const BellCheckIcon: (props: IconProps) => JSX.Element;
+/** Bell x */
+export declare const BellXIcon: (props: IconProps) => JSX.Element;
+/** Bell alert */
+export declare const BellAlertIcon: (props: IconProps) => JSX.Element;
+/** Bell lock */
+export declare const BellLockIcon: (props: IconProps) => JSX.Element;
+/** Calendar lock */
+export declare const CalendarLockIcon: (props: IconProps) => JSX.Element;
+/** Calendar alert */
+export declare const CalendarAlertIcon: (props: IconProps) => JSX.Element;
+/** Calendar dot */
+export declare const CalendarDotIcon: (props: IconProps) => JSX.Element;
+/** Alarm clock check */
+export declare const AlarmClockCheckIcon: (props: IconProps) => JSX.Element;
+/** Alarm clock plus */
+export declare const AlarmClockPlusIcon: (props: IconProps) => JSX.Element;
+/** Alarm clock minus */
+export declare const AlarmClockMinusIcon: (props: IconProps) => JSX.Element;
+/** Clock arrow up */
+export declare const ClockArrowUpIcon: (props: IconProps) => JSX.Element;
+/** Clock arrow down */
+export declare const ClockArrowDownIcon: (props: IconProps) => JSX.Element;
+/** Credit card lock */
+export declare const CreditCardLockIcon: (props: IconProps) => JSX.Element;
+/** Credit card check */
+export declare const CreditCardCheckIcon: (props: IconProps) => JSX.Element;
+/** Credit card plus */
+export declare const CreditCardPlusIcon: (props: IconProps) => JSX.Element;
+/** Credit card x */
+export declare const CreditCardXIcon: (props: IconProps) => JSX.Element;
+/** Credit card alert */
+export declare const CreditCardAlertIcon: (props: IconProps) => JSX.Element;
+/** Credit card off */
+export declare const CreditCardOffIcon: (props: IconProps) => JSX.Element;
+/** Wallet lock */
+export declare const WalletLockIcon: (props: IconProps) => JSX.Element;
+/** Wallet plus */
+export declare const WalletPlusIcon: (props: IconProps) => JSX.Element;
+/** Wallet check */
+export declare const WalletCheckIcon: (props: IconProps) => JSX.Element;
+/** Wallet x */
+export declare const WalletXIcon: (props: IconProps) => JSX.Element;
+/** Shopping cart plus */
+export declare const ShoppingCartPlusIcon: (props: IconProps) => JSX.Element;
+/** Shopping cart check */
+export declare const ShoppingCartCheckIcon: (props: IconProps) => JSX.Element;
+/** Shopping cart x */
+export declare const ShoppingCartXIcon: (props: IconProps) => JSX.Element;
+/** Package lock */
+export declare const PackageLockIcon: (props: IconProps) => JSX.Element;
+/** Package alert */
+export declare const PackageAlertIcon: (props: IconProps) => JSX.Element;
+/** Message circle lock */
+export declare const MessageCircleLockIcon: (props: IconProps) => JSX.Element;
+/** Message circle dot */
+export declare const MessageCircleDotIcon: (props: IconProps) => JSX.Element;
+/** Message circle check */
+export declare const MessageCircleCheckIcon: (props: IconProps) => JSX.Element;
+/** Message square check */
+export declare const MessageSquareCheckIcon: (props: IconProps) => JSX.Element;
+/** Monitor pause */
+export declare const MonitorPauseIcon: (props: IconProps) => JSX.Element;
+/** Monitor stop */
+export declare const MonitorStopIcon: (props: IconProps) => JSX.Element;
+/** Bookmark lock */
+export declare const BookmarkLockIcon: (props: IconProps) => JSX.Element;
+/** Bookmark dot */
+export declare const BookmarkDotIcon: (props: IconProps) => JSX.Element;
+/** Bookmark off */
+export declare const BookmarkOffIcon: (props: IconProps) => JSX.Element;
+/** Archive check */
+export declare const ArchiveCheckIcon: (props: IconProps) => JSX.Element;
+/** Link lock */
+export declare const LinkLockIcon: (props: IconProps) => JSX.Element;
+/** Link check */
+export declare const LinkCheckIcon: (props: IconProps) => JSX.Element;

@@ -14681,6 +14681,766 @@
     "network",
     "alert"
    ]
+  },
+  {
+   "name": "folder-alert",
+   "component": "FolderAlertIcon",
+   "title": "Folder alert",
+   "group": "Files",
+   "keywords": [
+    "folder",
+    "directory",
+    "warning",
+    "issue",
+    "attention",
+    "error",
+    "alert"
+   ]
+  },
+  {
+   "name": "folder-off",
+   "component": "FolderOffIcon",
+   "title": "Folder off",
+   "group": "Files",
+   "keywords": [
+    "folder",
+    "directory",
+    "disabled",
+    "hidden",
+    "unavailable",
+    "private",
+    "off"
+   ]
+  },
+  {
+   "name": "folder-open-dot",
+   "component": "FolderOpenDotIcon",
+   "title": "Folder open dot",
+   "group": "Files",
+   "lucide": "folder-open-dot",
+   "keywords": [
+    "directory",
+    "active",
+    "modified",
+    "notification",
+    "unread",
+    "dot"
+   ]
+  },
+  {
+   "name": "file-dot",
+   "component": "FileDotIcon",
+   "title": "File dot",
+   "group": "Files",
+   "keywords": [
+    "file",
+    "document",
+    "unread",
+    "modified",
+    "notification",
+    "draft",
+    "badge",
+    "dot"
+   ]
+  },
+  {
+   "name": "file-off",
+   "component": "FileOffIcon",
+   "title": "File off",
+   "group": "Files",
+   "keywords": [
+    "file",
+    "document",
+    "disabled",
+    "missing",
+    "unavailable",
+    "restricted",
+    "off"
+   ]
+  },
+  {
+   "name": "file-badge",
+   "component": "FileBadgeIcon",
+   "title": "File badge",
+   "group": "Files",
+   "lucide": "file-badge",
+   "keywords": [
+    "document",
+    "certificate",
+    "award",
+    "verified",
+    "seal",
+    "license"
+   ]
+  },
+  {
+   "name": "book-minus",
+   "component": "BookMinusIcon",
+   "title": "Book minus",
+   "group": "Files",
+   "lucide": "book-minus",
+   "keywords": [
+    "remove",
+    "library",
+    "docs",
+    "chapter",
+    "delete",
+    "minus"
+   ]
+  },
+  {
+   "name": "book-x",
+   "component": "BookXIcon",
+   "title": "Book x",
+   "group": "Files",
+   "lucide": "book-x",
+   "keywords": [
+    "close",
+    "delete",
+    "reject",
+    "library",
+    "docs",
+    "remove"
+   ]
+  },
+  {
+   "name": "book-key",
+   "component": "BookKeyIcon",
+   "title": "Book key",
+   "group": "Security",
+   "lucide": "book-key",
+   "keywords": [
+    "access",
+    "secret",
+    "docs",
+    "guide",
+    "credentials",
+    "key"
+   ]
+  },
+  {
+   "name": "book-heart",
+   "component": "BookHeartIcon",
+   "title": "Book heart",
+   "group": "Files",
+   "lucide": "book-heart",
+   "keywords": [
+    "favorite",
+    "library",
+    "bookmark",
+    "reading",
+    "love",
+    "heart"
+   ]
+  },
+  {
+   "name": "book-dashed",
+   "component": "BookDashedIcon",
+   "title": "Book dashed",
+   "group": "Files",
+   "lucide": "book-dashed",
+   "keywords": [
+    "draft",
+    "template",
+    "placeholder",
+    "outline",
+    "docs",
+    "book"
+   ]
+  },
+  {
+   "name": "bell-check",
+   "component": "BellCheckIcon",
+   "title": "Bell check",
+   "group": "Communication",
+   "keywords": [
+    "bell",
+    "notification",
+    "acknowledged",
+    "done",
+    "cleared",
+    "read",
+    "check"
+   ]
+  },
+  {
+   "name": "bell-x",
+   "component": "BellXIcon",
+   "title": "Bell x",
+   "group": "Communication",
+   "keywords": [
+    "bell",
+    "notification",
+    "dismiss",
+    "clear",
+    "cancel",
+    "silence",
+    "close"
+   ]
+  },
+  {
+   "name": "bell-alert",
+   "component": "BellAlertIcon",
+   "title": "Bell alert",
+   "group": "Communication",
+   "keywords": [
+    "bell",
+    "notification",
+    "urgent",
+    "warning",
+    "critical",
+    "alarm",
+    "alert"
+   ]
+  },
+  {
+   "name": "bell-lock",
+   "component": "BellLockIcon",
+   "title": "Bell lock",
+   "group": "Security",
+   "keywords": [
+    "bell",
+    "notification",
+    "private",
+    "silent",
+    "restricted",
+    "lock"
+   ]
+  },
+  {
+   "name": "calendar-lock",
+   "component": "CalendarLockIcon",
+   "title": "Calendar lock",
+   "group": "Security",
+   "keywords": [
+    "calendar",
+    "schedule",
+    "private",
+    "locked",
+    "event",
+    "busy",
+    "lock"
+   ]
+  },
+  {
+   "name": "calendar-alert",
+   "component": "CalendarAlertIcon",
+   "title": "Calendar alert",
+   "group": "Objects",
+   "keywords": [
+    "calendar",
+    "schedule",
+    "conflict",
+    "overdue",
+    "deadline",
+    "warning",
+    "alert"
+   ]
+  },
+  {
+   "name": "calendar-dot",
+   "component": "CalendarDotIcon",
+   "title": "Calendar dot",
+   "group": "Objects",
+   "keywords": [
+    "calendar",
+    "event",
+    "reminder",
+    "notification",
+    "unread",
+    "badge",
+    "dot"
+   ]
+  },
+  {
+   "name": "alarm-clock-check",
+   "component": "AlarmClockCheckIcon",
+   "title": "Alarm clock check",
+   "group": "Objects",
+   "lucide": "alarm-clock-check",
+   "keywords": [
+    "wake",
+    "reminder",
+    "done",
+    "set",
+    "confirmed",
+    "check"
+   ]
+  },
+  {
+   "name": "alarm-clock-plus",
+   "component": "AlarmClockPlusIcon",
+   "title": "Alarm clock plus",
+   "group": "Objects",
+   "lucide": "alarm-clock-plus",
+   "keywords": [
+    "wake",
+    "reminder",
+    "add",
+    "new",
+    "schedule",
+    "plus"
+   ]
+  },
+  {
+   "name": "alarm-clock-minus",
+   "component": "AlarmClockMinusIcon",
+   "title": "Alarm clock minus",
+   "group": "Objects",
+   "lucide": "alarm-clock-minus",
+   "keywords": [
+    "wake",
+    "reminder",
+    "remove",
+    "cancel",
+    "minus"
+   ]
+  },
+  {
+   "name": "clock-arrow-up",
+   "component": "ClockArrowUpIcon",
+   "title": "Clock arrow up",
+   "group": "Status",
+   "lucide": "clock-arrow-up",
+   "keywords": [
+    "time",
+    "upload",
+    "history",
+    "forward",
+    "speed",
+    "up"
+   ]
+  },
+  {
+   "name": "clock-arrow-down",
+   "component": "ClockArrowDownIcon",
+   "title": "Clock arrow down",
+   "group": "Status",
+   "lucide": "clock-arrow-down",
+   "keywords": [
+    "time",
+    "download",
+    "deadline",
+    "countdown",
+    "slow",
+    "down"
+   ]
+  },
+  {
+   "name": "credit-card-lock",
+   "component": "CreditCardLockIcon",
+   "title": "Credit card lock",
+   "group": "Security",
+   "keywords": [
+    "credit",
+    "card",
+    "billing",
+    "payment",
+    "secure",
+    "encrypted",
+    "checkout",
+    "lock"
+   ]
+  },
+  {
+   "name": "credit-card-check",
+   "component": "CreditCardCheckIcon",
+   "title": "Credit card check",
+   "group": "Commerce",
+   "keywords": [
+    "credit",
+    "card",
+    "billing",
+    "payment",
+    "verified",
+    "paid",
+    "approved",
+    "check"
+   ]
+  },
+  {
+   "name": "credit-card-plus",
+   "component": "CreditCardPlusIcon",
+   "title": "Credit card plus",
+   "group": "Commerce",
+   "keywords": [
+    "credit",
+    "card",
+    "billing",
+    "payment",
+    "add",
+    "new",
+    "method",
+    "plus"
+   ]
+  },
+  {
+   "name": "credit-card-x",
+   "component": "CreditCardXIcon",
+   "title": "Credit card x",
+   "group": "Commerce",
+   "keywords": [
+    "credit",
+    "card",
+    "billing",
+    "payment",
+    "declined",
+    "failed",
+    "remove",
+    "close"
+   ]
+  },
+  {
+   "name": "credit-card-alert",
+   "component": "CreditCardAlertIcon",
+   "title": "Credit card alert",
+   "group": "Commerce",
+   "keywords": [
+    "credit",
+    "card",
+    "billing",
+    "payment",
+    "expired",
+    "warning",
+    "issue",
+    "alert"
+   ]
+  },
+  {
+   "name": "credit-card-off",
+   "component": "CreditCardOffIcon",
+   "title": "Credit card off",
+   "group": "Commerce",
+   "keywords": [
+    "credit",
+    "card",
+    "billing",
+    "payment",
+    "disabled",
+    "paused",
+    "freeze",
+    "off"
+   ]
+  },
+  {
+   "name": "wallet-lock",
+   "component": "WalletLockIcon",
+   "title": "Wallet lock",
+   "group": "Security",
+   "keywords": [
+    "wallet",
+    "crypto",
+    "balance",
+    "secure",
+    "vault",
+    "private",
+    "lock"
+   ]
+  },
+  {
+   "name": "wallet-plus",
+   "component": "WalletPlusIcon",
+   "title": "Wallet plus",
+   "group": "Commerce",
+   "keywords": [
+    "wallet",
+    "deposit",
+    "top",
+    "up",
+    "add",
+    "funds",
+    "balance",
+    "plus"
+   ]
+  },
+  {
+   "name": "wallet-check",
+   "component": "WalletCheckIcon",
+   "title": "Wallet check",
+   "group": "Commerce",
+   "keywords": [
+    "wallet",
+    "connected",
+    "verified",
+    "funded",
+    "paid",
+    "balance",
+    "check"
+   ]
+  },
+  {
+   "name": "wallet-x",
+   "component": "WalletXIcon",
+   "title": "Wallet x",
+   "group": "Commerce",
+   "keywords": [
+    "wallet",
+    "disconnect",
+    "remove",
+    "empty",
+    "failed",
+    "balance",
+    "close"
+   ]
+  },
+  {
+   "name": "shopping-cart-plus",
+   "component": "ShoppingCartPlusIcon",
+   "title": "Shopping cart plus",
+   "group": "Commerce",
+   "keywords": [
+    "shopping",
+    "cart",
+    "ecommerce",
+    "add",
+    "item",
+    "buy",
+    "checkout",
+    "plus"
+   ]
+  },
+  {
+   "name": "shopping-cart-check",
+   "component": "ShoppingCartCheckIcon",
+   "title": "Shopping cart check",
+   "group": "Commerce",
+   "keywords": [
+    "shopping",
+    "cart",
+    "ecommerce",
+    "checkout",
+    "done",
+    "order",
+    "confirmed",
+    "check"
+   ]
+  },
+  {
+   "name": "shopping-cart-x",
+   "component": "ShoppingCartXIcon",
+   "title": "Shopping cart x",
+   "group": "Commerce",
+   "keywords": [
+    "shopping",
+    "cart",
+    "ecommerce",
+    "clear",
+    "empty",
+    "remove",
+    "cancel",
+    "close"
+   ]
+  },
+  {
+   "name": "package-lock",
+   "component": "PackageLockIcon",
+   "title": "Package lock",
+   "group": "Security",
+   "keywords": [
+    "package",
+    "delivery",
+    "parcel",
+    "secure",
+    "encrypted",
+    "lockbox",
+    "lock"
+   ]
+  },
+  {
+   "name": "package-alert",
+   "component": "PackageAlertIcon",
+   "title": "Package alert",
+   "group": "Commerce",
+   "keywords": [
+    "package",
+    "delivery",
+    "parcel",
+    "delayed",
+    "damaged",
+    "shipping",
+    "warning",
+    "alert"
+   ]
+  },
+  {
+   "name": "message-circle-lock",
+   "component": "MessageCircleLockIcon",
+   "title": "Message circle lock",
+   "group": "Security",
+   "keywords": [
+    "message",
+    "chat",
+    "comment",
+    "private",
+    "encrypted",
+    "dm",
+    "lock"
+   ]
+  },
+  {
+   "name": "message-circle-dot",
+   "component": "MessageCircleDotIcon",
+   "title": "Message circle dot",
+   "group": "Communication",
+   "keywords": [
+    "message",
+    "chat",
+    "unread",
+    "notification",
+    "new",
+    "reply",
+    "dot"
+   ]
+  },
+  {
+   "name": "message-circle-check",
+   "component": "MessageCircleCheckIcon",
+   "title": "Message circle check",
+   "group": "Communication",
+   "keywords": [
+    "message",
+    "chat",
+    "resolved",
+    "read",
+    "delivered",
+    "verified",
+    "check"
+   ]
+  },
+  {
+   "name": "message-square-check",
+   "component": "MessageSquareCheckIcon",
+   "title": "Message square check",
+   "group": "Communication",
+   "keywords": [
+    "message",
+    "chat",
+    "comment",
+    "resolved",
+    "approved",
+    "done",
+    "check"
+   ]
+  },
+  {
+   "name": "monitor-pause",
+   "component": "MonitorPauseIcon",
+   "title": "Monitor pause",
+   "group": "Media",
+   "lucide": "monitor-pause",
+   "keywords": [
+    "screen",
+    "display",
+    "stream",
+    "recording",
+    "hold",
+    "pause"
+   ]
+  },
+  {
+   "name": "monitor-stop",
+   "component": "MonitorStopIcon",
+   "title": "Monitor stop",
+   "group": "Media",
+   "lucide": "monitor-stop",
+   "keywords": [
+    "screen",
+    "display",
+    "stream",
+    "recording",
+    "end",
+    "stop"
+   ]
+  },
+  {
+   "name": "bookmark-lock",
+   "component": "BookmarkLockIcon",
+   "title": "Bookmark lock",
+   "group": "Security",
+   "keywords": [
+    "bookmark",
+    "saved",
+    "private",
+    "collection",
+    "restricted",
+    "lock"
+   ]
+  },
+  {
+   "name": "bookmark-dot",
+   "component": "BookmarkDotIcon",
+   "title": "Bookmark dot",
+   "group": "Objects",
+   "keywords": [
+    "bookmark",
+    "saved",
+    "unread",
+    "updated",
+    "notification",
+    "dot"
+   ]
+  },
+  {
+   "name": "bookmark-off",
+   "component": "BookmarkOffIcon",
+   "title": "Bookmark off",
+   "group": "Objects",
+   "keywords": [
+    "bookmark",
+    "unsaved",
+    "remove",
+    "disable",
+    "hidden",
+    "off"
+   ]
+  },
+  {
+   "name": "archive-check",
+   "component": "ArchiveCheckIcon",
+   "title": "Archive check",
+   "group": "Files",
+   "keywords": [
+    "archive",
+    "box",
+    "stored",
+    "verified",
+    "backed",
+    "up",
+    "done",
+    "check"
+   ]
+  },
+  {
+   "name": "link-lock",
+   "component": "LinkLockIcon",
+   "title": "Link lock",
+   "group": "Security",
+   "keywords": [
+    "link",
+    "url",
+    "private",
+    "secure",
+    "https",
+    "restricted",
+    "share",
+    "lock"
+   ]
+  },
+  {
+   "name": "link-check",
+   "component": "LinkCheckIcon",
+   "title": "Link check",
+   "group": "Interface",
+   "keywords": [
+    "link",
+    "url",
+    "verified",
+    "valid",
+    "connected",
+    "active",
+    "share",
+    "check"
+   ]
   }
  ]
 }
