@@ -13922,6 +13922,765 @@
     "home",
     "clean"
    ]
+  },
+  {
+   "name": "cloud-lock",
+   "component": "CloudLockIcon",
+   "title": "Cloud lock",
+   "group": "Data",
+   "keywords": [
+    "cloud",
+    "private",
+    "secure",
+    "encrypted",
+    "sync",
+    "storage",
+    "lock"
+   ]
+  },
+  {
+   "name": "cloud-check",
+   "component": "CloudCheckIcon",
+   "title": "Cloud check",
+   "group": "Data",
+   "keywords": [
+    "cloud",
+    "synced",
+    "saved",
+    "verified",
+    "done",
+    "backup",
+    "check"
+   ]
+  },
+  {
+   "name": "cloud-plus",
+   "component": "CloudPlusIcon",
+   "title": "Cloud plus",
+   "group": "Data",
+   "keywords": [
+    "cloud",
+    "add",
+    "upload",
+    "new",
+    "storage",
+    "sync",
+    "plus"
+   ]
+  },
+  {
+   "name": "cloud-x",
+   "component": "CloudXIcon",
+   "title": "Cloud x",
+   "group": "Data",
+   "keywords": [
+    "cloud",
+    "error",
+    "failed",
+    "cancel",
+    "disconnect",
+    "sync",
+    "remove"
+   ]
+  },
+  {
+   "name": "cloud-clock",
+   "component": "CloudClockIcon",
+   "title": "Cloud clock",
+   "group": "Data",
+   "keywords": [
+    "cloud",
+    "schedule",
+    "pending",
+    "sync",
+    "backup",
+    "history",
+    "time"
+   ]
+  },
+  {
+   "name": "cloud-key",
+   "component": "CloudKeyIcon",
+   "title": "Cloud key",
+   "group": "Security",
+   "keywords": [
+    "cloud",
+    "access",
+    "credentials",
+    "auth",
+    "token",
+    "api",
+    "key"
+   ]
+  },
+  {
+   "name": "mail-lock",
+   "component": "MailLockIcon",
+   "title": "Mail lock",
+   "group": "Security",
+   "keywords": [
+    "mail",
+    "email",
+    "private",
+    "encrypted",
+    "secure",
+    "message",
+    "lock"
+   ]
+  },
+  {
+   "name": "mail-dot",
+   "component": "MailDotIcon",
+   "title": "Mail dot",
+   "group": "Communication",
+   "keywords": [
+    "mail",
+    "email",
+    "unread",
+    "notification",
+    "new",
+    "message",
+    "dot"
+   ]
+  },
+  {
+   "name": "mail-clock",
+   "component": "MailClockIcon",
+   "title": "Mail clock",
+   "group": "Communication",
+   "keywords": [
+    "mail",
+    "email",
+    "snooze",
+    "schedule",
+    "send",
+    "later",
+    "reminder",
+    "time"
+   ]
+  },
+  {
+   "name": "mail-off",
+   "component": "MailOffIcon",
+   "title": "Mail off",
+   "group": "Communication",
+   "keywords": [
+    "mail",
+    "email",
+    "mute",
+    "disable",
+    "unsubscribe",
+    "silent",
+    "off"
+   ]
+  },
+  {
+   "name": "mail-heart",
+   "component": "MailHeartIcon",
+   "title": "Mail heart",
+   "group": "Communication",
+   "keywords": [
+    "mail",
+    "email",
+    "newsletter",
+    "favorite",
+    "love",
+    "thank",
+    "you"
+   ]
+  },
+  {
+   "name": "inbox-check",
+   "component": "InboxCheckIcon",
+   "title": "Inbox check",
+   "group": "Communication",
+   "keywords": [
+    "inbox",
+    "zero",
+    "done",
+    "cleared",
+    "verified",
+    "tray",
+    "check"
+   ]
+  },
+  {
+   "name": "inbox-plus",
+   "component": "InboxPlusIcon",
+   "title": "Inbox plus",
+   "group": "Communication",
+   "keywords": [
+    "inbox",
+    "add",
+    "new",
+    "message",
+    "tray",
+    "create",
+    "plus"
+   ]
+  },
+  {
+   "name": "inbox-dot",
+   "component": "InboxDotIcon",
+   "title": "Inbox dot",
+   "group": "Communication",
+   "keywords": [
+    "inbox",
+    "unread",
+    "notification",
+    "new",
+    "message",
+    "badge",
+    "dot"
+   ]
+  },
+  {
+   "name": "inbox-lock",
+   "component": "InboxLockIcon",
+   "title": "Inbox lock",
+   "group": "Security",
+   "keywords": [
+    "inbox",
+    "private",
+    "encrypted",
+    "secure",
+    "tray",
+    "lock"
+   ]
+  },
+  {
+   "name": "inbox-x",
+   "component": "InboxXIcon",
+   "title": "Inbox x",
+   "group": "Communication",
+   "keywords": [
+    "inbox",
+    "clear",
+    "delete",
+    "empty",
+    "reject",
+    "tray",
+    "close"
+   ]
+  },
+  {
+   "name": "user-lock",
+   "component": "UserLockIcon",
+   "title": "User lock",
+   "group": "Security",
+   "keywords": [
+    "user",
+    "account",
+    "private",
+    "locked",
+    "restricted",
+    "security",
+    "profile"
+   ]
+  },
+  {
+   "name": "user-clock",
+   "component": "UserClockIcon",
+   "title": "User clock",
+   "group": "People",
+   "keywords": [
+    "user",
+    "pending",
+    "away",
+    "schedule",
+    "session",
+    "history",
+    "time"
+   ]
+  },
+  {
+   "name": "user-alert",
+   "component": "UserAlertIcon",
+   "title": "User alert",
+   "group": "People",
+   "keywords": [
+    "user",
+    "warning",
+    "issue",
+    "suspended",
+    "account",
+    "attention",
+    "alert"
+   ]
+  },
+  {
+   "name": "user-dot",
+   "component": "UserDotIcon",
+   "title": "User dot",
+   "group": "People",
+   "keywords": [
+    "user",
+    "online",
+    "active",
+    "status",
+    "presence",
+    "badge",
+    "dot"
+   ]
+  },
+  {
+   "name": "user-off",
+   "component": "UserOffIcon",
+   "title": "User off",
+   "group": "People",
+   "keywords": [
+    "user",
+    "disabled",
+    "inactive",
+    "deactivated",
+    "offline",
+    "profile",
+    "off"
+   ]
+  },
+  {
+   "name": "user-heart",
+   "component": "UserHeartIcon",
+   "title": "User heart",
+   "group": "People",
+   "keywords": [
+    "user",
+    "favorite",
+    "sponsor",
+    "supporter",
+    "friend",
+    "care",
+    "heart"
+   ]
+  },
+  {
+   "name": "users-plus",
+   "component": "UsersPlusIcon",
+   "title": "Users plus",
+   "group": "People",
+   "keywords": [
+    "users",
+    "team",
+    "group",
+    "invite",
+    "add",
+    "members",
+    "plus"
+   ]
+  },
+  {
+   "name": "users-minus",
+   "component": "UsersMinusIcon",
+   "title": "Users minus",
+   "group": "People",
+   "keywords": [
+    "users",
+    "team",
+    "group",
+    "remove",
+    "leave",
+    "members",
+    "minus"
+   ]
+  },
+  {
+   "name": "users-check",
+   "component": "UsersCheckIcon",
+   "title": "Users check",
+   "group": "People",
+   "keywords": [
+    "users",
+    "team",
+    "group",
+    "verified",
+    "approved",
+    "members",
+    "check"
+   ]
+  },
+  {
+   "name": "users-x",
+   "component": "UsersXIcon",
+   "title": "Users x",
+   "group": "People",
+   "keywords": [
+    "users",
+    "team",
+    "group",
+    "delete",
+    "block",
+    "kick",
+    "members",
+    "remove"
+   ]
+  },
+  {
+   "name": "users-lock",
+   "component": "UsersLockIcon",
+   "title": "Users lock",
+   "group": "Security",
+   "keywords": [
+    "users",
+    "team",
+    "group",
+    "private",
+    "restricted",
+    "access",
+    "lock"
+   ]
+  },
+  {
+   "name": "database-lock",
+   "component": "DatabaseLockIcon",
+   "title": "Database lock",
+   "group": "Security",
+   "keywords": [
+    "database",
+    "storage",
+    "encrypted",
+    "private",
+    "secure",
+    "db",
+    "lock"
+   ]
+  },
+  {
+   "name": "database-check",
+   "component": "DatabaseCheckIcon",
+   "title": "Database check",
+   "group": "Data",
+   "keywords": [
+    "database",
+    "storage",
+    "synced",
+    "healthy",
+    "verified",
+    "ok",
+    "db",
+    "check"
+   ]
+  },
+  {
+   "name": "database-plus",
+   "component": "DatabasePlusIcon",
+   "title": "Database plus",
+   "group": "Data",
+   "keywords": [
+    "database",
+    "storage",
+    "add",
+    "create",
+    "new",
+    "table",
+    "db",
+    "plus"
+   ]
+  },
+  {
+   "name": "database-minus",
+   "component": "DatabaseMinusIcon",
+   "title": "Database minus",
+   "group": "Data",
+   "keywords": [
+    "database",
+    "storage",
+    "remove",
+    "drop",
+    "delete",
+    "db",
+    "minus"
+   ]
+  },
+  {
+   "name": "database-x",
+   "component": "DatabaseXIcon",
+   "title": "Database x",
+   "group": "Data",
+   "keywords": [
+    "database",
+    "storage",
+    "error",
+    "failed",
+    "disconnect",
+    "db",
+    "close"
+   ]
+  },
+  {
+   "name": "database-alert",
+   "component": "DatabaseAlertIcon",
+   "title": "Database alert",
+   "group": "Data",
+   "keywords": [
+    "database",
+    "storage",
+    "warning",
+    "incident",
+    "outage",
+    "db",
+    "alert"
+   ]
+  },
+  {
+   "name": "database-off",
+   "component": "DatabaseOffIcon",
+   "title": "Database off",
+   "group": "Data",
+   "keywords": [
+    "database",
+    "storage",
+    "offline",
+    "disabled",
+    "disconnect",
+    "db",
+    "off"
+   ]
+  },
+  {
+   "name": "database-cog",
+   "component": "DatabaseCogIcon",
+   "title": "Database cog",
+   "group": "Data",
+   "keywords": [
+    "database",
+    "storage",
+    "settings",
+    "config",
+    "admin",
+    "db",
+    "gear"
+   ]
+  },
+  {
+   "name": "server-lock",
+   "component": "ServerLockIcon",
+   "title": "Server lock",
+   "group": "Security",
+   "keywords": [
+    "server",
+    "host",
+    "private",
+    "encrypted",
+    "secure",
+    "rack",
+    "lock"
+   ]
+  },
+  {
+   "name": "server-check",
+   "component": "ServerCheckIcon",
+   "title": "Server check",
+   "group": "Data",
+   "keywords": [
+    "server",
+    "host",
+    "healthy",
+    "online",
+    "verified",
+    "ok",
+    "check"
+   ]
+  },
+  {
+   "name": "server-plus",
+   "component": "ServerPlusIcon",
+   "title": "Server plus",
+   "group": "Data",
+   "keywords": [
+    "server",
+    "host",
+    "add",
+    "provision",
+    "new",
+    "node",
+    "plus"
+   ]
+  },
+  {
+   "name": "server-x",
+   "component": "ServerXIcon",
+   "title": "Server x",
+   "group": "Data",
+   "keywords": [
+    "server",
+    "host",
+    "error",
+    "down",
+    "stopped",
+    "remove",
+    "close"
+   ]
+  },
+  {
+   "name": "server-alert",
+   "component": "ServerAlertIcon",
+   "title": "Server alert",
+   "group": "Data",
+   "keywords": [
+    "server",
+    "host",
+    "warning",
+    "incident",
+    "outage",
+    "degraded",
+    "alert"
+   ]
+  },
+  {
+   "name": "shield-lock",
+   "component": "ShieldLockIcon",
+   "title": "Shield lock",
+   "group": "Security",
+   "keywords": [
+    "shield",
+    "security",
+    "private",
+    "encrypted",
+    "vault",
+    "protected",
+    "lock"
+   ]
+  },
+  {
+   "name": "shield-clock",
+   "component": "ShieldClockIcon",
+   "title": "Shield clock",
+   "group": "Security",
+   "keywords": [
+    "shield",
+    "security",
+    "expiring",
+    "audit",
+    "history",
+    "schedule",
+    "time"
+   ]
+  },
+  {
+   "name": "shield-dot",
+   "component": "ShieldDotIcon",
+   "title": "Shield dot",
+   "group": "Security",
+   "keywords": [
+    "shield",
+    "security",
+    "status",
+    "alert",
+    "notification",
+    "active",
+    "dot"
+   ]
+  },
+  {
+   "name": "shield-key",
+   "component": "ShieldKeyIcon",
+   "title": "Shield key",
+   "group": "Security",
+   "keywords": [
+    "shield",
+    "security",
+    "auth",
+    "access",
+    "credentials",
+    "token",
+    "key"
+   ]
+  },
+  {
+   "name": "key-plus",
+   "component": "KeyPlusIcon",
+   "title": "Key plus",
+   "group": "Security",
+   "keywords": [
+    "key",
+    "api",
+    "token",
+    "create",
+    "generate",
+    "add",
+    "secret",
+    "plus"
+   ]
+  },
+  {
+   "name": "key-x",
+   "component": "KeyXIcon",
+   "title": "Key x",
+   "group": "Security",
+   "keywords": [
+    "key",
+    "api",
+    "token",
+    "revoke",
+    "delete",
+    "expire",
+    "remove",
+    "close"
+   ]
+  },
+  {
+   "name": "key-check",
+   "component": "KeyCheckIcon",
+   "title": "Key check",
+   "group": "Security",
+   "keywords": [
+    "key",
+    "api",
+    "token",
+    "verified",
+    "valid",
+    "auth",
+    "active",
+    "check"
+   ]
+  },
+  {
+   "name": "key-off",
+   "component": "KeyOffIcon",
+   "title": "Key off",
+   "group": "Security",
+   "keywords": [
+    "key",
+    "api",
+    "token",
+    "disabled",
+    "revoked",
+    "invalid",
+    "access",
+    "off"
+   ]
+  },
+  {
+   "name": "globe-check",
+   "component": "GlobeCheckIcon",
+   "title": "Globe check",
+   "group": "Navigation",
+   "keywords": [
+    "globe",
+    "web",
+    "domain",
+    "verified",
+    "dns",
+    "live",
+    "online",
+    "check"
+   ]
+  },
+  {
+   "name": "globe-alert",
+   "component": "GlobeAlertIcon",
+   "title": "Globe alert",
+   "group": "Navigation",
+   "keywords": [
+    "globe",
+    "web",
+    "domain",
+    "warning",
+    "dns",
+    "outage",
+    "network",
+    "alert"
+   ]
   }
  ]
 }

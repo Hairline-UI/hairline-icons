@@ -2211,3 +2211,103 @@ export declare const GuitarIcon: (props: IconProps) => JSX.Element;
 export declare const TestTubeDiagonalIcon: (props: IconProps) => JSX.Element;
 /** Washing machine */
 export declare const WashingMachineIcon: (props: IconProps) => JSX.Element;
+/** Cloud lock */
+export declare const CloudLockIcon: (props: IconProps) => JSX.Element;
+/** Cloud check */
+export declare const CloudCheckIcon: (props: IconProps) => JSX.Element;
+/** Cloud plus */
+export declare const CloudPlusIcon: (props: IconProps) => JSX.Element;
+/** Cloud x */
+export declare const CloudXIcon: (props: IconProps) => JSX.Element;
+/** Cloud clock */
+export declare const CloudClockIcon: (props: IconProps) => JSX.Element;
+/** Cloud key */
+export declare const CloudKeyIcon: (props: IconProps) => JSX.Element;
+/** Mail lock */
+export declare const MailLockIcon: (props: IconProps) => JSX.Element;
+/** Mail dot */
+export declare const MailDotIcon: (props: IconProps) => JSX.Element;
+/** Mail clock */
+export declare const MailClockIcon: (props: IconProps) => JSX.Element;
+/** Mail off */
+export declare const MailOffIcon: (props: IconProps) => JSX.Element;
+/** Mail heart */
+export declare const MailHeartIcon: (props: IconProps) => JSX.Element;
+/** Inbox check */
+export declare const InboxCheckIcon: (props: IconProps) => JSX.Element;
+/** Inbox plus */
+export declare const InboxPlusIcon: (props: IconProps) => JSX.Element;
+/** Inbox dot */
+export declare const InboxDotIcon: (props: IconProps) => JSX.Element;
+/** Inbox lock */
+export declare const InboxLockIcon: (props: IconProps) => JSX.Element;
+/** Inbox x */
+export declare const InboxXIcon: (props: IconProps) => JSX.Element;
+/** User lock */
+export declare const UserLockIcon: (props: IconProps) => JSX.Element;
+/** User clock */
+export declare const UserClockIcon: (props: IconProps) => JSX.Element;
+/** User alert */
+export declare const UserAlertIcon: (props: IconProps) => JSX.Element;
+/** User dot */
+export declare const UserDotIcon: (props: IconProps) => JSX.Element;
+/** User off */
+export declare const UserOffIcon: (props: IconProps) => JSX.Element;
+/** User heart */
+export declare const UserHeartIcon: (props: IconProps) => JSX.Element;
+/** Users plus */
+export declare const UsersPlusIcon: (props: IconProps) => JSX.Element;
+/** Users minus */
+export declare const UsersMinusIcon: (props: IconProps) => JSX.Element;
+/** Users check */
+export declare const UsersCheckIcon: (props: IconProps) => JSX.Element;
+/** Users x */
+export declare const UsersXIcon: (props: IconProps) => JSX.Element;
+/** Users lock */
+export declare const UsersLockIcon: (props: IconProps) => JSX.Element;
+/** Database lock */
+export declare const DatabaseLockIcon: (props: IconProps) => JSX.Element;
+/** Database check */
+export declare const DatabaseCheckIcon: (props: IconProps) => JSX.Element;
+/** Database plus */
+export declare const DatabasePlusIcon: (props: IconProps) => JSX.Element;
+/** Database minus */
+export declare const DatabaseMinusIcon: (props: IconProps) => JSX.Element;
+/** Database x */
+export declare const DatabaseXIcon: (props: IconProps) => JSX.Element;
+/** Database alert */
+export declare const DatabaseAlertIcon: (props: IconProps) => JSX.Element;
+/** Database off */
+export declare const DatabaseOffIcon: (props: IconProps) => JSX.Element;
+/** Database cog */
+export declare const DatabaseCogIcon: (props: IconProps) => JSX.Element;
+/** Server lock */
+export declare const ServerLockIcon: (props: IconProps) => JSX.Element;
+/** Server check */
+export declare const ServerCheckIcon: (props: IconProps) => JSX.Element;
+/** Server plus */
+export declare const ServerPlusIcon: (props: IconProps) => JSX.Element;
+/** Server x */
+export declare const ServerXIcon: (props: IconProps) => JSX.Element;
+/** Server alert */
+export declare const ServerAlertIcon: (props: IconProps) => JSX.Element;
+/** Shield lock */
+export declare const ShieldLockIcon: (props: IconProps) => JSX.Element;
+/** Shield clock */
+export declare const ShieldClockIcon: (props: IconProps) => JSX.Element;
+/** Shield dot */
+export declare const ShieldDotIcon: (props: IconProps) => JSX.Element;
+/** Shield key */
+export declare const ShieldKeyIcon: (props: IconProps) => JSX.Element;
+/** Key plus */
+export declare const KeyPlusIcon: (props: IconProps) => JSX.Element;
+/** Key x */
+export declare const KeyXIcon: (props: IconProps) => JSX.Element;
+/** Key check */
+export declare const KeyCheckIcon: (props: IconProps) => JSX.Element;
+/** Key off */
+export declare const KeyOffIcon: (props: IconProps) => JSX.Element;
+/** Globe check */
+export declare const GlobeCheckIcon: (props: IconProps) => JSX.Element;
+/** Globe alert */
+export declare const GlobeAlertIcon: (props: IconProps) => JSX.Element;

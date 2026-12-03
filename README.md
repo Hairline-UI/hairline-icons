@@ -2,7 +2,7 @@
 
 ![Hairline Icons: sharp on your users' screens, not just yours](https://hairlineui.com/og/icons.png)
 
-1100 free React icons in Outline and Solid, drawn for the 16 and 20 px of buttons, menus and sidebars, so they stay sharp on everyday screens, not only on retina ones. Every icon fills in when it's selected. MIT licensed.
+1150 free React icons in Outline and Solid, drawn for the 16 and 20 px of buttons, menus and sidebars, so they stay sharp on everyday screens, not only on retina ones. Every icon fills in when it's selected. MIT licensed.
 
 Browse and search them, by the Lucide name you already use, at https://hairlineui.com/icons.
 
@@ -32,7 +32,7 @@ Icons draw in `currentColor`, so they take your text colour in light and dark th
 
 ## Coming from Lucide
 
-Every icon names the Lucide icon it replaces (in `meta.json` and in the search on the site), and the line weight sits beside Lucide's, so you can swap one icon at a time. AI coding tools can do the swap for you through the Hairline MCP server: https://hairlineui.com/ui/mcp
+Every Lucide-matched icon carries its Lucide name (in `meta.json` and in the search on the site), and the line weight sits beside Lucide's, so you can swap one icon at a time. AI coding tools can do the swap for you through the Hairline MCP server: https://hairlineui.com/ui/mcp
 
 ## Files
 
